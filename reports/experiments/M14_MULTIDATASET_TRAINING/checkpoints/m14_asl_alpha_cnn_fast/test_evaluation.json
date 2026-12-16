@@ -1,0 +1,31 @@
+{
+  "dataset": "asl_alpha",
+  "branch": "ASL",
+  "winner_experiment": "m14_asl_alpha_cnn_fast",
+  "arch": "cnn",
+  "selection_rule": "best validation macro-F1 among M14 candidates of this dataset (test not used)",
+  "n_test_evaluated_once": true,
+  "n_test": 3900,
+  "n_test_accuracy": 1.0,
+  "n_test_precision_macro": 1.0,
+  "n_test_recall_macro": 1.0,
+  "n_test_f1_macro": 1.0,
+  "n_test_correct": 3900,
+  "n_winner_val_macro_f1": 1.0,
+  "n_winner_val_accuracy": 1.0,
+  "n_parameters": 623898,
+  "n_model_size": null,
+  "n_inference_seconds_test": 1.6620047999967937,
+  "n_inference_ms_per_sample_test": 0.4261550769222548,
+  "n_mean_top1_confidence_uncalibrated": 0.9540377259254456,
+  "n_classes_recall_zero_test": 0,
+  "n_ranked_candidates": [
+    {
+      "experiment": "m14_asl_alpha_cnn_fast",
+      "val_f1": 1.0,
+      "val_accuracy": 1.0
+    }
+  ],
+  "n_label_status": "PROVISIONAL_UNVERIFIED",
+  "n_discard_original": 0
+}

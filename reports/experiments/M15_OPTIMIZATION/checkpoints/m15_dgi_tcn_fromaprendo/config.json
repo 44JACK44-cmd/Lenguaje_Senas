@@ -1,0 +1,26 @@
+{
+  "dataset": "dgi",
+  "branch": "LSP",
+  "arch": "tcn",
+  "representation": "bodyrel90",
+  "profile": {
+    "epochs": 60,
+    "batch": 32,
+    "lr": 0.001,
+    "patience": 14
+  },
+  "seed": 4242,
+  "augment": true,
+  "balanced": true,
+  "scheduler": "cosine",
+  "init_from": "m15_aprendo_tcn_bodyrel90_standard",
+  "m15_transfer": {
+    "source_experiment": "m15_aprendo_tcn_bodyrel90_standard",
+    "n_copied_tensors": 18,
+    "n_skipped_tensors": 0,
+    "note": "TCN encoder (input_proj+blocks) only; classifier head discarded (different vocab); fine-tune all layers (no freeze in M15)"
+  },
+  "vocab_min_train": 3,
+  "n_parameters": 100537,
+  "device": "cpu"
+}

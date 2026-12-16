@@ -1,0 +1,9 @@
+dataset,branch,n_total,n_integrity_ok,n_duplicates,task_isolated,task_continuous,task_ssl,task_evaluation,motivo_exclusion
+DGI156,LSP,3684,3684,0,2324,821,2161,745,vocab<3 train o etiqueta vacía (trazado en manifests M15)
+Aprendo,LSP,2281,2281,0,1478,520,1470,567,vocab<3 train o etiqueta vacía
+PUCP305,LSP,0,0,0,0,0,0,0,"EXCLUSIÓN DEFINITIVA: ZIP corrupto/truncado, checksum/tamaño no coinciden (recomputado M14)"
+LSP_Sesiones,LSP,3,3,1,0,0,60,0,sin etiquetas: solo SSL; FLV duplicado en formato del MP4 sesión 2 parte 01
+FAHXZY,LSP,38,38,0,0,0,38,0,"etiqueta de filename = candidata provisional no verificada (prefijo≠stem en varios); no supervisado, derivado de PUCP305"
+SignAlphaSet,ASL,26000,26000,0,26000,0,0,3900,ninguna (congelado M17)
+ASL_dynamic,ASL,300,297,3,297,297,0,62,3 AVI duplicados por SHA256
+Aprendo_parallel_SRT,LSP,222,222,0,0,222,0,67,pares extra voz (train) añadidos: 30

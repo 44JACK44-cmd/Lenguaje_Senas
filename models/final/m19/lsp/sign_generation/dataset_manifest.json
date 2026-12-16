@@ -1,0 +1,4 @@
+{
+  "source_experiment": "m19_generation_gru_pose",
+  "dataset": "DGI156+Aprendo_isolated"
+}

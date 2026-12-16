@@ -1,0 +1,24 @@
+{
+  "candidates": [
+    {
+      "experiment": "m18_cont_transformer_ctc",
+      "kind": "transformer",
+      "best_val_cer_complete": 1.0,
+      "best_epoch": 1,
+      "epochs_run": 31,
+      "val_cer_filtered_secondary": 1.0550161812297734,
+      "n_parameters": 100265,
+      "seconds": 83.20036792755127
+    },
+    {
+      "experiment": "m18_cont_tcn_ctc_sslinit",
+      "kind": "tcn_ssl",
+      "best_val_cer_complete": 1.0,
+      "best_epoch": 1,
+      "epochs_run": 31,
+      "val_cer_filtered_secondary": 1.0258899676375404,
+      "n_parameters": 99562,
+      "seconds": 42.099350452423096
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "dataset": "dgi",
+  "winner_experiment": "m15_dgi_tcn_standard",
+  "arch": "tcn",
+  "representation": "bodyrel90",
+  "selection_rule": "best validation macro-F1 among M15 candidates of this dataset (test not used)",
+  "n_test_evaluated_once": true,
+  "n_test": 432,
+  "n_test_accuracy": 0.1111111111111111,
+  "n_test_precision_macro": 0.036092161603670556,
+  "n_test_recall_macro": 0.03862647491079985,
+  "n_test_f1_macro": 0.0436453146458742,
+  "n_test_correct": 48,
+  "n_winner_val_macro_f1": 0.07735758889061868,
+  "n_temperature_fitted_on_validation": 1.5,
+  "n_val_nll_at_temperature": 4.258260726928711,
+  "n_abstention_threshold_calibrated_median_val_confidence": 0.09618809819221497,
+  "n_test_coverage_at_threshold": 0.5092592592592593,
+  "n_test_accuracy_when_covered": 0.18636363636363637,
+  "n_inference_ms_per_sample_test": 0.19609837963125082,
+  "n_classes_recall_zero_test": 164,
+  "n_ranked_candidates": [
+    {
+      "experiment": "m15_dgi_tcn_standard",
+      "arch": "tcn",
+      "representation": "bodyrel90",
+      "val_f1": 0.07735758889061868,
+      "n_best_epoch": 18
+    },
+    {
+      "experiment": "m15_dgi_tcn_bodyrel90_extended",
+      "arch": "tcn",
+      "representation": "bodyrel90",
+      "val_f1": 0.06334603236701139,
+      "n_best_epoch": 33
+    },
+    {
+      "experiment": "m15_dgi_tcn_bodyrel90_standard",
+      "arch": "tcn",
+      "representation": "bodyrel90",
+      "val_f1": 0.06190139833470405,
+      "n_best_epoch": 37
+    },
+    {
+      "experiment": "m15_dgi_tcn_fromaprendo",
+      "arch": "tcn",
+      "representation": "bodyrel90",
+      "val_f1": 0.05855378872011495,
+      "n_best_epoch": 22
+    },
+    {
+      "experiment": "m15_dgi_tcn_velocity180_standard",
+      "arch": "tcn",
+      "representation": "velocity180",
+      "val_f1": 0.04512077380668086,
+      "n_best_epoch": 24
+    },
+    {
+      "experiment": "m15_dgi_transformer_bodyrel90_standard",
+      "arch": "transformer",
+      "representation": "bodyrel90",
+      "val_f1": 0.042478189004047665,
+      "n_best_epoch": 15
+    },
+    {
+      "experiment": "m15_dgi_cnnbilstm_bodyrel90_standard",
+      "arch": "cnnbilstm",
+      "representation": "bodyrel90",
+      "val_f1": 0.03945332184047222,
+      "n_best_epoch": 36
+    },
+    {
+      "experiment": "m15_dgi_tcn_hands156_standard",
+      "arch": "tcn",
+      "representation": "hands156",
+      "val_f1": 0.03572284116992797,
+      "n_best_epoch": 42
+    }
+  ],
+  "n_parameters": 100537,
+  "n_label_status": "PROVISIONAL_UNVERIFIED",
+  "n_discard_original": 0
+}

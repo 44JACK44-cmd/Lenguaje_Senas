@@ -1,0 +1,20 @@
+{
+  "dataset": "dgi",
+  "branch": "LSP",
+  "arch": "conformer",
+  "representation": "bodyrel90",
+  "profile": {
+    "epochs": 60,
+    "batch": 32,
+    "lr": 0.001,
+    "patience": 14
+  },
+  "seed": 4242,
+  "augment": false,
+  "balanced": false,
+  "scheduler": "cosine",
+  "init_ssl": null,
+  "ssl_transfer": null,
+  "n_parameters": 89400,
+  "device": "cpu"
+}

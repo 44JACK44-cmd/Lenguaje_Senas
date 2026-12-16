@@ -1,0 +1,14 @@
+{
+  "exported_model": "lsp/translation_to_spanish",
+  "source_experiment": "m19_translate_lsp_to_es_transformer_expanded",
+  "model_pt_sha256": "7eac4c120c90bc218c83656e5a8c94301d1b47f9015926376e9c3429df4773b8",
+  "scaler": {
+    "type": "none_token_sequences_or_fixed",
+    "file": null
+  },
+  "frozen_at": "2026-12-15T22:15:34.967725+00:00",
+  "label_status": "PROVISIONAL_UNVERIFIED",
+  "human_verified": false,
+  "n_discard_original": 0,
+  "note": "expanded-corpus transformer; experimental"
+}

@@ -1,0 +1,11 @@
+{
+  "kind": "transformer",
+  "arch": "transformer",
+  "representation": "bodyrel90_variable",
+  "epochs": 100,
+  "patience": 30,
+  "init_ssl": false,
+  "n_parameters": 100265,
+  "device": "cpu",
+  "seed": 4242
+}

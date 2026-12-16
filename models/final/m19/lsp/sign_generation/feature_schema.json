@@ -1,0 +1,7 @@
+{
+  "arch": "gru_pose_generator",
+  "feature": "bodyrel90",
+  "representation": null,
+  "n_features": 90,
+  "n_classes": 153
+}

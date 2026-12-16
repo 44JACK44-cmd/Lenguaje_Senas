@@ -1,0 +1,173 @@
+{
+  "n_checkpoint_dirs": 10,
+  "n_ok": 20,
+  "n_failed": 0,
+  "n_tests_run": 20,
+  "n_pytest": "not installed; standalone checks",
+  "n_m16_partial": 0,
+  "checks": [
+    {
+      "name": "supervision analysis + prioritization A/B/C present (no human claims)",
+      "status": "PASSED",
+      "detail": "{'A': 1696, 'C': 1715, 'B': 1532}"
+    },
+    {
+      "name": "recovery candidates quantified (train classes with 1-2 samples)",
+      "status": "PASSED",
+      "detail": "dgi_classes=564 samples=654"
+    },
+    {
+      "name": "shared30 multitask report present",
+      "status": "PASSED",
+      "detail": "{'dgi': 422, 'aprendo': 400}"
+    },
+    {
+      "name": "face cache built (usable DGI only)",
+      "status": "PASSED",
+      "detail": "(2324, 32, 1092)"
+    },
+    {
+      "name": "dgi: splits disjoint (M15 assignment reused)",
+      "status": "PASSED",
+      "detail": "{'train': 2161, 'validation': 745, 'test': 778}"
+    },
+    {
+      "name": "aprendo: splits disjoint (M15 assignment reused)",
+      "status": "PASSED",
+      "detail": "{'train': 1470, 'validation': 567, 'test': 244}"
+    },
+    {
+      "name": "checkpoint m16_aprendo_tcn_fromdgi_focal",
+      "status": "PASSED",
+      "detail": "diff=0.0 "
+    },
+    {
+      "name": "checkpoint m16_dgi_tcn_cv0",
+      "status": "PASSED",
+      "detail": "diff=None cv_fold_specific"
+    },
+    {
+      "name": "checkpoint m16_dgi_tcn_cv1",
+      "status": "PASSED",
+      "detail": "diff=None cv_fold_specific"
+    },
+    {
+      "name": "checkpoint m16_dgi_tcn_cv2",
+      "status": "PASSED",
+      "detail": "diff=None cv_fold_specific"
+    },
+    {
+      "name": "checkpoint m16_dgi_tcn_face1092",
+      "status": "PASSED",
+      "detail": "diff=None skipped_recompute_face"
+    },
+    {
+      "name": "checkpoint m16_dgi_tcn_finetune_m15",
+      "status": "PASSED",
+      "detail": "diff=0.0 "
+    },
+    {
+      "name": "checkpoint m16_dgi_tcn_focal",
+      "status": "PASSED",
+      "detail": "diff=0.0 "
+    },
+    {
+      "name": "checkpoint m16_dgi_tcn_vocab2",
+      "status": "PASSED",
+      "detail": "diff=0.0 "
+    },
+    {
+      "name": "checkpoint m16_dgi_tcn_weighted",
+      "status": "PASSED",
+      "detail": "diff=0.0 "
+    },
+    {
+      "name": "checkpoint m16_shared30_multitask",
+      "status": "PASSED",
+      "detail": "diff=None "
+    },
+    {
+      "name": "M16 dashboard page serves",
+      "status": "PASSED",
+      "detail": "bytes=5587"
+    },
+    {
+      "name": "M16 dashboard /api/runs",
+      "status": "PASSED",
+      "detail": "n=9"
+    },
+    {
+      "name": "M16 dashboard whitelist",
+      "status": "PASSED",
+      "detail": "code=400"
+    },
+    {
+      "name": "human ledger untouched (0 bytes)",
+      "status": "PASSED",
+      "detail": ""
+    }
+  ],
+  "checkpoint_results": [
+    {
+      "experiment": "m16_aprendo_tcn_fromdgi_focal",
+      "inference_ok": true,
+      "scaler_diff": 0.0,
+      "scaler_ok": true
+    },
+    {
+      "experiment": "m16_dgi_tcn_cv0",
+      "inference_ok": true,
+      "scaler_ok": true,
+      "scaler_note": "cv_fold_specific"
+    },
+    {
+      "experiment": "m16_dgi_tcn_cv1",
+      "inference_ok": true,
+      "scaler_ok": true,
+      "scaler_note": "cv_fold_specific"
+    },
+    {
+      "experiment": "m16_dgi_tcn_cv2",
+      "inference_ok": true,
+      "scaler_ok": true,
+      "scaler_note": "cv_fold_specific"
+    },
+    {
+      "experiment": "m16_dgi_tcn_face1092",
+      "inference_ok": true,
+      "scaler_ok": true,
+      "scaler_note": "skipped_recompute_face"
+    },
+    {
+      "experiment": "m16_dgi_tcn_finetune_m15",
+      "inference_ok": true,
+      "scaler_diff": 0.0,
+      "scaler_ok": true
+    },
+    {
+      "experiment": "m16_dgi_tcn_focal",
+      "inference_ok": true,
+      "scaler_diff": 0.0,
+      "scaler_ok": true
+    },
+    {
+      "experiment": "m16_dgi_tcn_vocab2",
+      "inference_ok": true,
+      "scaler_diff": 0.0,
+      "scaler_ok": true
+    },
+    {
+      "experiment": "m16_dgi_tcn_weighted",
+      "inference_ok": true,
+      "scaler_diff": 0.0,
+      "scaler_ok": true
+    },
+    {
+      "experiment": "m16_shared30_multitask",
+      "shared_heads_ok": true,
+      "inference_ok": true,
+      "scaler_ok": true
+    }
+  ],
+  "n_invented_results": 0
+}

@@ -1,0 +1,33 @@
+{
+  "experiment": "m18_cont_transformer_ctc",
+  "dataset": "dgi+aprendo",
+  "branch": "LSP",
+  "arch": "transformer",
+  "profile": "standard",
+  "status": "training",
+  "epoch": 31,
+  "epochs_total": 100,
+  "n_parameters": 100265,
+  "device": "cpu",
+  "seed": 4242,
+  "best_epoch": 1,
+  "best_val_macro_f1": 0.0,
+  "best_val_cer": 1.0,
+  "elapsed_s": 82.85297727584839,
+  "updated_at": "2026-12-15T19:06:49.375105+00:00",
+  "n_train": 252,
+  "n_val": 10,
+  "error": null,
+  "last": {
+    "epoch": 31,
+    "train_loss": 2.7183106475406222,
+    "val_loss": 0.0,
+    "val_accuracy": 0.0,
+    "val_macro_f1": 0.0,
+    "val_cer": 1.0,
+    "val_exact": 0.0,
+    "lr": 0.0007810416889260655
+  },
+  "eta_s": 190.5618477344513,
+  "sec_per_epoch": 2.7617659091949465
+}

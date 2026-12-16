@@ -1,0 +1,15 @@
+dataset,issue,severity,blocks_training,evidence
+ASL_dynamic,3 pares de clips duplicados por hash + frames asociados,medium,False,duplicate_report.csv; deduplicar antes de split
+ASL_dynamic,S sin frames JPG; E truncada; NO/YES=5,medium,False,class_jpg_counts; E_frames_per_clip; class_avi_counts
+ASL_dynamic,No hay metadata de señante,medium,False,No signer_id; GroupKFold por clip no independiente
+LSP-PUCP-DGI156,"Sin videos originales, SRT, ELAN ni metadata completa en copia local",high,False,local_path only pkl; no SRT; no source video
+LSP-PUCP-DGI156,Etiquetas crudas necesitan curación; variantes/puntuación/tildes/numéricas; no inventar,high,True,n_distinct_raw_labels=1083; normalization_collisions; samples=1
+LSP-PUCP-DGI156,No confirmar pose/face completa numérica implica presencia real; no hay z/confianza/máscaras,high,True,pkl_scan; no_z_coordinates; no_confidence_scores
+LSP-Aprendo-En-Casa-2020,Keypoints.rar actual no verificado por checksum; extracción verificada contra dict,medium,False,kp_rar_verified=false; n_dictionary_instances_with_keypoints
+LSP-Aprendo-En-Casa-2020,30 instancias dict sin keypoints; clases sin keypoints,high,True,n_dictionary_instances_missing_keypoints; classes_without_keypoints; missing_instances
+LSP-Aprendo-En-Casa-2020,signer_id=-1; no señante independiente,high,False,signer_ids; metadata
+LSP-Aprendo-En-Casa-2020,Correspondencia SRT_SIGN parcial/no perfecta; no mezclar,medium,False,srt_sign_vs_dict
+LSP-Sesiones,Sin etiquetas segmentadas verificadas,high,True,n_classes=None; no SRT/ELAN
+PUCP-305-(glosas),ZIP truncado; MD5 incorrecto; no extracción,critical,True,zip_info; official_checksum_md5
+Videos-de-prueba-Diccionario-LSP,Etiquetas solo inferidas de nombres; derivado de PUCP 305 no independiente,medium,False,inferred_file_labels; license
+LSP-PUCP-DGI156-full,Paquete full oficial no extraído en data/downloads,medium,False,local only XXXX keypoints; Videos/SRT metadata absent

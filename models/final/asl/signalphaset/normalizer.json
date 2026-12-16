@@ -1,0 +1,4 @@
+{
+  "type": "fixed_div255",
+  "note": "ASL images scaled by 1/255 (no fitted scaler in M14)"
+}

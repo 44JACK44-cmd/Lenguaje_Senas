@@ -1,0 +1,16 @@
+{
+  "exported_model": "asl/continuous/asl_dynamic_tcn",
+  "source_experiment": "m18_asl_dynamic_tcn",
+  "source_root": "M18_MASTER",
+  "model_pt_sha256": "d8e5a65a13e68d05f76553072e3b33433ee5a3c104964071b5ab2a4d463c96db",
+  "scaler": {
+    "type": "per_feature_mean_std_train_only",
+    "file": "scaler_train_only.npz",
+    "sha256": "491c6bbc760ce6f230e40d17b02d384a138225c45cf96cc481d53edf16ac0fb3"
+  },
+  "frozen_at": "2026-12-15T19:20:28.079815+00:00",
+  "label_status": "PROVISIONAL_UNVERIFIED",
+  "human_verified": false,
+  "n_discard_original": 0,
+  "note": ""
+}

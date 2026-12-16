@@ -1,0 +1,13 @@
+{
+  "asl_dynamic": {
+    "n_videos": 300,
+    "n_unique_extracted": 297,
+    "n_duplicates": 3
+  },
+  "n_parallel_pairs": 222,
+  "n_parallel_by_split": {
+    "train": 155,
+    "validation": 32,
+    "test": 35
+  }
+}

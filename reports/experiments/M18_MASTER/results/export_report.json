@@ -1,0 +1,23 @@
+{
+  "exported": {
+    "lsp/isolated/dgi156_sslinit": {
+      "sha256": "cc68b09d53c28caf5f5ce511d650d5edb0fd5a68d09d6c8a3d6dbcb993454fcd"
+    },
+    "lsp/isolated/aprendo_sslinit": {
+      "sha256": "6d7a19119a5d9bf5945303e765063d353527b46534468520fa1f03e8a16150e7"
+    },
+    "lsp/continuous/tcn_ctc_sslinit": {
+      "sha256": "c5211337e04d98f29ff65f1428bdaff1176025adcf68a3383c2375547f1a17ff"
+    },
+    "asl/continuous/asl_dynamic_tcn": {
+      "sha256": "d8e5a65a13e68d05f76553072e3b33433ee5a3c104964071b5ab2a4d463c96db"
+    },
+    "lsp/translation_to_spanish": {
+      "sha256": "f5fd234ea2d888030ccb578e96a81a4f7b60cce0bac1a13d3d224293a016513b"
+    },
+    "lsp/translation_to_lsp": {
+      "sha256": "175ac40c77301c7b02dc3d594872d2e853f8f2a3fcf06c1ef3aeb161f9cd6e66"
+    }
+  },
+  "n_manifest_entries": 84
+}

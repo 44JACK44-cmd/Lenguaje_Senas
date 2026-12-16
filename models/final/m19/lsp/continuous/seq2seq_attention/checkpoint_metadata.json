@@ -1,0 +1,15 @@
+{
+  "exported_model": "lsp/continuous/seq2seq_attention",
+  "source_experiment": "m19_cont_seq2seq_attention",
+  "model_pt_sha256": "e502dd907ca68fb58689247f72b83f18474f8f904b4ad319ec6c65be9ab544ce",
+  "scaler": {
+    "type": "per_feature_mean_std_train_only",
+    "file": "scaler_train_only.npz",
+    "sha256": "c3c97152f6ae0c182516ac9449a0d7300523ed9bf69f8213c4620f81f865dce7"
+  },
+  "frozen_at": "2026-12-15T22:15:34.931329+00:00",
+  "label_status": "PROVISIONAL_UNVERIFIED",
+  "human_verified": false,
+  "n_discard_original": 0,
+  "note": "best M19 continuous by val CER (0.9355); test CER in metrics"
+}

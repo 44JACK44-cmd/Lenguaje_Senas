@@ -1,0 +1,7 @@
+{
+  "steps": [
+    "crop cuadrado centrado en la mano (padding negro)",
+    "resize 32x32",
+    "escala /255"
+  ]
+}

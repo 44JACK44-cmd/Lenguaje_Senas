@@ -1,0 +1,9 @@
+dataset,branch,task_isolated,task_continuous_sequences,total_records,notes
+dgi,LSP,2324,M12 corpus (see M12),3684,isolated usable vocab>=3 pools (M15 prep reused)
+aprendo,LSP,1478,M12 corpus (see M12),2281,isolated usable vocab>=3 pools (M15 prep reused)
+PUCP305,LSP,0,0,0,"DEFINITIVELY EXCLUDED: corrupt/truncated ZIP, checksum+size mismatch (recomputed M14); no partial use"
+LSP_Sesiones,LSP,0,0,4,"4 videos unlabeled: SSL candidate pool only (frames/keypoints without labels), no supervised use"
+FAHXZY,LSP,0,0,38,"derived from PUCP305, provenance/uniqueness not verified -> not counted independent, not trained"
+SignAlphaSet,ASL,26000,0,26000,frozen M14 CNN (no retrain in M18)
+ASL_dynamic,ASL,297,0,300,unique AVI by SHA256 after dedup; duplicates excluded 3
+Aprendo_parallel_sentences,LSP,0,222,222,SRT_SENTENCE Spanish x SRT_SIGN glosses inside interval (TECHNICAL_ALIGNMENT) for translation experiments

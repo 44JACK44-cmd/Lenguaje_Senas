@@ -1,0 +1,9 @@
+dataset,n_train,n_validation,n_test,n_total_reference,n_assigned,n_excluded_from_manifest,n_groups,no_group_leakage,no_sample_id_leakage,blocked_note,folder
+ASL_dynamic,237,30,30,297,297,3,"{'train': 237, 'validation': 30, 'test': 30}",True,True,STRUCTURAL_SPLIT_READY_LABELS_NOT_CLEARED,reports\dataset_audit\manifests\ASL_dynamic
+SignAlphaSet,20800,2600,2600,26000,26000,0,"{'train': 20800, 'validation': 2600, 'test': 2600}",True,True,STRUCTURAL_SPLIT_READY_LABELS_NOT_CLEARED,reports\dataset_audit\manifests\SignAlphaSet
+LSP_PUCP_DGI156,2782,503,399,3684,3684,0,"{'train': 21, 'validation': 3, 'test': 3}",True,True,STRUCTURAL_SPLIT_READY_LABELS_NOT_CLEARED,reports\dataset_audit\manifests\LSP_PUCP_DGI156
+LSP_Aprendo_En_Casa_2020,0,0,0,2281,0,0,"{'train': 0, 'validation': 0, 'test': 0}",True,True,BLOCKED_INSUFFICIENT_GROUPS,reports\dataset_audit\manifests\LSP_Aprendo_En_Casa_2020
+LSP_Aprendo_En_Casa_2020_blocked,0,0,0,0,0,0,{},True,False,"Only two source videos; no arbitrary random fallback; use verified source-wise CV after labels/signer validation. Current ready manifest above only means structure, not train readiness.",reports\dataset_audit\manifests\LSP_Aprendo_En_Casa_2020_blocked
+LSP_Sesiones,0,0,0,0,0,0,"{'train': 0, 'validation': 0, 'test': 0}",True,True,No verified labels/segmentation/keypoints; no train/val/test.,reports\dataset_audit\manifests\LSP_Sesiones
+PUCP_305_GLOSAS,0,0,0,0,0,0,"{'train': 0, 'validation': 0, 'test': 0}",True,True,ZIP invalid; no extraction; no samples.,reports\dataset_audit\manifests\PUCP_305_GLOSAS
+LSP_Diccionario_videos_prueba,0,0,0,0,0,0,"{'train': 0, 'validation': 0, 'test': 0}",True,True,Labels not independently verified; derived from PUCP305; no indiscriminate split.,reports\dataset_audit\manifests\LSP_Diccionario_videos_prueba

@@ -1,0 +1,14 @@
+{
+  "exported": {
+    "lsp/isolated/dgi156_temporalcnn": "7fc25be32792da9cd3c720158e621c09cbf9978a49858871e0f7bdae67ab03d6",
+    "lsp/isolated/aprendo_temporalcnn": "37c027d9a22e4c760c8240345ff587320c6a7367f9f9e81be9183d1feb2cfc36",
+    "lsp/isolated/dgi156_contrastive": "c1dabb53f49855cd59af20ee72890cbe312478f680a52eebd2b3a000a6f3c0c0",
+    "lsp/isolated/aprendo_contrastive": "72dce9d254984a9b65664a186d459e1efc5c0efc2f63a7de5a92f903086eb8fd",
+    "lsp/continuous/seq2seq_attention": "e502dd907ca68fb58689247f72b83f18474f8f904b4ad319ec6c65be9ab544ce",
+    "lsp/translation_to_spanish": "7eac4c120c90bc218c83656e5a8c94301d1b47f9015926376e9c3429df4773b8",
+    "lsp/translation_to_lsp": "41a76ddb5c7bb10c2f7348427ad625d5f1026143bd59458a9e79c6a13b113dff",
+    "lsp/sign_generation": "0a5f2d93b969bc9aecb5ce857c3ffb93ad8fffe552b91f98c14a01095acba2da",
+    "asl/isolated/signalpha_resnet": "df95a1054f1b5e9d9bdcab8d90a0b4c9aaa153d2f090d2e0e94d511d2ca2c08f"
+  },
+  "n_manifest_entries": 177
+}

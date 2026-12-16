@@ -1,0 +1,31 @@
+{
+  "experiment": "m19_asl_signalpha_cnn_robust",
+  "dataset": "asl_alpha",
+  "branch": "ASL",
+  "arch": "cnn_robust",
+  "profile": "standard",
+  "status": "completed",
+  "epoch": 20,
+  "epochs_total": 20,
+  "n_parameters": 623898,
+  "device": "cpu",
+  "seed": 4242,
+  "best_epoch": 7,
+  "best_val_macro_f1": 0.9997435868945552,
+  "elapsed_s": 726.8839972019196,
+  "updated_at": "2026-12-15T23:14:37Z",
+  "n_train": 18200,
+  "n_val": 3900,
+  "error": null,
+  "last": {
+    "epoch": 20,
+    "train_loss": 0.45596251647550984,
+    "val_loss": 0.0,
+    "val_accuracy": 0.9997435897435898,
+    "val_macro_f1": 0.9997435868945552,
+    "val_macro_f1_loose_sim": 0.998717071157958,
+    "lr": 0.0
+  },
+  "eta_s": 0.0,
+  "sec_per_epoch": 38.25705248431156
+}

@@ -1,0 +1,45 @@
+{
+ "version": "V4.2",
+ "generated_by": "scripts/build_v42_assets.py (escaneos reales del workspace)",
+ "shipped_clips_mp4": 77,
+ "datasets": [
+  {
+   "dataset_id": "SignAlphaSet",
+   "language": "asl-US",
+   "display_name": "SignAlphaSet",
+   "license": "CC BY 4.0 (auditoria del proyecto)",
+   "status": "ACTIVE",
+   "counts": {
+    "jpg_scanned": 26000,
+    "letters": 26,
+    "images_in_app": 26
+   },
+   "resource_types": [
+    "imagenes (workspace 26000)",
+    "imagen por letra (app)"
+   ],
+   "note": "La app incluye 1 imagen representativa por letra; el total explorable en workspace es 26000."
+  },
+  {
+   "dataset_id": "ASL_dynamic",
+   "language": "asl-US",
+   "display_name": "ASL_dynamic",
+   "license": "Ver ficha oficial (Mendeley)",
+   "status": "ACTIVE",
+   "counts": {
+    "avi_scanned": 300,
+    "unique_clips_documented": 297,
+    "reference_sequences_in_app": 31
+   },
+   "resource_types": [
+    "clips AVI (workspace)",
+    "reconstruccion de landmarks (app)"
+   ],
+   "note": "297 clips unicos tras deduplicacion SHA-256 (M18). Videos no embarcados; reconstruccion desde bodyrel90 incluida."
+  }
+ ],
+ "library_glosses": {
+  "lsp-PE": 1419,
+  "asl-US": 31
+ }
+}

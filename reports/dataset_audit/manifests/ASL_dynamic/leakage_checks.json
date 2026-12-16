@@ -1,0 +1,73 @@
+{
+  "dataset": "ASL_dynamic",
+  "n_train": 237,
+  "n_validation": 30,
+  "n_test": 30,
+  "group_field": "group_id",
+  "sample_id_overlap": {
+    "train_validation": [],
+    "train_test": [],
+    "validation_test": []
+  },
+  "sample_id_overlap_counts": {
+    "train_validation": 0,
+    "train_test": 0,
+    "validation_test": 0
+  },
+  "group_overlap": {
+    "train_validation": [],
+    "train_test": [],
+    "validation_test": []
+  },
+  "group_overlap_counts": {
+    "train_validation": 0,
+    "train_test": 0,
+    "validation_test": 0
+  },
+  "n_groups": {
+    "train": 237,
+    "validation": 30,
+    "test": 30
+  },
+  "source_overlap": {
+    "train_validation": [],
+    "train_test": [],
+    "validation_test": []
+  },
+  "label_overlap_not_leakage_but_coverage": {},
+  "classes_missing_from_train": [],
+  "classes_only_in_train": [
+    "C",
+    "F",
+    "K",
+    "SORRY",
+    "YES"
+  ],
+  "class_counts": {
+    "train": 31,
+    "validation": 18,
+    "test": 20
+  },
+  "no_group_leakage": true,
+  "no_sample_id_leakage": true,
+  "no_asl_lsp_mixing": true,
+  "scaler_fit_source": "train only; no scaler values created",
+  "split_status": {
+    "status": "STRUCTURAL_SPLIT_READY_LABELS_NOT_CLEARED",
+    "n_groups": 297,
+    "seed": 42
+  },
+  "blocked_note": null,
+  "n_total_reference": 297,
+  "n_excluded_from_manifest": 0,
+  "n_assigned": 297,
+  "scaler_fit": {
+    "fit_on": "train",
+    "forbidden": [
+      "validation",
+      "test",
+      "all"
+    ],
+    "values_created": false
+  }
+}

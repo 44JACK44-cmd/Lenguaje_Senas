@@ -1,0 +1,44 @@
+{
+ "models": [
+  {
+   "model_id": "asl-signalpha-robust",
+   "language_id": "asl-US",
+   "dataset_id": "SignAlphaSet",
+   "version": "M19-robust",
+   "format": "onnx",
+   "classes": 26,
+   "input_dim": 1,
+   "seq_len": 1,
+   "normalization": "fixed_/255+square_crop",
+   "abstention_threshold": 0.5,
+   "metrics_note": "test F1 tight 0.9992 / loose-sim 0.9895 (M19)",
+   "file": "models/asl_robust.onnx",
+   "sha256": "91047e48625b9bcca3c48bd9c0eb2d43da79a790cd296a2e016060488f4a1ded",
+   "source_experiment": "m19_asl_signalpha_cnn_robust",
+   "input_shape": "batchx1x32x32",
+   "output_shape": "batchx26",
+   "input_type": "tensor(float)",
+   "contract_checked_v42": true
+  },
+  {
+   "model_id": "asl-dynamic-tcn",
+   "language_id": "asl-US",
+   "dataset_id": "ASL_dynamic",
+   "version": "M18",
+   "format": "onnx",
+   "classes": 31,
+   "input_dim": 90,
+   "seq_len": 32,
+   "normalization": "bodyrel90+scaler_train",
+   "abstention_threshold": 0.5,
+   "metrics_note": "test F1 0.9667 (M18, split aleatorio)",
+   "file": "models/asl_dynamic.onnx",
+   "sha256": "9627f392c3715b69bc5a6c490a3148456469afa8d95a00cf89741f06598d853c",
+   "source_experiment": "m18_asl_dynamic_tcn",
+   "input_shape": "batchx32x90",
+   "output_shape": "batchx31",
+   "input_type": "tensor(float)",
+   "contract_checked_v42": true
+  }
+ ]
+}

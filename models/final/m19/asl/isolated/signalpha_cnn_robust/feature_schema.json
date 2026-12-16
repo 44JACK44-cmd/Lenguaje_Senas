@@ -1,0 +1,5 @@
+{
+  "input_type": "image_32x32_grayscale",
+  "n_features": 1,
+  "representation": "signalpha_gray32_augmented_crops"
+}

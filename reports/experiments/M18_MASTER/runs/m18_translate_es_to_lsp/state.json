@@ -1,0 +1,33 @@
+{
+  "experiment": "m18_translate_es_to_lsp",
+  "dataset": "aprendo_parallel",
+  "branch": "LSP",
+  "arch": "transformer_seq2seq",
+  "profile": "standard",
+  "status": "completed",
+  "epoch": 55,
+  "epochs_total": 150,
+  "n_parameters": 868273,
+  "device": "cpu",
+  "seed": 4242,
+  "best_epoch": 30,
+  "best_val_macro_f1": 0.0,
+  "best_val_bleu": 0.25193654000254384,
+  "elapsed_s": 203.63290810585022,
+  "updated_at": "2026-12-15T19:17:54Z",
+  "n_train": 155,
+  "n_val": 32,
+  "error": null,
+  "last": {
+    "epoch": 55,
+    "train_loss": 0.64083347974285,
+    "val_loss": 0.0,
+    "val_accuracy": 0.0,
+    "val_macro_f1": 0.0,
+    "val_bleu": 0.22928288420779333,
+    "val_chrf": 0.15229216667320558,
+    "lr": 0.0007033683215378998
+  },
+  "eta_s": 358.2430790751069,
+  "sec_per_epoch": 3.770979779737967
+}

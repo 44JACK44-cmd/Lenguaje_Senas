@@ -1,0 +1,12 @@
+experiment,dataset,arch,representation,n_classes,n_epochs_run,n_best_epoch,augment,balanced,scheduler,init_from,val_accuracy,val_f1_macro,n_parameters,n_duration_seconds
+m15_aprendo_cnnbilstm_bodyrel90_standard,aprendo,cnnbilstm,bodyrel90,117,37,23,True,True,cosine,,0.07207207207207207,0.043938149972632734,110517,37.58582282066345
+m15_aprendo_tcn_bodyrel90_standard,aprendo,tcn,bodyrel90,117,32,18,True,True,cosine,,0.08558558558558559,0.06215267290848687,96182,37.23164176940918
+m15_aprendo_tcn_fromdgi,aprendo,tcn,bodyrel90,117,42,28,True,True,cosine,m15_dgi_tcn_bodyrel90_standard,0.14414414414414414,0.06638449147616252,96182,52.13891863822937
+m15_dgi_cnnbilstm_bodyrel90_standard,dgi,cnnbilstm,bodyrel90,184,50,36,True,True,cosine,,0.06476683937823834,0.03945332184047222,119160,69.78634905815125
+m15_dgi_tcn_bodyrel90_extended,dgi,tcn,bodyrel90,184,53,33,True,True,cosine,,0.10880829015544041,0.06334603236701139,100537,154.2042315006256
+m15_dgi_tcn_bodyrel90_standard,dgi,tcn,bodyrel90,184,51,37,True,True,cosine,,0.10362694300518134,0.06190139833470405,100537,86.60974764823914
+m15_dgi_tcn_fromaprendo,dgi,tcn,bodyrel90,184,36,22,True,True,cosine,m15_aprendo_tcn_bodyrel90_standard,0.08808290155440414,0.05855378872011495,100537,93.63133955001831
+m15_dgi_tcn_hands156_standard,dgi,tcn,hands156,184,56,42,True,True,cosine,,0.06735751295336788,0.03572284116992797,104761,98.00618147850037
+m15_dgi_tcn_standard,dgi,tcn,bodyrel90,184,32,18,False,False,cosine,,0.18393782383419688,0.07735758889061868,100537,62.78537464141846
+m15_dgi_tcn_velocity180_standard,dgi,tcn,velocity180,184,38,24,True,True,cosine,,0.08290155440414508,0.04512077380668086,106297,69.46317219734192
+m15_dgi_transformer_bodyrel90_standard,dgi,transformer,bodyrel90,184,29,15,True,True,cosine,,0.05958549222797927,0.042478189004047665,54472,63.43441081047058

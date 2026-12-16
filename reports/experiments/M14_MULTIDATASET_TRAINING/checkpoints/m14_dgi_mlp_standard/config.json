@@ -1,0 +1,15 @@
+{
+  "dataset": "dgi",
+  "branch": "LSP",
+  "arch": "mlp",
+  "profile": {
+    "epochs": 60,
+    "batch": 32,
+    "lr": 0.001,
+    "patience": 14
+  },
+  "seed": 4242,
+  "n_vocab": 99,
+  "n_parameters": 92003,
+  "device": "cpu"
+}

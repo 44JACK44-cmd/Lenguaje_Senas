@@ -1,0 +1,32 @@
+# Datasets: no se redistribuyen (ver README — descarga desde Mendeley, DOI 10.17632/8fmvr9m98w)
+data/
+*.zip
+*.partial
+*.avi
+
+# Artefactos pesados de entrenamiento (los modelos finales ONNX sí van, ver excepción)
+*.pt
+*.pth
+*.npz
+*.onnx
+!android/app/src/main/assets/models/*.onnx
+*.apk
+*.aab
+
+# Builds y cachés locales
+.gradle/
+**/build/
+android/.gradle/
+android/app/build/
+__pycache__/
+*.pyc
+
+# Config local del build Android (generada por máquina)
+android/local.properties
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

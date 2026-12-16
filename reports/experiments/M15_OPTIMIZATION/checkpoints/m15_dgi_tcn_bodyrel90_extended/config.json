@@ -1,0 +1,21 @@
+{
+  "dataset": "dgi",
+  "branch": "LSP",
+  "arch": "tcn",
+  "representation": "bodyrel90",
+  "profile": {
+    "epochs": 100,
+    "batch": 32,
+    "lr": 0.001,
+    "patience": 20
+  },
+  "seed": 4242,
+  "augment": true,
+  "balanced": true,
+  "scheduler": "cosine",
+  "init_from": null,
+  "m15_transfer": null,
+  "vocab_min_train": 3,
+  "n_parameters": 100537,
+  "device": "cpu"
+}

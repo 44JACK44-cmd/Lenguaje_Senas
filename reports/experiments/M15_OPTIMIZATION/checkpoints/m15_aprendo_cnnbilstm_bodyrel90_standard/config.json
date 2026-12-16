@@ -1,0 +1,21 @@
+{
+  "dataset": "aprendo",
+  "branch": "LSP",
+  "arch": "cnnbilstm",
+  "representation": "bodyrel90",
+  "profile": {
+    "epochs": 60,
+    "batch": 32,
+    "lr": 0.001,
+    "patience": 14
+  },
+  "seed": 4242,
+  "augment": true,
+  "balanced": true,
+  "scheduler": "cosine",
+  "init_from": null,
+  "m15_transfer": null,
+  "vocab_min_train": 3,
+  "n_parameters": 110517,
+  "device": "cpu"
+}

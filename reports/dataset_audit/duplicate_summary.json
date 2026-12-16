@@ -1,0 +1,32 @@
+{
+  "ASL_dynamic": {
+    "n_files": 27663,
+    "n_unique": 27377,
+    "n_duplicate_groups": 286,
+    "n_duplicate_extra_files": 286
+  },
+  "SignAlphaSet": {
+    "n_files": 26000,
+    "n_unique": 26000,
+    "n_duplicate_groups": 0,
+    "n_duplicate_extra_files": 0
+  },
+  "LSP-PUCP-DGI156": {
+    "n_files": 3684,
+    "n_unique": 3684,
+    "n_duplicate_groups": 0,
+    "n_duplicate_extra_files": 0
+  },
+  "LSP-Aprendo-En-Casa-2020": {
+    "n_files": 2281,
+    "n_unique": 2281,
+    "n_duplicate_groups": 0,
+    "n_duplicate_extra_files": 0
+  },
+  "LSP-Aprendo-Videos": {
+    "n_files": 2283,
+    "n_unique": 2283,
+    "n_duplicate_groups": 0,
+    "n_duplicate_extra_files": 0
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "arch": "bilstm_attn",
+  "feature": "gloss_tokens<->spanish_tokens",
+  "representation": null,
+  "n_features": 0,
+  "n_classes": 177
+}

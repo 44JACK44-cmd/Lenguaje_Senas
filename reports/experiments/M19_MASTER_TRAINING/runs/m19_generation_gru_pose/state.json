@@ -1,0 +1,32 @@
+{
+  "experiment": "m19_generation_gru_pose",
+  "dataset": "dgi+aprendo_isolated",
+  "branch": "LSP",
+  "arch": "gru_pose_generator",
+  "profile": "standard",
+  "status": "completed",
+  "epoch": 30,
+  "epochs_total": 30,
+  "n_parameters": 138778,
+  "device": "cpu",
+  "seed": 4242,
+  "best_epoch": 29,
+  "best_val_macro_f1": 0.0,
+  "best_val_recon_mse": 0.11599816555785343,
+  "elapsed_s": 928.3081245422363,
+  "updated_at": "2026-12-15T22:14:47Z",
+  "n_train": 2279,
+  "n_val": 485,
+  "error": null,
+  "last": {
+    "epoch": 30,
+    "train_loss": 0.16386818240129827,
+    "val_loss": 0.11599843168313287,
+    "val_accuracy": 0.0,
+    "val_macro_f1": 0.0,
+    "lr": 0.0,
+    "metric_type": "pose_recon_mse"
+  },
+  "eta_s": 0.0,
+  "sec_per_epoch": 32.01062498421505
+}

@@ -1,0 +1,33 @@
+{
+  "experiment": "m18_cont_tcn_ctc_sslinit",
+  "dataset": "dgi+aprendo",
+  "branch": "LSP",
+  "arch": "tcn_ssl",
+  "profile": "standard",
+  "status": "training",
+  "epoch": 31,
+  "epochs_total": 100,
+  "n_parameters": 99562,
+  "device": "cpu",
+  "seed": 4242,
+  "best_epoch": 1,
+  "best_val_macro_f1": 0.0,
+  "best_val_cer": 1.0,
+  "elapsed_s": 41.768078327178955,
+  "updated_at": "2026-12-15T19:07:31.572949+00:00",
+  "n_train": 252,
+  "n_val": 10,
+  "error": null,
+  "last": {
+    "epoch": 31,
+    "train_loss": 1.4769467399233864,
+    "val_loss": 0.0,
+    "val_accuracy": 0.0,
+    "val_macro_f1": 0.0,
+    "val_cer": 1.0,
+    "val_exact": 0.0,
+    "lr": 0.0007810416889260655
+  },
+  "eta_s": 96.06658015251159,
+  "sec_per_epoch": 1.3922692775726317
+}

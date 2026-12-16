@@ -1,0 +1,15 @@
+{
+  "dataset": "aprendo",
+  "branch": "LSP",
+  "arch": "tcn",
+  "profile": {
+    "epochs": 60,
+    "batch": 32,
+    "lr": 0.001,
+    "patience": 14
+  },
+  "seed": 4242,
+  "n_vocab": 71,
+  "n_parameters": 93192,
+  "device": "cpu"
+}

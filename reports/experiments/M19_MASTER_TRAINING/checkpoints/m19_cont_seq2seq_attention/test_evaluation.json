@@ -1,0 +1,12 @@
+{
+  "winner_experiment": "m19_cont_seq2seq_attention",
+  "selection_rule": "best validation complete CER among M19 continuous (seq2seq 0.9355 vs conformer/cnnbilstm 1.0); tie-break not needed",
+  "n_test_evaluated_once": true,
+  "n_test_complete": 11,
+  "n_test_token_cer_complete": 1.1875,
+  "n_test_exact_match_rate_complete": 0.0,
+  "n_test_filtered_secondary": 113,
+  "n_test_token_cer_filtered_secondary": 1.1023391812865497,
+  "n_test_exact_match_rate_filtered_secondary": 0.0,
+  "n_inference_seconds_test_complete": 0.08959099999628961
+}

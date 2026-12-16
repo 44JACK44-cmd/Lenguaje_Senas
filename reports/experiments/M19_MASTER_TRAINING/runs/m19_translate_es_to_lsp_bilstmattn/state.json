@@ -1,0 +1,33 @@
+{
+  "experiment": "m19_translate_es_to_lsp_bilstmattn",
+  "dataset": "aprendo_parallel",
+  "branch": "LSP",
+  "arch": "bilstm_attn",
+  "profile": "standard",
+  "status": "completed",
+  "epoch": 31,
+  "epochs_total": 150,
+  "n_parameters": 1479473,
+  "device": "cpu",
+  "seed": 4242,
+  "best_epoch": 6,
+  "best_val_macro_f1": 0.0,
+  "best_val_bleu": 0.23288152262239048,
+  "elapsed_s": 131.6828577518463,
+  "updated_at": "2026-12-15T20:31:07Z",
+  "n_train": 155,
+  "n_val": 32,
+  "error": null,
+  "last": {
+    "epoch": 31,
+    "train_loss": 0.960689817705462,
+    "val_loss": 0.0,
+    "val_accuracy": 0.0,
+    "val_macro_f1": 0.0,
+    "val_bleu": 0.2248286383204225,
+    "val_chrf": 0.10859387083740005,
+    "lr": 0.0008982649590120977
+  },
+  "eta_s": 522.342002415657,
+  "sec_per_epoch": 4.38942859172821
+}

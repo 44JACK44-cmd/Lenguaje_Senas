@@ -1,0 +1,15 @@
+{
+  "exported_model": "lsp/sign_generation",
+  "source_experiment": "m19_generation_gru_pose",
+  "model_pt_sha256": "0a5f2d93b969bc9aecb5ce857c3ffb93ad8fffe552b91f98c14a01095acba2da",
+  "scaler": {
+    "type": "per_feature_mean_std_train_only",
+    "file": "scaler_train_only.npz",
+    "sha256": "8023c2da0cae4dbca3afa900f9a007fd2c582620ee3768d436e9676c46499e02"
+  },
+  "frozen_at": "2026-12-15T22:15:35.021202+00:00",
+  "label_status": "PROVISIONAL_UNVERIFIED",
+  "human_verified": false,
+  "n_discard_original": 0,
+  "note": "conditional pose reconstruction model; NOT validated signing generation"
+}

@@ -1,0 +1,7 @@
+{
+  "arch": "seq2seq",
+  "feature": "bodyrel90",
+  "representation": "bodyrel90_variable",
+  "n_features": 90,
+  "n_classes": 166
+}

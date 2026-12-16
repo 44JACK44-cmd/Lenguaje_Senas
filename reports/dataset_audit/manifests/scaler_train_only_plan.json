@@ -1,0 +1,20 @@
+{
+  "phase": 5,
+  "fit_source": "training_manifest_only",
+  "forbidden": [
+    "validation",
+    "test",
+    "all_dataset",
+    "LSP+ASL joint"
+  ],
+  "scaler_values_created": false,
+  "no_training": true,
+  "per_dataset_separate": true,
+  "per_language_separate": true,
+  "datasets": [
+    "ASL_dynamic",
+    "SignAlphaSet",
+    "LSP-PUCP-DGI156",
+    "LSP-Aprendo-En-Casa-2020"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "kind": "tcn_ssl",
+  "arch": "tcn_ssl",
+  "representation": "bodyrel90_variable",
+  "epochs": 100,
+  "patience": 30,
+  "init_ssl": true,
+  "n_parameters": 99562,
+  "device": "cpu",
+  "seed": 4242
+}

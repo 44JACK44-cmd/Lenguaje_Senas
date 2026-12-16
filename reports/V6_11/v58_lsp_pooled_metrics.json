@@ -1,0 +1,70 @@
+{
+  "experiment": "v58_lsp_pooled",
+  "task": "pooled_lsp_isolated_tcn_augmented",
+  "datasets": [
+    "DGI156",
+    "Aprendo"
+  ],
+  "label_status": "PROVISIONAL_UNVERIFIED",
+  "n_classes": 152,
+  "best_epoch": 41,
+  "epochs_run": 50,
+  "validation": {
+    "f1_macro_pooled": 0.025347674986321195,
+    "accuracy_pooled": 0.07422680412371134,
+    "n": 485,
+    "per_dataset": {
+      "dgi": {
+        "f1_macro": 0.020982704276342707,
+        "accuracy": 0.08888888888888889,
+        "n": 315
+      },
+      "aprendo": {
+        "f1_macro": 0.015751000307787012,
+        "accuracy": 0.047058823529411764,
+        "n": 170
+      }
+    }
+  },
+  "test_once": {
+    "f1_macro_pooled": 0.015065761306362812,
+    "accuracy_pooled": 0.07746478873239436,
+    "n": 426,
+    "per_dataset": {
+      "dgi": {
+        "f1_macro": 0.00974205407843852,
+        "accuracy": 0.08196721311475409,
+        "n": 366
+      },
+      "aprendo": {
+        "f1_macro": 0.010964912280701754,
+        "accuracy": 0.05,
+        "n": 60
+      }
+    }
+  },
+  "n_parameters": 65624,
+  "duration_seconds": 239.29998445510864,
+  "checkpoint_sha256": "6210d0b7dcd9bcccdd69752611e8f90b9120fdc9c61db13837672a2a4a39adc1",
+  "status_final": "completed",
+  "config": {
+    "task": "pooled_lsp_isolated_tcn_augmented",
+    "datasets": [
+      "DGI156 (M14 cache)",
+      "Aprendo (M14 cache)"
+    ],
+    "vocab_rule": "normalized gloss, >= 5 pooled train",
+    "augmentation": "x2 geom (train only)",
+    "in_dim": 90,
+    "n_classes": 152,
+    "epochs": 50,
+    "patience": 12,
+    "lr": 0.001,
+    "batch": 64,
+    "seed": 5801,
+    "label_status": "PROVISIONAL_UNVERIFIED",
+    "selection": "pooled validation macro-F1",
+    "test_policy": "once at end + per-dataset slices"
+  },
+  "adoption_rule": "ship as selectable mode only if per-dataset val slices are competitive with M17 winners (DGI test F1 0.0536 / Aprendo 0.0314 as reference)"
+}

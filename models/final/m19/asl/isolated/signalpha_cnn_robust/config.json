@@ -1,0 +1,16 @@
+{
+  "source_experiment": "m19_asl_signalpha_cnn_robust",
+  "dataset": "asl_alpha",
+  "language": "ASL",
+  "branch": "asl",
+  "arch": "cnn",
+  "kind": "cnn",
+  "feature": "signalpha_gray32_augmented_crops",
+  "n_classes": 26,
+  "n_features": 1,
+  "calibration": {
+    "temperature": 1.0,
+    "abstention_threshold": 0.5
+  },
+  "note": "trained with random square-crop/background augmentation (webcam-like loose crops); same AslCNN architecture as M14 frozen model"
+}

@@ -1,0 +1,70 @@
+{
+  "isolated": {
+    "dgi": {
+      "experiment": "m18_dgi_tcn_sslinit",
+      "dataset": "dgi",
+      "n_test_evaluated_once": true,
+      "n_test": 432,
+      "n_test_accuracy": 0.1111111111111111,
+      "n_test_precision_macro": 0.03870941144118651,
+      "n_test_recall_macro": 0.033403175930349846,
+      "n_test_f1_macro": 0.04191670168557688,
+      "n_test_correct": 48,
+      "n_winner_val_macro_f1": 0.0720007741804475,
+      "n_temperature_fitted_on_validation": 1.5,
+      "n_abstention_threshold": 0.08096590638160706,
+      "n_test_coverage": 0.5532407407407407,
+      "n_test_accuracy_when_covered": 0.17154811715481172,
+      "n_inference_ms_per_sample_test": 0.2629682870368318,
+      "n_classes_recall_zero_test": 163
+    },
+    "aprendo": {
+      "experiment": "m18_aprendo_tcn_sslinit",
+      "dataset": "aprendo",
+      "n_test_evaluated_once": true,
+      "n_test": 82,
+      "n_test_accuracy": 0.04878048780487805,
+      "n_test_precision_macro": 0.017094017094017096,
+      "n_test_recall_macro": 0.010921177587844253,
+      "n_test_f1_macro": 0.025428571428571425,
+      "n_test_correct": 4,
+      "n_winner_val_macro_f1": 0.032951205173427395,
+      "n_temperature_fitted_on_validation": 5.0,
+      "n_abstention_threshold": 0.020774252712726593,
+      "n_test_coverage": 0.5121951219512195,
+      "n_test_accuracy_when_covered": 0.047619047619047616,
+      "n_inference_ms_per_sample_test": 0.3914170731327542,
+      "n_classes_recall_zero_test": 114
+    },
+    "asl_dynamic": {
+      "experiment": "m18_asl_dynamic_tcn",
+      "dataset": "asl_dynamic",
+      "n_test_evaluated_once": true,
+      "n_test": 62,
+      "n_test_accuracy": 0.967741935483871,
+      "n_test_precision_macro": 0.9731182795698924,
+      "n_test_recall_macro": 0.967741935483871,
+      "n_test_f1_macro": 0.9666666666666667,
+      "n_test_correct": 60,
+      "n_winner_val_macro_f1": 0.8735632183908045,
+      "n_temperature_fitted_on_validation": 1.0,
+      "n_abstention_threshold": 0.8914068937301636,
+      "n_test_coverage": 0.5161290322580645,
+      "n_test_accuracy_when_covered": 1.0,
+      "n_inference_ms_per_sample_test": 0.4580580645133816,
+      "n_classes_recall_zero_test": 0
+    }
+  },
+  "continuous": {
+    "winner_experiment": "m18_cont_tcn_ctc_sslinit",
+    "kind": "tcn_ssl",
+    "selection_rule": "best val complete CER, tie-break filtered CER",
+    "n_test_complete": 11,
+    "n_test_token_cer_complete": 1.0,
+    "n_test_exact_match_rate_complete": 0.0,
+    "n_test_filtered_sequences_secondary": 113,
+    "n_test_token_cer_filtered_secondary": 1.0,
+    "n_winner_val_cer_complete": 1.0,
+    "n_inference_seconds_test_complete": 0.04562499999883585
+  }
+}

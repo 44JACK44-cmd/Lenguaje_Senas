@@ -1,0 +1,15 @@
+{
+  "exported_model": "lsp/isolated/dgi156_contrastive",
+  "source_experiment": "m19_dgi_tcn_contrastive",
+  "model_pt_sha256": "c1dabb53f49855cd59af20ee72890cbe312478f680a52eebd2b3a000a6f3c0c0",
+  "scaler": {
+    "type": "per_feature_mean_std_train_only",
+    "file": "scaler_train_only.npz",
+    "sha256": "f92555f8e3823ab98299694bb9801d26af3b6dcf52c429ec700a9c6daf18c497"
+  },
+  "frozen_at": "2026-12-15T22:15:34.884196+00:00",
+  "label_status": "PROVISIONAL_UNVERIFIED",
+  "human_verified": false,
+  "n_discard_original": 0,
+  "note": ""
+}

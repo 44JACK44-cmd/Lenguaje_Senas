@@ -1,0 +1,7 @@
+{
+  "arch": "resnet_small",
+  "feature": "signalpha_gray32",
+  "representation": null,
+  "n_features": 1,
+  "n_classes": 26
+}

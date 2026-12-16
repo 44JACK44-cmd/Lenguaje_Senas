@@ -1,0 +1,32 @@
+{
+  "experiment": "m19_ssl_contrastive",
+  "dataset": "lsp_ssl_pool",
+  "branch": "LSP",
+  "arch": "contrastive_tcn",
+  "profile": "standard",
+  "status": "completed",
+  "epoch": 30,
+  "epochs_total": 30,
+  "n_parameters": 94947,
+  "device": "cpu",
+  "seed": 4242,
+  "best_epoch": 28,
+  "best_val_macro_f1": 0.0,
+  "best_val_contrastive_loss": 1.7738963177329616,
+  "elapsed_s": 419.53372263908386,
+  "updated_at": "2026-12-15T19:56:12.384824+00:00",
+  "n_train": 2778,
+  "n_val": 608,
+  "error": null,
+  "last": {
+    "epoch": 30,
+    "train_loss": 1.4323802364224405,
+    "val_loss": 1.7748466290925677,
+    "val_accuracy": 0.0,
+    "val_macro_f1": 0.0,
+    "lr": 0.0,
+    "metric_type": "contrastive_nce"
+  },
+  "eta_s": 0.0,
+  "sec_per_epoch": 14.466680091002893
+}

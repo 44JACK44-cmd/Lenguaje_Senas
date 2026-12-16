@@ -1,0 +1,31 @@
+{
+  "dataset": "aprendo",
+  "winner_experiment": "m16_aprendo_tcn_fromdgi_focal",
+  "arch": "tcn",
+  "representation": "bodyrel90",
+  "loss": "focal",
+  "selection_rule": "best validation macro-F1 among eligible M16 runs (vocab>=3, non-CV); test not used",
+  "n_test_evaluated_once": true,
+  "n_test": 82,
+  "n_test_accuracy": 0.06097560975609756,
+  "n_test_precision_macro": 0.01566951566951567,
+  "n_test_recall_macro": 0.01994301994301994,
+  "n_test_f1_macro": 0.031446540880503145,
+  "n_test_correct": 5,
+  "n_winner_val_macro_f1": 0.06696200739679001,
+  "n_temperature_fitted_on_validation": 3.0,
+  "n_abstention_threshold_calibrated_median_val_confidence": 0.0673113465309143,
+  "n_test_coverage_at_threshold": 0.4024390243902439,
+  "n_test_accuracy_when_covered": 0.15151515151515152,
+  "n_inference_ms_per_sample_test": 0.2980975610049294,
+  "n_classes_recall_zero_test": 114,
+  "n_ranked_candidates": [
+    {
+      "experiment": "m16_aprendo_tcn_fromdgi_focal",
+      "val_f1": 0.06696200739679001
+    }
+  ],
+  "n_parameters": 96182,
+  "n_label_status": "PROVISIONAL_UNVERIFIED",
+  "n_discard_original": 0
+}

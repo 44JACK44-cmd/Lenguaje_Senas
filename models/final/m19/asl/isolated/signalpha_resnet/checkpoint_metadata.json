@@ -1,0 +1,14 @@
+{
+  "exported_model": "asl/isolated/signalpha_resnet",
+  "source_experiment": "m19_asl_signalpha_resnet",
+  "model_pt_sha256": "df95a1054f1b5e9d9bdcab8d90a0b4c9aaa153d2f090d2e0e94d511d2ca2c08f",
+  "scaler": {
+    "type": "none_token_sequences_or_fixed",
+    "file": null
+  },
+  "frozen_at": "2026-12-15T22:15:35.045084+00:00",
+  "label_status": "PROVISIONAL_UNVERIFIED",
+  "human_verified": false,
+  "n_discard_original": 0,
+  "note": ""
+}

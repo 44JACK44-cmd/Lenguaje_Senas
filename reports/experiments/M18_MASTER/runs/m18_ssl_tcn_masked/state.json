@@ -1,0 +1,33 @@
+{
+  "experiment": "m18_ssl_tcn_masked",
+  "dataset": "dgi+aprendo_train",
+  "branch": "LSP",
+  "arch": "ssl_tcn_masked",
+  "profile": "standard",
+  "status": "completed",
+  "epoch": 40,
+  "epochs_total": 40,
+  "n_parameters": 94557,
+  "device": "cpu",
+  "seed": 4242,
+  "best_epoch": 40,
+  "best_val_macro_f1": 0.0,
+  "best_val_recon_mse": 0.1721477823741452,
+  "elapsed_s": 182.8495774269104,
+  "updated_at": "2026-12-15T18:59:50.721052+00:00",
+  "n_train": 2680,
+  "n_val": 608,
+  "error": null,
+  "last": {
+    "epoch": 40,
+    "train_loss": 0.2706968466737377,
+    "val_loss": 0.1721477823741452,
+    "val_accuracy": 0.0,
+    "val_macro_f1": 0.0,
+    "lr": 0.0,
+    "epoch_seconds": 0.0,
+    "metric_type": "masked_recon_mse"
+  },
+  "eta_s": 0.0,
+  "sec_per_epoch": 4.688450703254113
+}

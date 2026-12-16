@@ -1,0 +1,18 @@
+{
+  "experiment": "m18_dgi_tcn_sslinit",
+  "dataset": "dgi",
+  "n_test_evaluated_once": true,
+  "n_test": 432,
+  "n_test_accuracy": 0.1111111111111111,
+  "n_test_precision_macro": 0.03870941144118651,
+  "n_test_recall_macro": 0.033403175930349846,
+  "n_test_f1_macro": 0.04191670168557688,
+  "n_test_correct": 48,
+  "n_winner_val_macro_f1": 0.0720007741804475,
+  "n_temperature_fitted_on_validation": 1.5,
+  "n_abstention_threshold": 0.08096590638160706,
+  "n_test_coverage": 0.5532407407407407,
+  "n_test_accuracy_when_covered": 0.17154811715481172,
+  "n_inference_ms_per_sample_test": 0.2629682870368318,
+  "n_classes_recall_zero_test": 163
+}

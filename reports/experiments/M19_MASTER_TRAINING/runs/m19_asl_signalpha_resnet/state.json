@@ -1,0 +1,31 @@
+{
+  "experiment": "m19_asl_signalpha_resnet",
+  "dataset": "asl_alpha",
+  "branch": "ASL",
+  "arch": "resnet_small",
+  "profile": "fast",
+  "status": "completed",
+  "epoch": 8,
+  "epochs_total": 15,
+  "n_parameters": 539130,
+  "device": "cpu",
+  "seed": 4242,
+  "best_epoch": 2,
+  "best_val_macro_f1": 1.0,
+  "elapsed_s": 3310.6796157360077,
+  "updated_at": "2026-12-15T21:58:45Z",
+  "n_train": 18200,
+  "n_val": 3900,
+  "error": null,
+  "last": {
+    "epoch": 8,
+    "train_loss": 0.36679398941469715,
+    "train_accuracy": 0.9999450549450549,
+    "val_loss": 0.0,
+    "val_accuracy": 1.0,
+    "val_macro_f1": 1.0,
+    "lr": 0.0008954715367323468
+  },
+  "eta_s": 3310.6796157360077,
+  "sec_per_epoch": 472.95423081942965
+}

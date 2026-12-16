@@ -1,0 +1,23 @@
+{
+  "dataset": "dgi",
+  "branch": "LSP",
+  "arch": "tcn",
+  "representation": "bodyrel90",
+  "profile": {
+    "epochs": 60,
+    "batch": 32,
+    "lr": 0.001,
+    "patience": 14
+  },
+  "seed": 4242,
+  "augment": false,
+  "balanced": false,
+  "scheduler": "cosine",
+  "init_ssl": "reports/experiments/M19_MASTER_TRAINING/checkpoints/m19_ssl_contrastive/encoder_best.pt",
+  "ssl_transfer": {
+    "source": "reports/experiments/M19_MASTER_TRAINING/checkpoints/m19_ssl_contrastive/encoder_best.pt",
+    "n_copied_tensors": 18
+  },
+  "n_parameters": 100537,
+  "device": "cpu"
+}

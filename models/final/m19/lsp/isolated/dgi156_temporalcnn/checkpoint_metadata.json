@@ -1,0 +1,15 @@
+{
+  "exported_model": "lsp/isolated/dgi156_temporalcnn",
+  "source_experiment": "m19_dgi_temporalcnn",
+  "model_pt_sha256": "7fc25be32792da9cd3c720158e621c09cbf9978a49858871e0f7bdae67ab03d6",
+  "scaler": {
+    "type": "per_feature_mean_std_train_only",
+    "file": "scaler_train_only.npz",
+    "sha256": "f92555f8e3823ab98299694bb9801d26af3b6dcf52c429ec700a9c6daf18c497"
+  },
+  "frozen_at": "2026-12-15T22:15:34.818584+00:00",
+  "label_status": "PROVISIONAL_UNVERIFIED",
+  "human_verified": false,
+  "n_discard_original": 0,
+  "note": "best M19 DGI val among new archs; incumbent frozen M17 remains final LSP"
+}

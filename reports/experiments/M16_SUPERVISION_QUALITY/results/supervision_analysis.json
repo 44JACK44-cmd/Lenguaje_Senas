@@ -1,0 +1,3425 @@
+{
+  "dgi": {
+    "n_candidates_used": 8,
+    "winner_m15": "m15_dgi_tcn_standard",
+    "group_counts_train_val": {
+      "A": 972,
+      "C": 1141,
+      "B": 793
+    },
+    "top_error_classes_val_winner": [
+      {
+        "label": "MAMÁ",
+        "support_val": 20,
+        "errors_val": 20
+      },
+      {
+        "label": "OTRA-VEZ",
+        "support_val": 19,
+        "errors_val": 18
+      },
+      {
+        "label": "SE-FUE",
+        "support_val": 16,
+        "errors_val": 16
+      },
+      {
+        "label": "CAMINAR",
+        "support_val": 20,
+        "errors_val": 14
+      },
+      {
+        "label": "YO",
+        "support_val": 21,
+        "errors_val": 14
+      },
+      {
+        "label": "DOS",
+        "support_val": 13,
+        "errors_val": 11
+      },
+      {
+        "label": "PUES",
+        "support_val": 11,
+        "errors_val": 11
+      },
+      {
+        "label": "CAER",
+        "support_val": 9,
+        "errors_val": 9
+      },
+      {
+        "label": "ENFERMA",
+        "support_val": 9,
+        "errors_val": 9
+      },
+      {
+        "label": "SÍ",
+        "support_val": 9,
+        "errors_val": 9
+      },
+      {
+        "label": "TERMINAR",
+        "support_val": 8,
+        "errors_val": 8
+      },
+      {
+        "label": "LUEGO",
+        "support_val": 9,
+        "errors_val": 8
+      },
+      {
+        "label": "DESPUÉS",
+        "support_val": 7,
+        "errors_val": 7
+      },
+      {
+        "label": "ELLA",
+        "support_val": 8,
+        "errors_val": 7
+      },
+      {
+        "label": "SALIR",
+        "support_val": 8,
+        "errors_val": 7
+      }
+    ],
+    "never_predicted_on_val_winner": [
+      "ALLÁ",
+      "AMIGOS",
+      "ANTES",
+      "BUSCAR",
+      "CABEZA",
+      "CAER",
+      "CUIDAR",
+      "CÓMO",
+      "DECIR",
+      "DESPUÉS",
+      "DOLOR",
+      "ENFERMA",
+      "HACER",
+      "J-U-A-N",
+      "MOCHILA",
+      "NIÑA",
+      "OK",
+      "PIENSO",
+      "PODER",
+      "PREGUNTAR",
+      "PUES",
+      "QUÉ-PASÓ_",
+      "SU",
+      "TEMA",
+      "VAMOS",
+      "VESTIR"
+    ],
+    "n_never_predicted_val": 26,
+    "recovery_candidate_classes_train_1_to_2_samples": [
+      {
+        "label": "-AY-QUE-MIEDO",
+        "n_train": 1
+      },
+      {
+        "label": "-NO-SABER",
+        "n_train": 1
+      },
+      {
+        "label": "-_YO_",
+        "n_train": 1
+      },
+      {
+        "label": "1-8-CM",
+        "n_train": 1
+      },
+      {
+        "label": "1-C-0-CM",
+        "n_train": 1
+      },
+      {
+        "label": "1.60-C-M",
+        "n_train": 2
+      },
+      {
+        "label": "1.96-C-M",
+        "n_train": 2
+      },
+      {
+        "label": "18.80",
+        "n_train": 1
+      },
+      {
+        "label": "190",
+        "n_train": 1
+      },
+      {
+        "label": "5",
+        "n_train": 1
+      },
+      {
+        "label": "A-ÉL",
+        "n_train": 1
+      },
+      {
+        "label": "AAAH",
+        "n_train": 1
+      },
+      {
+        "label": "AAAH!",
+        "n_train": 1
+      },
+      {
+        "label": "ABRIGAR",
+        "n_train": 2
+      },
+      {
+        "label": "ABRIGARSE",
+        "n_train": 1
+      },
+      {
+        "label": "ABRIR",
+        "n_train": 2
+      },
+      {
+        "label": "ABURRIDA",
+        "n_train": 2
+      },
+      {
+        "label": "ABURRIDO",
+        "n_train": 1
+      },
+      {
+        "label": "ACCIDENTALMENTE(-ASL)-Ó-POR-ERROR",
+        "n_train": 1
+      },
+      {
+        "label": "ACEPTAR",
+        "n_train": 1
+      },
+      {
+        "label": "ACERCAR",
+        "n_train": 1
+      },
+      {
+        "label": "ACERCAR-O-ENCONTRAR",
+        "n_train": 1
+      },
+      {
+        "label": "ACORDAR",
+        "n_train": 1
+      },
+      {
+        "label": "ADENTRO",
+        "n_train": 1
+      },
+      {
+        "label": "AFUERA-O-SALIR",
+        "n_train": 1
+      },
+      {
+        "label": "AGARRAR",
+        "n_train": 1
+      },
+      {
+        "label": "AH!",
+        "n_train": 2
+      },
+      {
+        "label": "AH-POR-AHÍ",
+        "n_train": 1
+      },
+      {
+        "label": "AH-SORPRESA",
+        "n_train": 1
+      },
+      {
+        "label": "AH-SÍ",
+        "n_train": 1
+      },
+      {
+        "label": "AH-SÍ,-HUMMM",
+        "n_train": 1
+      },
+      {
+        "label": "AH-YA-ENTENDÍ",
+        "n_train": 1
+      },
+      {
+        "label": "AH-YA-SÉ",
+        "n_train": 1
+      },
+      {
+        "label": "AH-YA-VEO",
+        "n_train": 1
+      },
+      {
+        "label": "AH-YA...SÍ",
+        "n_train": 1
+      },
+      {
+        "label": "AH_",
+        "n_train": 1
+      },
+      {
+        "label": "AH___",
+        "n_train": 1
+      },
+      {
+        "label": "AHÍ-DOS",
+        "n_train": 1
+      },
+      {
+        "label": "AJEMMMM",
+        "n_train": 1
+      },
+      {
+        "label": "AJÁ",
+        "n_train": 1
+      },
+      {
+        "label": "ALGUNAS-VECES",
+        "n_train": 1
+      },
+      {
+        "label": "ALISTAR",
+        "n_train": 1
+      },
+      {
+        "label": "ALLA",
+        "n_train": 1
+      },
+      {
+        "label": "ALLÍ",
+        "n_train": 2
+      },
+      {
+        "label": "ALTO(-ASL)",
+        "n_train": 1
+      },
+      {
+        "label": "AMA",
+        "n_train": 1
+      },
+      {
+        "label": "AMABLE",
+        "n_train": 2
+      },
+      {
+        "label": "AMOR",
+        "n_train": 2
+      },
+      {
+        "label": "ANDAS",
+        "n_train": 1
+      },
+      {
+        "label": "ANTES,-PASADO",
+        "n_train": 1
+      },
+      {
+        "label": "ANTIGUA",
+        "n_train": 1
+      },
+      {
+        "label": "APARECER",
+        "n_train": 2
+      },
+      {
+        "label": "APRENDER",
+        "n_train": 1
+      },
+      {
+        "label": "ASI-FUE",
+        "n_train": 1
+      },
+      {
+        "label": "ASÍ_",
+        "n_train": 1
+      },
+      {
+        "label": "AUTOMOVIL",
+        "n_train": 1
+      },
+      {
+        "label": "AY-NO",
+        "n_train": 1
+      },
+      {
+        "label": "AY-PUES",
+        "n_train": 2
+      },
+      {
+        "label": "AY-PUÉS",
+        "n_train": 1
+      },
+      {
+        "label": "AYUDARME",
+        "n_train": 1
+      },
+      {
+        "label": "AYY",
+        "n_train": 2
+      },
+      {
+        "label": "BESITO-DE-SALUDOS",
+        "n_train": 1
+      },
+      {
+        "label": "BICICLETA",
+        "n_train": 1
+      },
+      {
+        "label": "BIEN-BIEN-BIEN",
+        "n_train": 1
+      },
+      {
+        "label": "BIEN-O-BUENO",
+        "n_train": 1
+      },
+      {
+        "label": "BOLA(DE-CRISTAL)",
+        "n_train": 2
+      },
+      {
+        "label": "BOLA-(DE-CRISTAL)",
+        "n_train": 1
+      },
+      {
+        "label": "BOLA-IMAGEN-verbo",
+        "n_train": 1
+      },
+      {
+        "label": "BONITA",
+        "n_train": 1
+      },
+      {
+        "label": "BONITO(A)",
+        "n_train": 1
+      },
+      {
+        "label": "BRAZO",
+        "n_train": 1
+      },
+      {
+        "label": "BRILLAR",
+        "n_train": 1
+      },
+      {
+        "label": "BRUJA",
+        "n_train": 1
+      },
+      {
+        "label": "BUENO(A)",
+        "n_train": 1
+      },
+      {
+        "label": "BUENO(ASL)",
+        "n_train": 1
+      },
+      {
+        "label": "BUENO-BUENO",
+        "n_train": 1
+      },
+      {
+        "label": "BUSCA",
+        "n_train": 2
+      },
+      {
+        "label": "BUSCANDO",
+        "n_train": 1
+      },
+      {
+        "label": "C-_------P-E-D-R-I",
+        "n_train": 1
+      },
+      {
+        "label": "CAE",
+        "n_train": 1
+      },
+      {
+        "label": "CAE-NIEVE",
+        "n_train": 1
+      },
+      {
+        "label": "CALLADA",
+        "n_train": 1
+      },
+      {
+        "label": "CALLE",
+        "n_train": 1
+      },
+      {
+        "label": "CALOR_",
+        "n_train": 1
+      },
+      {
+        "label": "CAMBIAR-DE-TEMA",
+        "n_train": 1
+      },
+      {
+        "label": "CAMINA-CON-MULETAS",
+        "n_train": 1
+      },
+      {
+        "label": "CAMINAR---SE-FUE",
+        "n_train": 1
+      },
+      {
+        "label": "CAMINAR-CON-MULETAS",
+        "n_train": 1
+      },
+      {
+        "label": "CAMINAR-JUNTOS",
+        "n_train": 1
+      },
+      {
+        "label": "CAMINO",
+        "n_train": 1
+      },
+      {
+        "label": "CARA(ROSTRO)",
+        "n_train": 1
+      },
+      {
+        "label": "CARGANDO-MOCHILA",
+        "n_train": 1
+      },
+      {
+        "label": "CARPA",
+        "n_train": 2
+      },
+      {
+        "label": "CASADO",
+        "n_train": 1
+      },
+      {
+        "label": "CASAR-CASAR",
+        "n_train": 1
+      },
+      {
+        "label": "CASARME",
+        "n_train": 1
+      },
+      {
+        "label": "CERRAR",
+        "n_train": 1
+      },
+      {
+        "label": "CERRAR-CORTINA",
+        "n_train": 1
+      },
+      {
+        "label": "CHAU",
+        "n_train": 1
+      },
+      {
+        "label": "CHICA",
+        "n_train": 1
+      },
+      {
+        "label": "CHICO",
+        "n_train": 1
+      },
+      {
+        "label": "CHIQUITO",
+        "n_train": 2
+      },
+      {
+        "label": "CHOMPA",
+        "n_train": 1
+      },
+      {
+        "label": "COLEGIO",
+        "n_train": 1
+      },
+      {
+        "label": "COMPARAR",
+        "n_train": 1
+      },
+      {
+        "label": "COMPARTE",
+        "n_train": 1
+      },
+      {
+        "label": "CON",
+        "n_train": 2
+      },
+      {
+        "label": "CONTAR",
+        "n_train": 2
+      },
+      {
+        "label": "CONVERSAR",
+        "n_train": 1
+      },
+      {
+        "label": "CONVIVE-Ó-SE-JUNTÓ",
+        "n_train": 1
+      },
+      {
+        "label": "COPIAR_-IMITAR_",
+        "n_train": 1
+      },
+      {
+        "label": "CORAZÓN",
+        "n_train": 1
+      },
+      {
+        "label": "CORRE-COQUETA",
+        "n_train": 1
+      },
+      {
+        "label": "CORRER-LENTO",
+        "n_train": 1
+      },
+      {
+        "label": "CORRIENDO",
+        "n_train": 2
+      },
+      {
+        "label": "CORRIERON",
+        "n_train": 1
+      },
+      {
+        "label": "CORTAR",
+        "n_train": 1
+      },
+      {
+        "label": "CORTINA-ABIERTA",
+        "n_train": 1
+      },
+      {
+        "label": "CREER",
+        "n_train": 1
+      },
+      {
+        "label": "CUANDO",
+        "n_train": 2
+      },
+      {
+        "label": "CUENTA-(UNA-HISTORIA)",
+        "n_train": 1
+      },
+      {
+        "label": "CUERPO-O-TRONCO",
+        "n_train": 1
+      },
+      {
+        "label": "CUÁNDO",
+        "n_train": 1
+      },
+      {
+        "label": "CÓMO_",
+        "n_train": 2
+      },
+      {
+        "label": "DA-PASOS",
+        "n_train": 1
+      },
+      {
+        "label": "DAME",
+        "n_train": 1
+      },
+      {
+        "label": "DAR(ÁS)---DAR",
+        "n_train": 1
+      },
+      {
+        "label": "DE-COLORES",
+        "n_train": 1
+      },
+      {
+        "label": "DE-VERDAD",
+        "n_train": 1
+      },
+      {
+        "label": "DEBAJO",
+        "n_train": 1
+      },
+      {
+        "label": "DEBAJO-Ó-METERSE",
+        "n_train": 1
+      },
+      {
+        "label": "DEJAR",
+        "n_train": 1
+      },
+      {
+        "label": "DESAPARECIDO",
+        "n_train": 2
+      },
+      {
+        "label": "DESCUBRIR",
+        "n_train": 2
+      },
+      {
+        "label": "DESPUÉS-Ó-SIGUIENTE",
+        "n_train": 1
+      },
+      {
+        "label": "DESPÚES",
+        "n_train": 1
+      },
+      {
+        "label": "DESTRUIDO",
+        "n_train": 1
+      },
+      {
+        "label": "DICIEMBRE",
+        "n_train": 1
+      },
+      {
+        "label": "DIEZ---OTRO",
+        "n_train": 1
+      },
+      {
+        "label": "DIFUNDIR",
+        "n_train": 1
+      },
+      {
+        "label": "DIFÍCIL(ASL)",
+        "n_train": 1
+      },
+      {
+        "label": "DIGO",
+        "n_train": 2
+      },
+      {
+        "label": "DIJO",
+        "n_train": 1
+      },
+      {
+        "label": "DINERO",
+        "n_train": 2
+      },
+      {
+        "label": "DISTRAIDO",
+        "n_train": 1
+      },
+      {
+        "label": "DIVERTIR",
+        "n_train": 1
+      },
+      {
+        "label": "DORMIR",
+        "n_train": 1
+      },
+      {
+        "label": "DOS-JUNTOS",
+        "n_train": 1
+      },
+      {
+        "label": "DUDA",
+        "n_train": 2
+      },
+      {
+        "label": "DUDAR",
+        "n_train": 1
+      },
+      {
+        "label": "DÍA",
+        "n_train": 1
+      },
+      {
+        "label": "DÓNDE-DÓNDE",
+        "n_train": 1
+      },
+      {
+        "label": "ECHAR",
+        "n_train": 1
+      },
+      {
+        "label": "EEE--PERSONA",
+        "n_train": 1
+      },
+      {
+        "label": "EEEEH",
+        "n_train": 1
+      },
+      {
+        "label": "EEEH",
+        "n_train": 1
+      },
+      {
+        "label": "EEH_",
+        "n_train": 1
+      },
+      {
+        "label": "EH_",
+        "n_train": 1
+      },
+      {
+        "label": "EL-OTRO",
+        "n_train": 2
+      },
+      {
+        "label": "EL-OTRO-LE-RESPONDE",
+        "n_train": 1
+      },
+      {
+        "label": "EL-SEGUNDO",
+        "n_train": 1
+      },
+      {
+        "label": "EL-SIGUIENTE-DIA-O-MAÑANA",
+        "n_train": 1
+      },
+      {
+        "label": "ELEGANTE",
+        "n_train": 2
+      },
+      {
+        "label": "ELLA-(MUJER+ESA)",
+        "n_train": 1
+      },
+      {
+        "label": "ELLA-DECIR",
+        "n_train": 1
+      },
+      {
+        "label": "ELLOS",
+        "n_train": 2
+      },
+      {
+        "label": "EMOCIONAR",
+        "n_train": 1
+      },
+      {
+        "label": "EMPACAR",
+        "n_train": 2
+      },
+      {
+        "label": "EN-GRUPO",
+        "n_train": 1
+      },
+      {
+        "label": "ENAMORADO",
+        "n_train": 1
+      },
+      {
+        "label": "ENAMORAR",
+        "n_train": 1
+      },
+      {
+        "label": "ENCAJAR",
+        "n_train": 1
+      },
+      {
+        "label": "ENCONTRAR-O-ACERCAR",
+        "n_train": 1
+      },
+      {
+        "label": "ENCONTRARON",
+        "n_train": 1
+      },
+      {
+        "label": "ENCONTRARSE-O-ACERCARSE",
+        "n_train": 1
+      },
+      {
+        "label": "ENCUENTRA",
+        "n_train": 2
+      },
+      {
+        "label": "ENERO",
+        "n_train": 1
+      },
+      {
+        "label": "ENFERMAR",
+        "n_train": 2
+      },
+      {
+        "label": "ENFERMO",
+        "n_train": 1
+      },
+      {
+        "label": "ENGAÑARME",
+        "n_train": 1
+      },
+      {
+        "label": "ENTIENDO",
+        "n_train": 1
+      },
+      {
+        "label": "ENTRAMOS",
+        "n_train": 1
+      },
+      {
+        "label": "ENTRISTECER",
+        "n_train": 1
+      },
+      {
+        "label": "ENTUSIASMADA",
+        "n_train": 1
+      },
+      {
+        "label": "ERROR",
+        "n_train": 1
+      },
+      {
+        "label": "ESA",
+        "n_train": 2
+      },
+      {
+        "label": "ESA---ESA",
+        "n_train": 1
+      },
+      {
+        "label": "ESA-MUJER",
+        "n_train": 1
+      },
+      {
+        "label": "ESCAPAR",
+        "n_train": 1
+      },
+      {
+        "label": "ESCONDER",
+        "n_train": 2
+      },
+      {
+        "label": "ESCONDERSE",
+        "n_train": 2
+      },
+      {
+        "label": "ESCRIBIR",
+        "n_train": 1
+      },
+      {
+        "label": "ESCUCHAR",
+        "n_train": 1
+      },
+      {
+        "label": "ESCUCHAR-PSL",
+        "n_train": 1
+      },
+      {
+        "label": "ESE(A)",
+        "n_train": 1
+      },
+      {
+        "label": "ESE-(OTRO)-ÉL",
+        "n_train": 1
+      },
+      {
+        "label": "ESE-HOMBRE",
+        "n_train": 1
+      },
+      {
+        "label": "ESOS",
+        "n_train": 1
+      },
+      {
+        "label": "ESPERAR-O-DETENER",
+        "n_train": 1
+      },
+      {
+        "label": "ESPOSO(A)",
+        "n_train": 1
+      },
+      {
+        "label": "ESPOSO-O-CASAR",
+        "n_train": 1
+      },
+      {
+        "label": "ESTA-BIEN",
+        "n_train": 1
+      },
+      {
+        "label": "ESTAR",
+        "n_train": 1
+      },
+      {
+        "label": "ESTE(A)",
+        "n_train": 1
+      },
+      {
+        "label": "ESTEEEE-HUMMMM",
+        "n_train": 1
+      },
+      {
+        "label": "ESTO",
+        "n_train": 1
+      },
+      {
+        "label": "ESTUDIAR",
+        "n_train": 2
+      },
+      {
+        "label": "ESTÁN_",
+        "n_train": 1
+      },
+      {
+        "label": "EXPLICO",
+        "n_train": 1
+      },
+      {
+        "label": "FAMILIA",
+        "n_train": 1
+      },
+      {
+        "label": "FEBRERO",
+        "n_train": 1
+      },
+      {
+        "label": "FIN",
+        "n_train": 2
+      },
+      {
+        "label": "FINGIR",
+        "n_train": 1
+      },
+      {
+        "label": "FLACA",
+        "n_train": 2
+      },
+      {
+        "label": "FLACO",
+        "n_train": 2
+      },
+      {
+        "label": "FLACO-FLACO(REPETICIÓN)",
+        "n_train": 1
+      },
+      {
+        "label": "FREGADA",
+        "n_train": 2
+      },
+      {
+        "label": "FRIO",
+        "n_train": 1
+      },
+      {
+        "label": "FRIÓ",
+        "n_train": 1
+      },
+      {
+        "label": "FRÍO_",
+        "n_train": 1
+      },
+      {
+        "label": "FUE",
+        "n_train": 2
+      },
+      {
+        "label": "FUE-con-otro,-a-otro-lado",
+        "n_train": 1
+      },
+      {
+        "label": "FUERON",
+        "n_train": 1
+      },
+      {
+        "label": "FUERTE",
+        "n_train": 2
+      },
+      {
+        "label": "G-J-O-N",
+        "n_train": 1
+      },
+      {
+        "label": "GORDO(A)",
+        "n_train": 1
+      },
+      {
+        "label": "GRANDES",
+        "n_train": 2
+      },
+      {
+        "label": "GUAPA",
+        "n_train": 1
+      },
+      {
+        "label": "GUAPO",
+        "n_train": 1
+      },
+      {
+        "label": "GUARDAR-EN-LSP",
+        "n_train": 1
+      },
+      {
+        "label": "GUSTAS",
+        "n_train": 1
+      },
+      {
+        "label": "HABLANDO",
+        "n_train": 1
+      },
+      {
+        "label": "HABLARON",
+        "n_train": 1
+      },
+      {
+        "label": "HACER-PREGUNTAS",
+        "n_train": 1
+      },
+      {
+        "label": "HACER-UNA-LLAMADA",
+        "n_train": 1
+      },
+      {
+        "label": "HACER__",
+        "n_train": 1
+      },
+      {
+        "label": "HASTA-(ASL)",
+        "n_train": 1
+      },
+      {
+        "label": "HAY",
+        "n_train": 2
+      },
+      {
+        "label": "HIJAS",
+        "n_train": 1
+      },
+      {
+        "label": "HIJO(A)",
+        "n_train": 1
+      },
+      {
+        "label": "HIJO-HIJO",
+        "n_train": 1
+      },
+      {
+        "label": "HISTORIA",
+        "n_train": 1
+      },
+      {
+        "label": "HOLA",
+        "n_train": 2
+      },
+      {
+        "label": "HOY",
+        "n_train": 1
+      },
+      {
+        "label": "HUMMM-SÍ",
+        "n_train": 2
+      },
+      {
+        "label": "HUMMM-SÍ_",
+        "n_train": 1
+      },
+      {
+        "label": "HUMMMM",
+        "n_train": 1
+      },
+      {
+        "label": "HUMMMMM",
+        "n_train": 1
+      },
+      {
+        "label": "HUMMMMMM",
+        "n_train": 1
+      },
+      {
+        "label": "HUMMM_-PENSANTIVO",
+        "n_train": 1
+      },
+      {
+        "label": "HUMMM___",
+        "n_train": 1
+      },
+      {
+        "label": "IGUAL--IGUAL",
+        "n_train": 1
+      },
+      {
+        "label": "IMPORTA",
+        "n_train": 1
+      },
+      {
+        "label": "IR-fue",
+        "n_train": 1
+      },
+      {
+        "label": "IRSE",
+        "n_train": 2
+      },
+      {
+        "label": "J-H-N",
+        "n_train": 1
+      },
+      {
+        "label": "J-O-H-N",
+        "n_train": 2
+      },
+      {
+        "label": "J-O-H-N-Y-S-U-E",
+        "n_train": 1
+      },
+      {
+        "label": "J-O-N",
+        "n_train": 1
+      },
+      {
+        "label": "J-O-N-Y-S-U-E",
+        "n_train": 1
+      },
+      {
+        "label": "J-U-A-N-",
+        "n_train": 1
+      },
+      {
+        "label": "J-U-A-NNNN",
+        "n_train": 1
+      },
+      {
+        "label": "JNTOS",
+        "n_train": 1
+      },
+      {
+        "label": "JOVEN",
+        "n_train": 2
+      },
+      {
+        "label": "JOVENES",
+        "n_train": 2
+      },
+      {
+        "label": "JOVENES-(CHICAS)",
+        "n_train": 1
+      },
+      {
+        "label": "JUGUETÓN",
+        "n_train": 1
+      },
+      {
+        "label": "JUNTOS",
+        "n_train": 1
+      },
+      {
+        "label": "LA-ADIVINA-LE-RESPONDE_-QUÉ__",
+        "n_train": 1
+      },
+      {
+        "label": "LA-Ó-ESE",
+        "n_train": 1
+      },
+      {
+        "label": "LALLÍ",
+        "n_train": 1
+      },
+      {
+        "label": "LE-RESPONDE",
+        "n_train": 1
+      },
+      {
+        "label": "LEVANTAR",
+        "n_train": 1
+      },
+      {
+        "label": "LIGERO_-NO-HAY-NADA",
+        "n_train": 1
+      },
+      {
+        "label": "LINDO",
+        "n_train": 2
+      },
+      {
+        "label": "LISTO",
+        "n_train": 2
+      },
+      {
+        "label": "LLAMA",
+        "n_train": 1
+      },
+      {
+        "label": "LLAMANDO",
+        "n_train": 1
+      },
+      {
+        "label": "LLAMAR---LLAMAR",
+        "n_train": 1
+      },
+      {
+        "label": "LLAMAR-POR-TELEFONO",
+        "n_train": 1
+      },
+      {
+        "label": "LLAVE",
+        "n_train": 1
+      },
+      {
+        "label": "LLORA",
+        "n_train": 1
+      },
+      {
+        "label": "LLOVER---LLOVER",
+        "n_train": 1
+      },
+      {
+        "label": "LLOVER_",
+        "n_train": 1
+      },
+      {
+        "label": "LLUEVE-CON-FUERZA",
+        "n_train": 1
+      },
+      {
+        "label": "LLUVIA-MUCHO",
+        "n_train": 1
+      },
+      {
+        "label": "LO-DEJO",
+        "n_train": 1
+      },
+      {
+        "label": "LOS-DOS",
+        "n_train": 1
+      },
+      {
+        "label": "LUJO",
+        "n_train": 1
+      },
+      {
+        "label": "MANSION",
+        "n_train": 2
+      },
+      {
+        "label": "MARCA-DE-PREGUNTA",
+        "n_train": 1
+      },
+      {
+        "label": "MARZO",
+        "n_train": 1
+      },
+      {
+        "label": "MARZO(LSP)",
+        "n_train": 1
+      },
+      {
+        "label": "MATRIMONIO",
+        "n_train": 2
+      },
+      {
+        "label": "ME",
+        "n_train": 1
+      },
+      {
+        "label": "ME-DICE",
+        "n_train": 1
+      },
+      {
+        "label": "ME-DICEN",
+        "n_train": 1
+      },
+      {
+        "label": "ME-DIJO",
+        "n_train": 1
+      },
+      {
+        "label": "ME-PREGUNTA",
+        "n_train": 1
+      },
+      {
+        "label": "MEDIDA",
+        "n_train": 1
+      },
+      {
+        "label": "MEDIO",
+        "n_train": 1
+      },
+      {
+        "label": "MENTE-PREGUNTAR",
+        "n_train": 1
+      },
+      {
+        "label": "MES",
+        "n_train": 2
+      },
+      {
+        "label": "MESA",
+        "n_train": 2
+      },
+      {
+        "label": "MILES",
+        "n_train": 1
+      },
+      {
+        "label": "MIRA-MIRA",
+        "n_train": 1
+      },
+      {
+        "label": "MIRAR",
+        "n_train": 2
+      },
+      {
+        "label": "MIRO",
+        "n_train": 1
+      },
+      {
+        "label": "MISMA",
+        "n_train": 2
+      },
+      {
+        "label": "MUCHA",
+        "n_train": 1
+      },
+      {
+        "label": "MUCHAS-MUCHAS",
+        "n_train": 1
+      },
+      {
+        "label": "MUCHO",
+        "n_train": 2
+      },
+      {
+        "label": "MUCHOS",
+        "n_train": 1
+      },
+      {
+        "label": "MUJ----HOMBRE",
+        "n_train": 1
+      },
+      {
+        "label": "MUJER---MUJER",
+        "n_train": 1
+      },
+      {
+        "label": "MUJERES",
+        "n_train": 1
+      },
+      {
+        "label": "MUSCULOSO",
+        "n_train": 1
+      },
+      {
+        "label": "MUY",
+        "n_train": 1
+      },
+      {
+        "label": "MÁS",
+        "n_train": 2
+      },
+      {
+        "label": "MÁS-O-MENOS",
+        "n_train": 1
+      },
+      {
+        "label": "MÍ",
+        "n_train": 1
+      },
+      {
+        "label": "MÍ---MÍ---MÍ",
+        "n_train": 1
+      },
+      {
+        "label": "MÍA",
+        "n_train": 1
+      },
+      {
+        "label": "NACER---NACER",
+        "n_train": 1
+      },
+      {
+        "label": "NACER-NACER",
+        "n_train": 1
+      },
+      {
+        "label": "NADA",
+        "n_train": 1
+      },
+      {
+        "label": "NADA-DE-NADA",
+        "n_train": 1
+      },
+      {
+        "label": "NADA-MÁS-O-TERMINAR",
+        "n_train": 1
+      },
+      {
+        "label": "NADIE",
+        "n_train": 1
+      },
+      {
+        "label": "NECESITAR",
+        "n_train": 1
+      },
+      {
+        "label": "NIEVE",
+        "n_train": 1
+      },
+      {
+        "label": "NIÑOS(AS)",
+        "n_train": 1
+      },
+      {
+        "label": "NO---NO--NO",
+        "n_train": 2
+      },
+      {
+        "label": "NO-ENTENDER",
+        "n_train": 1
+      },
+      {
+        "label": "NO-ENTIENDEN",
+        "n_train": 1
+      },
+      {
+        "label": "NO-ENTIENDO",
+        "n_train": 1
+      },
+      {
+        "label": "NO-GUSTAR",
+        "n_train": 1
+      },
+      {
+        "label": "NO-NO",
+        "n_train": 2
+      },
+      {
+        "label": "NO-NO-NO",
+        "n_train": 1
+      },
+      {
+        "label": "NO-SABÍAS---NO-SABÍAS",
+        "n_train": 1
+      },
+      {
+        "label": "NORMAL",
+        "n_train": 1
+      },
+      {
+        "label": "NOSOTROS",
+        "n_train": 1
+      },
+      {
+        "label": "NOTICIAS",
+        "n_train": 2
+      },
+      {
+        "label": "NUNCA",
+        "n_train": 1
+      },
+      {
+        "label": "NUNCA-O-NADA",
+        "n_train": 1
+      },
+      {
+        "label": "NÚMERO",
+        "n_train": 1
+      },
+      {
+        "label": "O-K",
+        "n_train": 1
+      },
+      {
+        "label": "OCUPADA",
+        "n_train": 1
+      },
+      {
+        "label": "OCUPADO",
+        "n_train": 2
+      },
+      {
+        "label": "OCURRIÓ-O-PASÓ_",
+        "n_train": 1
+      },
+      {
+        "label": "OH",
+        "n_train": 1
+      },
+      {
+        "label": "OH---OH",
+        "n_train": 1
+      },
+      {
+        "label": "OH-QUE-RARO",
+        "n_train": 1
+      },
+      {
+        "label": "OH-SI",
+        "n_train": 1
+      },
+      {
+        "label": "ORO",
+        "n_train": 1
+      },
+      {
+        "label": "OTRA-PERSONA-O-A-LA-EMISORA",
+        "n_train": 1
+      },
+      {
+        "label": "OTRA-VEZ_-MÁS_",
+        "n_train": 1
+      },
+      {
+        "label": "OTRA-VEZ___",
+        "n_train": 1
+      },
+      {
+        "label": "OTRO(A)",
+        "n_train": 1
+      },
+      {
+        "label": "OTRO-(A)",
+        "n_train": 1
+      },
+      {
+        "label": "OTRO-UNO",
+        "n_train": 1
+      },
+      {
+        "label": "OYE",
+        "n_train": 2
+      },
+      {
+        "label": "OYE-MIRA",
+        "n_train": 1
+      },
+      {
+        "label": "P-E-D-R-E",
+        "n_train": 1
+      },
+      {
+        "label": "P-E-D-R-E-D",
+        "n_train": 1
+      },
+      {
+        "label": "P-E-D-R-O",
+        "n_train": 1
+      },
+      {
+        "label": "P-E-D-R-OOOOOOOOOOO",
+        "n_train": 1
+      },
+      {
+        "label": "P-E-D-R-__",
+        "n_train": 1
+      },
+      {
+        "label": "PACIENCIA",
+        "n_train": 1
+      },
+      {
+        "label": "PADRES",
+        "n_train": 1
+      },
+      {
+        "label": "PARA",
+        "n_train": 1
+      },
+      {
+        "label": "PARADA",
+        "n_train": 1
+      },
+      {
+        "label": "PARAGUA",
+        "n_train": 2
+      },
+      {
+        "label": "PARAGUA_",
+        "n_train": 1
+      },
+      {
+        "label": "PARARSE",
+        "n_train": 1
+      },
+      {
+        "label": "PASE",
+        "n_train": 1
+      },
+      {
+        "label": "PASEAR-BICICLETA",
+        "n_train": 1
+      },
+      {
+        "label": "PELEAR",
+        "n_train": 1
+      },
+      {
+        "label": "PELEAR-O-DISCUTIR",
+        "n_train": 1
+      },
+      {
+        "label": "PENSANDO-O-RAZONANDO",
+        "n_train": 1
+      },
+      {
+        "label": "PENSAR-O-RECORDAR",
+        "n_train": 1
+      },
+      {
+        "label": "PEQUEÑA-O-NIÑA",
+        "n_train": 1
+      },
+      {
+        "label": "PEQUEÑITO",
+        "n_train": 1
+      },
+      {
+        "label": "PERDER",
+        "n_train": 1
+      },
+      {
+        "label": "PERDÓN",
+        "n_train": 1
+      },
+      {
+        "label": "PERFECTO",
+        "n_train": 2
+      },
+      {
+        "label": "PERIÓDICO",
+        "n_train": 2
+      },
+      {
+        "label": "PERMITIR",
+        "n_train": 1
+      },
+      {
+        "label": "PERO_-ENTONCES_",
+        "n_train": 1
+      },
+      {
+        "label": "PERSEGUIR",
+        "n_train": 1
+      },
+      {
+        "label": "PERSIGUEN",
+        "n_train": 1
+      },
+      {
+        "label": "PERSONA-BAJA-DEL-BOTE",
+        "n_train": 1
+      },
+      {
+        "label": "PERSONAS",
+        "n_train": 1
+      },
+      {
+        "label": "PESCANDO",
+        "n_train": 1
+      },
+      {
+        "label": "PESCAR",
+        "n_train": 1
+      },
+      {
+        "label": "PEZ",
+        "n_train": 1
+      },
+      {
+        "label": "PIENSA-QUE_",
+        "n_train": 1
+      },
+      {
+        "label": "PLATA",
+        "n_train": 1
+      },
+      {
+        "label": "POCO",
+        "n_train": 2
+      },
+      {
+        "label": "POLICIAS",
+        "n_train": 1
+      },
+      {
+        "label": "POLICÍA",
+        "n_train": 1
+      },
+      {
+        "label": "PONER-ACUERDO",
+        "n_train": 1
+      },
+      {
+        "label": "POR--POR-PORQUE",
+        "n_train": 1
+      },
+      {
+        "label": "POR-AHÍ",
+        "n_train": 2
+      },
+      {
+        "label": "POR-FAVOR",
+        "n_train": 1
+      },
+      {
+        "label": "POR-LA-CABEZA",
+        "n_train": 1
+      },
+      {
+        "label": "PORQUÉ",
+        "n_train": 2
+      },
+      {
+        "label": "PORQUÉ_---PORQUÉ_",
+        "n_train": 1
+      },
+      {
+        "label": "PREGUNTO",
+        "n_train": 2
+      },
+      {
+        "label": "PREGUNTO-PUES",
+        "n_train": 1
+      },
+      {
+        "label": "PROBAR",
+        "n_train": 2
+      },
+      {
+        "label": "PROBLEMA",
+        "n_train": 1
+      },
+      {
+        "label": "PROHIBIDO",
+        "n_train": 1
+      },
+      {
+        "label": "PROMETER",
+        "n_train": 1
+      },
+      {
+        "label": "PROXIMA",
+        "n_train": 1
+      },
+      {
+        "label": "PROXIMO-O-DESPUES",
+        "n_train": 1
+      },
+      {
+        "label": "PRUEBA",
+        "n_train": 2
+      },
+      {
+        "label": "PUCHA-O-ME-ARREPIENTO",
+        "n_train": 1
+      },
+      {
+        "label": "QUE-IMPORTA",
+        "n_train": 1
+      },
+      {
+        "label": "QUE-PASÓ",
+        "n_train": 1
+      },
+      {
+        "label": "QUE-SUCEDIÓ_-O-QUE-PASÓ_",
+        "n_train": 1
+      },
+      {
+        "label": "QUE-SUCEDIÓ_-O-QUE-SUCEDIÓ_",
+        "n_train": 1
+      },
+      {
+        "label": "QUE_-AH",
+        "n_train": 1
+      },
+      {
+        "label": "QUIEN",
+        "n_train": 1
+      },
+      {
+        "label": "QUIERE",
+        "n_train": 1
+      },
+      {
+        "label": "QUIERO",
+        "n_train": 1
+      },
+      {
+        "label": "QUIZÁS",
+        "n_train": 1
+      },
+      {
+        "label": "QUÉ-ESTÁ-PASANDO_",
+        "n_train": 1
+      },
+      {
+        "label": "QUÉ-HACER_",
+        "n_train": 2
+      },
+      {
+        "label": "QUÉ-HACE_",
+        "n_train": 2
+      },
+      {
+        "label": "QUÉ-PASAS_",
+        "n_train": 1
+      },
+      {
+        "label": "QUÉ-SUCEDER",
+        "n_train": 1
+      },
+      {
+        "label": "QUÉ-SUCEDER_",
+        "n_train": 1
+      },
+      {
+        "label": "QUÉ-SUCEDIÓ_-O-QUE-PASÓ_",
+        "n_train": 1
+      },
+      {
+        "label": "QUÉ_-O-DÓNDE_",
+        "n_train": 1
+      },
+      {
+        "label": "QUÉ_-QUÉ_",
+        "n_train": 1
+      },
+      {
+        "label": "R-A-F-A-E-L",
+        "n_train": 1
+      },
+      {
+        "label": "R-A-F-A-E-L-Y",
+        "n_train": 1
+      },
+      {
+        "label": "R-A-Q-P-F-E-F-A-E-L",
+        "n_train": 1
+      },
+      {
+        "label": "RECIENTEMENTE_",
+        "n_train": 1
+      },
+      {
+        "label": "RECUERDAS___",
+        "n_train": 1
+      },
+      {
+        "label": "RECUERDO",
+        "n_train": 1
+      },
+      {
+        "label": "REGRESAR",
+        "n_train": 1
+      },
+      {
+        "label": "REGRESAR(ESPAÑOL-SIGNADO)",
+        "n_train": 1
+      },
+      {
+        "label": "REGRESO",
+        "n_train": 1
+      },
+      {
+        "label": "REPARTIR",
+        "n_train": 1
+      },
+      {
+        "label": "REPETIR",
+        "n_train": 1
+      },
+      {
+        "label": "REPETIR_-OTRA-VEZ_",
+        "n_train": 1
+      },
+      {
+        "label": "RESPONDER",
+        "n_train": 1
+      },
+      {
+        "label": "RESUMEN",
+        "n_train": 2
+      },
+      {
+        "label": "RESUMÉN",
+        "n_train": 1
+      },
+      {
+        "label": "REVERENCIA-O-TIMIDA",
+        "n_train": 1
+      },
+      {
+        "label": "RICA",
+        "n_train": 1
+      },
+      {
+        "label": "RICO",
+        "n_train": 2
+      },
+      {
+        "label": "RICO-O-PITUCO",
+        "n_train": 1
+      },
+      {
+        "label": "ROGAR",
+        "n_train": 1
+      },
+      {
+        "label": "ROPA-PARA-LLUVIA",
+        "n_train": 1
+      },
+      {
+        "label": "ROPAS",
+        "n_train": 1
+      },
+      {
+        "label": "S-O",
+        "n_train": 1
+      },
+      {
+        "label": "SABE-(LSP)",
+        "n_train": 1
+      },
+      {
+        "label": "SALE",
+        "n_train": 1
+      },
+      {
+        "label": "SALE-A-TROTAR",
+        "n_train": 1
+      },
+      {
+        "label": "SALIMOS",
+        "n_train": 2
+      },
+      {
+        "label": "SALIMOS_",
+        "n_train": 1
+      },
+      {
+        "label": "SALIR-(ASL)",
+        "n_train": 1
+      },
+      {
+        "label": "SALIR-A-CAMINAR",
+        "n_train": 1
+      },
+      {
+        "label": "SALUDAN",
+        "n_train": 1
+      },
+      {
+        "label": "SANA",
+        "n_train": 1
+      },
+      {
+        "label": "SANAR",
+        "n_train": 2
+      },
+      {
+        "label": "SE-ACERCAN",
+        "n_train": 1
+      },
+      {
+        "label": "SE-ACERCO",
+        "n_train": 1
+      },
+      {
+        "label": "SE-COMPARTE",
+        "n_train": 1
+      },
+      {
+        "label": "SE-ENCUENTRAN",
+        "n_train": 1
+      },
+      {
+        "label": "SE-FUERON-A-CAMINAR",
+        "n_train": 1
+      },
+      {
+        "label": "SE-LEVANTA",
+        "n_train": 1
+      },
+      {
+        "label": "SE-SEPARA",
+        "n_train": 1
+      },
+      {
+        "label": "SEIS",
+        "n_train": 1
+      },
+      {
+        "label": "SEIS---SEIS",
+        "n_train": 1
+      },
+      {
+        "label": "SENTARSE",
+        "n_train": 1
+      },
+      {
+        "label": "SENTIR-FRÍO",
+        "n_train": 1
+      },
+      {
+        "label": "SENTIR_",
+        "n_train": 1
+      },
+      {
+        "label": "SI",
+        "n_train": 1
+      },
+      {
+        "label": "SIENTE-FELICIDAD",
+        "n_train": 1
+      },
+      {
+        "label": "SIGNO-DE-EXCLAMACION-O-SIGNO-DE-INTERROGACION",
+        "n_train": 1
+      },
+      {
+        "label": "SILENCIO",
+        "n_train": 1
+      },
+      {
+        "label": "SIN-DARSE-CUENTA",
+        "n_train": 1
+      },
+      {
+        "label": "SIN-ENTENDER",
+        "n_train": 1
+      },
+      {
+        "label": "SI_",
+        "n_train": 1
+      },
+      {
+        "label": "SOLA",
+        "n_train": 1
+      },
+      {
+        "label": "SOMBRERO",
+        "n_train": 1
+      },
+      {
+        "label": "SOMOS-DOS",
+        "n_train": 1
+      },
+      {
+        "label": "SON-DOS",
+        "n_train": 1
+      },
+      {
+        "label": "SORPRESA",
+        "n_train": 1
+      },
+      {
+        "label": "SOÑAR-O-VISION",
+        "n_train": 1
+      },
+      {
+        "label": "SUCEDER",
+        "n_train": 1
+      },
+      {
+        "label": "SULUDOS",
+        "n_train": 1
+      },
+      {
+        "label": "SÉ",
+        "n_train": 2
+      },
+      {
+        "label": "SÍ---SÍ---SÍ",
+        "n_train": 1
+      },
+      {
+        "label": "SÍ-AHÍ-VEN-AHÍ",
+        "n_train": 1
+      },
+      {
+        "label": "SÍ-PSL",
+        "n_train": 1
+      },
+      {
+        "label": "TAMBIÉN",
+        "n_train": 1
+      },
+      {
+        "label": "TANTO-DINERO",
+        "n_train": 1
+      },
+      {
+        "label": "TE",
+        "n_train": 2
+      },
+      {
+        "label": "TE-GUSTAS-A-ESE",
+        "n_train": 1
+      },
+      {
+        "label": "TEN-CUIDADO",
+        "n_train": 1
+      },
+      {
+        "label": "TENER___",
+        "n_train": 1
+      },
+      {
+        "label": "TENGO",
+        "n_train": 1
+      },
+      {
+        "label": "TENGO-IDEA",
+        "n_train": 1
+      },
+      {
+        "label": "TERMINAR-O-DIJO-NADA-MÁS",
+        "n_train": 1
+      },
+      {
+        "label": "TERMINARON",
+        "n_train": 1
+      },
+      {
+        "label": "TERMINÉ-NADA-MÁS",
+        "n_train": 1
+      },
+      {
+        "label": "TI",
+        "n_train": 1
+      },
+      {
+        "label": "TIEMPO",
+        "n_train": 2
+      },
+      {
+        "label": "TIEMPO-DESPUÉS",
+        "n_train": 1
+      },
+      {
+        "label": "TIENES",
+        "n_train": 2
+      },
+      {
+        "label": "TIRAR",
+        "n_train": 2
+      },
+      {
+        "label": "TIRAR-O-GOLPEAR",
+        "n_train": 1
+      },
+      {
+        "label": "TITULO",
+        "n_train": 1
+      },
+      {
+        "label": "TOCA",
+        "n_train": 1
+      },
+      {
+        "label": "TOCAR",
+        "n_train": 1
+      },
+      {
+        "label": "TODO",
+        "n_train": 2
+      },
+      {
+        "label": "TONTO",
+        "n_train": 1
+      },
+      {
+        "label": "TRABAJAR",
+        "n_train": 2
+      },
+      {
+        "label": "TRANQUILA",
+        "n_train": 1
+      },
+      {
+        "label": "TRANQUILO",
+        "n_train": 1
+      },
+      {
+        "label": "TRISTEZA",
+        "n_train": 1
+      },
+      {
+        "label": "TROTAR-LIGERO",
+        "n_train": 1
+      },
+      {
+        "label": "TÍMIDA",
+        "n_train": 1
+      },
+      {
+        "label": "U",
+        "n_train": 1
+      },
+      {
+        "label": "UD.",
+        "n_train": 1
+      },
+      {
+        "label": "UN---UNO",
+        "n_train": 1
+      },
+      {
+        "label": "UNO(A)",
+        "n_train": 1
+      },
+      {
+        "label": "UN_-UNO_",
+        "n_train": 1
+      },
+      {
+        "label": "UY",
+        "n_train": 2
+      },
+      {
+        "label": "UY!",
+        "n_train": 1
+      },
+      {
+        "label": "UYY",
+        "n_train": 2
+      },
+      {
+        "label": "VA---FUE",
+        "n_train": 1
+      },
+      {
+        "label": "VACÍO",
+        "n_train": 1
+      },
+      {
+        "label": "VENTANA",
+        "n_train": 1
+      },
+      {
+        "label": "VER-VISION",
+        "n_train": 1
+      },
+      {
+        "label": "VERDAD",
+        "n_train": 1
+      },
+      {
+        "label": "VERGUENZA",
+        "n_train": 1
+      },
+      {
+        "label": "VETE",
+        "n_train": 1
+      },
+      {
+        "label": "VIENE",
+        "n_train": 1
+      },
+      {
+        "label": "VIENTO",
+        "n_train": 1
+      },
+      {
+        "label": "VIENTO-MUY-FUERTE",
+        "n_train": 1
+      },
+      {
+        "label": "VIERON",
+        "n_train": 2
+      },
+      {
+        "label": "VISIONES",
+        "n_train": 1
+      },
+      {
+        "label": "VISITAR",
+        "n_train": 1
+      },
+      {
+        "label": "VIÓ-O-SE-FIJÓ",
+        "n_train": 1
+      },
+      {
+        "label": "VIÓ-Ó-MIRÓ",
+        "n_train": 1
+      },
+      {
+        "label": "VOLAR",
+        "n_train": 1
+      },
+      {
+        "label": "Y",
+        "n_train": 1
+      },
+      {
+        "label": "YA-NO",
+        "n_train": 1
+      },
+      {
+        "label": "YA-PUES",
+        "n_train": 1
+      },
+      {
+        "label": "YA-SE",
+        "n_train": 1
+      },
+      {
+        "label": "YO---YO",
+        "n_train": 1
+      },
+      {
+        "label": "YO--YO",
+        "n_train": 1
+      },
+      {
+        "label": "YO-MUJER",
+        "n_train": 1
+      },
+      {
+        "label": "_AH-YA_",
+        "n_train": 1
+      },
+      {
+        "label": "_AH_",
+        "n_train": 1
+      },
+      {
+        "label": "___",
+        "n_train": 1
+      },
+      {
+        "label": "ÁRBOL",
+        "n_train": 1
+      },
+      {
+        "label": "ÉSTE-(A)",
+        "n_train": 1
+      }
+    ],
+    "n_recovery_candidate_classes": 564,
+    "n_recovery_candidate_samples_train": 654
+  },
+  "aprendo": {
+    "n_candidates_used": 3,
+    "winner_m15": "m15_aprendo_tcn_fromdgi",
+    "group_counts_train_val": {
+      "B": 739,
+      "A": 724,
+      "C": 574
+    },
+    "top_error_classes_val_winner": [
+      {
+        "label": "sí",
+        "support_val": 18,
+        "errors_val": 14
+      },
+      {
+        "label": "NNN",
+        "support_val": 13,
+        "errors_val": 13
+      },
+      {
+        "label": "yo",
+        "support_val": 17,
+        "errors_val": 13
+      },
+      {
+        "label": "cómo",
+        "support_val": 9,
+        "errors_val": 9
+      },
+      {
+        "label": "no",
+        "support_val": 9,
+        "errors_val": 9
+      },
+      {
+        "label": "tú",
+        "support_val": 9,
+        "errors_val": 9
+      },
+      {
+        "label": "ver",
+        "support_val": 9,
+        "errors_val": 8
+      },
+      {
+        "label": "diferente",
+        "support_val": 7,
+        "errors_val": 7
+      },
+      {
+        "label": "pensar",
+        "support_val": 7,
+        "errors_val": 7
+      },
+      {
+        "label": "antes",
+        "support_val": 6,
+        "errors_val": 6
+      },
+      {
+        "label": "aprender",
+        "support_val": 6,
+        "errors_val": 6
+      },
+      {
+        "label": "sentir",
+        "support_val": 6,
+        "errors_val": 6
+      },
+      {
+        "label": "compartir",
+        "support_val": 5,
+        "errors_val": 5
+      },
+      {
+        "label": "familia",
+        "support_val": 5,
+        "errors_val": 5
+      },
+      {
+        "label": "recordar",
+        "support_val": 5,
+        "errors_val": 5
+      }
+    ],
+    "never_predicted_on_val_winner": [
+      "NNN",
+      "P-A-T-R-I-C-I-A",
+      "antes",
+      "aquí",
+      "cada",
+      "compartir",
+      "crecer",
+      "hola",
+      "hoy",
+      "más-o-menos",
+      "necesitar",
+      "no",
+      "pensar",
+      "planta",
+      "primaria",
+      "quinto",
+      "recordar",
+      "saber",
+      "sentir",
+      "sexto",
+      "tener",
+      "tres",
+      "uno"
+    ],
+    "n_never_predicted_val": 23,
+    "recovery_candidate_classes_train_1_to_2_samples": [
+      {
+        "label": "-adulto",
+        "n_train": 1
+      },
+      {
+        "label": "-ustedes",
+        "n_train": 1
+      },
+      {
+        "label": "C-E-S-Y",
+        "n_train": 1
+      },
+      {
+        "label": "C-H-A",
+        "n_train": 1
+      },
+      {
+        "label": "C-H-A-R-Q-UI",
+        "n_train": 1
+      },
+      {
+        "label": "C-H-U-Ñ-O",
+        "n_train": 2
+      },
+      {
+        "label": "D-E",
+        "n_train": 1
+      },
+      {
+        "label": "NN",
+        "n_train": 1
+      },
+      {
+        "label": "P-R-O-T-E-I-N-A",
+        "n_train": 1
+      },
+      {
+        "label": "P-R-O-T-E-I-N-A-S",
+        "n_train": 1
+      },
+      {
+        "label": "PA-T-R-I-C-I-A",
+        "n_train": 1
+      },
+      {
+        "label": "Perú",
+        "n_train": 1
+      },
+      {
+        "label": "abrir",
+        "n_train": 1
+      },
+      {
+        "label": "adentro",
+        "n_train": 2
+      },
+      {
+        "label": "adiós",
+        "n_train": 1
+      },
+      {
+        "label": "adulto",
+        "n_train": 1
+      },
+      {
+        "label": "ahí",
+        "n_train": 1
+      },
+      {
+        "label": "alimento",
+        "n_train": 2
+      },
+      {
+        "label": "alimentos",
+        "n_train": 2
+      },
+      {
+        "label": "amarrar",
+        "n_train": 2
+      },
+      {
+        "label": "amigo",
+        "n_train": 1
+      },
+      {
+        "label": "analizar",
+        "n_train": 1
+      },
+      {
+        "label": "andar",
+        "n_train": 1
+      },
+      {
+        "label": "animal",
+        "n_train": 1
+      },
+      {
+        "label": "anotar",
+        "n_train": 1
+      },
+      {
+        "label": "anunciar",
+        "n_train": 2
+      },
+      {
+        "label": "atención",
+        "n_train": 1
+      },
+      {
+        "label": "aumentar",
+        "n_train": 1
+      },
+      {
+        "label": "avisar",
+        "n_train": 1
+      },
+      {
+        "label": "ayuda",
+        "n_train": 1
+      },
+      {
+        "label": "ayudar",
+        "n_train": 2
+      },
+      {
+        "label": "ayudarme",
+        "n_train": 1
+      },
+      {
+        "label": "ayudarte",
+        "n_train": 1
+      },
+      {
+        "label": "balancear",
+        "n_train": 1
+      },
+      {
+        "label": "beneficio",
+        "n_train": 2
+      },
+      {
+        "label": "bienvenido",
+        "n_train": 1
+      },
+      {
+        "label": "brotar",
+        "n_train": 2
+      },
+      {
+        "label": "brotar-planta",
+        "n_train": 1
+      },
+      {
+        "label": "buen",
+        "n_train": 2
+      },
+      {
+        "label": "bueno",
+        "n_train": 1
+      },
+      {
+        "label": "cambiar",
+        "n_train": 2
+      },
+      {
+        "label": "cantidad",
+        "n_train": 1
+      },
+      {
+        "label": "cerdo",
+        "n_train": 1
+      },
+      {
+        "label": "cincuenta",
+        "n_train": 1
+      },
+      {
+        "label": "colegio",
+        "n_train": 1
+      },
+      {
+        "label": "colores",
+        "n_train": 2
+      },
+      {
+        "label": "comida",
+        "n_train": 2
+      },
+      {
+        "label": "comunidad",
+        "n_train": 1
+      },
+      {
+        "label": "conservada",
+        "n_train": 1
+      },
+      {
+        "label": "contar-1",
+        "n_train": 1
+      },
+      {
+        "label": "contener",
+        "n_train": 2
+      },
+      {
+        "label": "contento",
+        "n_train": 2
+      },
+      {
+        "label": "corte",
+        "n_train": 1
+      },
+      {
+        "label": "cosas",
+        "n_train": 1
+      },
+      {
+        "label": "cuaderno",
+        "n_train": 2
+      },
+      {
+        "label": "cuadrado",
+        "n_train": 1
+      },
+      {
+        "label": "cuadricula",
+        "n_train": 1
+      },
+      {
+        "label": "cuadriculado",
+        "n_train": 1
+      },
+      {
+        "label": "cuadrícula",
+        "n_train": 1
+      },
+      {
+        "label": "cubrir",
+        "n_train": 1
+      },
+      {
+        "label": "cuáles",
+        "n_train": 1
+      },
+      {
+        "label": "cuándo",
+        "n_train": 1
+      },
+      {
+        "label": "cuántos",
+        "n_train": 2
+      },
+      {
+        "label": "cálculo",
+        "n_train": 1
+      },
+      {
+        "label": "dar",
+        "n_train": 2
+      },
+      {
+        "label": "darte",
+        "n_train": 1
+      },
+      {
+        "label": "decirme",
+        "n_train": 1
+      },
+      {
+        "label": "dejar-frasco",
+        "n_train": 1
+      },
+      {
+        "label": "depende",
+        "n_train": 1
+      },
+      {
+        "label": "despierto",
+        "n_train": 1
+      },
+      {
+        "label": "destapar",
+        "n_train": 1
+      },
+      {
+        "label": "diariamiente",
+        "n_train": 1
+      },
+      {
+        "label": "dibujar",
+        "n_train": 1
+      },
+      {
+        "label": "difícil",
+        "n_train": 2
+      },
+      {
+        "label": "dinero",
+        "n_train": 2
+      },
+      {
+        "label": "dolor",
+        "n_train": 1
+      },
+      {
+        "label": "día",
+        "n_train": 2
+      },
+      {
+        "label": "días",
+        "n_train": 1
+      },
+      {
+        "label": "dónde",
+        "n_train": 1
+      },
+      {
+        "label": "echar",
+        "n_train": 1
+      },
+      {
+        "label": "edad",
+        "n_train": 1
+      },
+      {
+        "label": "educar",
+        "n_train": 1
+      },
+      {
+        "label": "ejemplo",
+        "n_train": 1
+      },
+      {
+        "label": "ejercicios",
+        "n_train": 2
+      },
+      {
+        "label": "elecciones",
+        "n_train": 2
+      },
+      {
+        "label": "empezar",
+        "n_train": 1
+      },
+      {
+        "label": "enfocar",
+        "n_train": 2
+      },
+      {
+        "label": "ensalada",
+        "n_train": 1
+      },
+      {
+        "label": "enseñarme",
+        "n_train": 2
+      },
+      {
+        "label": "entender",
+        "n_train": 1
+      },
+      {
+        "label": "equivale",
+        "n_train": 1
+      },
+      {
+        "label": "escuchar",
+        "n_train": 1
+      },
+      {
+        "label": "eso",
+        "n_train": 1
+      },
+      {
+        "label": "esos",
+        "n_train": 1
+      },
+      {
+        "label": "esperar",
+        "n_train": 2
+      },
+      {
+        "label": "estar",
+        "n_train": 1
+      },
+      {
+        "label": "este",
+        "n_train": 2
+      },
+      {
+        "label": "excelente",
+        "n_train": 1
+      },
+      {
+        "label": "feliz",
+        "n_train": 1
+      },
+      {
+        "label": "finalmente",
+        "n_train": 1
+      },
+      {
+        "label": "fluir",
+        "n_train": 1
+      },
+      {
+        "label": "fortalecer",
+        "n_train": 2
+      },
+      {
+        "label": "frecuentemente",
+        "n_train": 1
+      },
+      {
+        "label": "fuerza",
+        "n_train": 1
+      },
+      {
+        "label": "gaseosa",
+        "n_train": 1
+      },
+      {
+        "label": "germinados",
+        "n_train": 1
+      },
+      {
+        "label": "germinar",
+        "n_train": 2
+      },
+      {
+        "label": "gracias",
+        "n_train": 1
+      },
+      {
+        "label": "gramos",
+        "n_train": 2
+      },
+      {
+        "label": "grande",
+        "n_train": 1
+      },
+      {
+        "label": "hablar",
+        "n_train": 1
+      },
+      {
+        "label": "hay",
+        "n_train": 1
+      },
+      {
+        "label": "hermano",
+        "n_train": 2
+      },
+      {
+        "label": "hombre",
+        "n_train": 2
+      },
+      {
+        "label": "huevo",
+        "n_train": 1
+      },
+      {
+        "label": "idea",
+        "n_train": 1
+      },
+      {
+        "label": "imaginar",
+        "n_train": 1
+      },
+      {
+        "label": "impulsar",
+        "n_train": 1
+      },
+      {
+        "label": "incas",
+        "n_train": 1
+      },
+      {
+        "label": "incluir",
+        "n_train": 2
+      },
+      {
+        "label": "información",
+        "n_train": 1
+      },
+      {
+        "label": "informar",
+        "n_train": 1
+      },
+      {
+        "label": "ingerir",
+        "n_train": 1
+      },
+      {
+        "label": "interesante",
+        "n_train": 2
+      },
+      {
+        "label": "investigar",
+        "n_train": 2
+      },
+      {
+        "label": "juntarse",
+        "n_train": 1
+      },
+      {
+        "label": "junto",
+        "n_train": 1
+      },
+      {
+        "label": "lapiz",
+        "n_train": 1
+      },
+      {
+        "label": "leche",
+        "n_train": 1
+      },
+      {
+        "label": "libro",
+        "n_train": 2
+      },
+      {
+        "label": "licuadora",
+        "n_train": 2
+      },
+      {
+        "label": "listo",
+        "n_train": 2
+      },
+      {
+        "label": "llamar",
+        "n_train": 2
+      },
+      {
+        "label": "luego",
+        "n_train": 1
+      },
+      {
+        "label": "madre",
+        "n_train": 1
+      },
+      {
+        "label": "manera",
+        "n_train": 1
+      },
+      {
+        "label": "meter",
+        "n_train": 1
+      },
+      {
+        "label": "mi",
+        "n_train": 2
+      },
+      {
+        "label": "mineral",
+        "n_train": 1
+      },
+      {
+        "label": "ministerio",
+        "n_train": 1
+      },
+      {
+        "label": "mirarme",
+        "n_train": 1
+      },
+      {
+        "label": "mostrar",
+        "n_train": 1
+      },
+      {
+        "label": "mover",
+        "n_train": 1
+      },
+      {
+        "label": "mujer",
+        "n_train": 2
+      },
+      {
+        "label": "más",
+        "n_train": 1
+      },
+      {
+        "label": "nada",
+        "n_train": 1
+      },
+      {
+        "label": "niveles",
+        "n_train": 1
+      },
+      {
+        "label": "nombre",
+        "n_train": 1
+      },
+      {
+        "label": "nosotros",
+        "n_train": 2
+      },
+      {
+        "label": "nuev",
+        "n_train": 1
+      },
+      {
+        "label": "nuevo",
+        "n_train": 1
+      },
+      {
+        "label": "ok",
+        "n_train": 1
+      },
+      {
+        "label": "olvidar",
+        "n_train": 1
+      },
+      {
+        "label": "otro",
+        "n_train": 1
+      },
+      {
+        "label": "padre",
+        "n_train": 1
+      },
+      {
+        "label": "pagar",
+        "n_train": 1
+      },
+      {
+        "label": "papa",
+        "n_train": 1
+      },
+      {
+        "label": "papas-fritas",
+        "n_train": 1
+      },
+      {
+        "label": "parte",
+        "n_train": 1
+      },
+      {
+        "label": "participar",
+        "n_train": 1
+      },
+      {
+        "label": "pedir",
+        "n_train": 1
+      },
+      {
+        "label": "pedirte",
+        "n_train": 1
+      },
+      {
+        "label": "perfecto",
+        "n_train": 2
+      },
+      {
+        "label": "persona",
+        "n_train": 1
+      },
+      {
+        "label": "pescado",
+        "n_train": 1
+      },
+      {
+        "label": "plantarse",
+        "n_train": 1
+      },
+      {
+        "label": "poco",
+        "n_train": 1
+      },
+      {
+        "label": "poder",
+        "n_train": 2
+      },
+      {
+        "label": "porción",
+        "n_train": 2
+      },
+      {
+        "label": "posterior",
+        "n_train": 1
+      },
+      {
+        "label": "precisa",
+        "n_train": 1
+      },
+      {
+        "label": "preguntar",
+        "n_train": 2
+      },
+      {
+        "label": "preguntas",
+        "n_train": 2
+      },
+      {
+        "label": "pregunto",
+        "n_train": 1
+      },
+      {
+        "label": "preocupar",
+        "n_train": 1
+      },
+      {
+        "label": "presa",
+        "n_train": 1
+      },
+      {
+        "label": "presidente",
+        "n_train": 1
+      },
+      {
+        "label": "priimero",
+        "n_train": 1
+      },
+      {
+        "label": "primero",
+        "n_train": 1
+      },
+      {
+        "label": "primo",
+        "n_train": 1
+      },
+      {
+        "label": "proceso",
+        "n_train": 2
+      },
+      {
+        "label": "profesor",
+        "n_train": 2
+      },
+      {
+        "label": "proteina",
+        "n_train": 1
+      },
+      {
+        "label": "próxima",
+        "n_train": 2
+      },
+      {
+        "label": "queso",
+        "n_train": 1
+      },
+      {
+        "label": "quien",
+        "n_train": 1
+      },
+      {
+        "label": "quinua",
+        "n_train": 1
+      },
+      {
+        "label": "quién",
+        "n_train": 1
+      },
+      {
+        "label": "razón",
+        "n_train": 1
+      },
+      {
+        "label": "recuerdo",
+        "n_train": 1
+      },
+      {
+        "label": "regla",
+        "n_train": 2
+      },
+      {
+        "label": "resolver",
+        "n_train": 1
+      },
+      {
+        "label": "restar",
+        "n_train": 2
+      },
+      {
+        "label": "rociar",
+        "n_train": 1
+      },
+      {
+        "label": "sacar",
+        "n_train": 1
+      },
+      {
+        "label": "sal",
+        "n_train": 1
+      },
+      {
+        "label": "saludable",
+        "n_train": 1
+      },
+      {
+        "label": "segundo",
+        "n_train": 1
+      },
+      {
+        "label": "seis",
+        "n_train": 2
+      },
+      {
+        "label": "semana",
+        "n_train": 1
+      },
+      {
+        "label": "sembrar",
+        "n_train": 1
+      },
+      {
+        "label": "separar",
+        "n_train": 1
+      },
+      {
+        "label": "ser",
+        "n_train": 2
+      },
+      {
+        "label": "siempre",
+        "n_train": 1
+      },
+      {
+        "label": "siguiente-1",
+        "n_train": 1
+      },
+      {
+        "label": "siguiente-cinco",
+        "n_train": 1
+      },
+      {
+        "label": "siguiente-cuatro",
+        "n_train": 1
+      },
+      {
+        "label": "siguiente-dos",
+        "n_train": 1
+      },
+      {
+        "label": "siguiente-tres",
+        "n_train": 1
+      },
+      {
+        "label": "solo",
+        "n_train": 2
+      },
+      {
+        "label": "solución",
+        "n_train": 1
+      },
+      {
+        "label": "sumar",
+        "n_train": 1
+      },
+      {
+        "label": "tapar",
+        "n_train": 1
+      },
+      {
+        "label": "televisión",
+        "n_train": 1
+      },
+      {
+        "label": "tema",
+        "n_train": 1
+      },
+      {
+        "label": "temperatura",
+        "n_train": 1
+      },
+      {
+        "label": "tiempo",
+        "n_train": 1
+      },
+      {
+        "label": "torta",
+        "n_train": 2
+      },
+      {
+        "label": "trabajar",
+        "n_train": 1
+      },
+      {
+        "label": "trabajo",
+        "n_train": 1
+      },
+      {
+        "label": "traer",
+        "n_train": 1
+      },
+      {
+        "label": "tranquila",
+        "n_train": 1
+      },
+      {
+        "label": "tu",
+        "n_train": 1
+      },
+      {
+        "label": "un",
+        "n_train": 1
+      },
+      {
+        "label": "unión",
+        "n_train": 1
+      },
+      {
+        "label": "ustedes",
+        "n_train": 2
+      },
+      {
+        "label": "uy",
+        "n_train": 1
+      },
+      {
+        "label": "varios",
+        "n_train": 1
+      },
+      {
+        "label": "vender",
+        "n_train": 2
+      },
+      {
+        "label": "verduras",
+        "n_train": 1
+      },
+      {
+        "label": "vitamina",
+        "n_train": 2
+      },
+      {
+        "label": "voltear",
+        "n_train": 1
+      },
+      {
+        "label": "volver",
+        "n_train": 2
+      }
+    ],
+    "n_recovery_candidate_classes": 233,
+    "n_recovery_candidate_samples_train": 293
+  }
+}

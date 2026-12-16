@@ -1,0 +1,158 @@
+{
+  "index_labels": 1420,
+  "index_total_clips": 5965,
+  "demo_plans": [
+    {
+      "pair_id": "APR_ira_alegria_sent053",
+      "spanish_ref": "CUÁL OTRO EMOCIÓN",
+      "plan": {
+        "tokens": [
+          "AHORA",
+          "RECORDAR",
+          "ANTES",
+          "EMOCIÓN"
+        ],
+        "steps": [
+          {
+            "position": 0,
+            "gloss_token": "AHORA",
+            "status": "FOUND",
+            "chosen_clip": {
+              "source": "Aprendo",
+              "member": "data\\downloads\\LSP_Aprendo_En_Casa_2020\\extracted_Videos\\Videos\\SEGMENTED_SIGN\\ira_alegria\\ahora_31.mp4"
+            },
+            "n_candidate_clips_total": 20,
+            "label_status": "PROVISIONAL_DATASET_LABEL_NOT_HUMAN_VALIDATED"
+          },
+          {
+            "position": 1,
+            "gloss_token": "RECORDAR",
+            "status": "FOUND",
+            "chosen_clip": {
+              "source": "Aprendo",
+              "member": "data\\downloads\\LSP_Aprendo_En_Casa_2020\\extracted_Videos\\Videos\\SEGMENTED_SIGN\\ira_alegria\\recordar_125.mp4"
+            },
+            "n_candidate_clips_total": 14,
+            "label_status": "PROVISIONAL_DATASET_LABEL_NOT_HUMAN_VALIDATED"
+          },
+          {
+            "position": 2,
+            "gloss_token": "ANTES",
+            "status": "FOUND",
+            "chosen_clip": {
+              "source": "Aprendo",
+              "member": "data\\downloads\\LSP_Aprendo_En_Casa_2020\\extracted_Videos\\Videos\\SEGMENTED_SIGN\\ira_alegria\\antes_369.mp4"
+            },
+            "n_candidate_clips_total": 15,
+            "label_status": "PROVISIONAL_DATASET_LABEL_NOT_HUMAN_VALIDATED"
+          },
+          {
+            "position": 3,
+            "gloss_token": "EMOCIÓN",
+            "status": "FOUND",
+            "chosen_clip": {
+              "source": "Aprendo",
+              "member": "data\\downloads\\LSP_Aprendo_En_Casa_2020\\extracted_Videos\\Videos\\SEGMENTED_SIGN\\ira_alegria\\emoción_140.mp4"
+            },
+            "n_candidate_clips_total": 29,
+            "label_status": "PROVISIONAL_DATASET_LABEL_NOT_HUMAN_VALIDATED"
+          }
+        ],
+        "n_found": 4,
+        "n_missing": 0,
+        "disclaimer": "hard cuts between clips; no learned transitions/coarticulation; clips are dataset segments with provisional labels, not validated LSP generation"
+      }
+    },
+    {
+      "pair_id": "APR_ira_alegria_sent054",
+      "spanish_ref": "RECUERDAS TÚ",
+      "plan": {
+        "tokens": [
+          "HOLA",
+          "PROFESOR"
+        ],
+        "steps": [
+          {
+            "position": 0,
+            "gloss_token": "HOLA",
+            "status": "FOUND",
+            "chosen_clip": {
+              "source": "Aprendo",
+              "member": "data\\downloads\\LSP_Aprendo_En_Casa_2020\\extracted_Videos\\Videos\\SEGMENTED_SIGN\\ira_alegria\\hola_117.mp4"
+            },
+            "n_candidate_clips_total": 10,
+            "label_status": "PROVISIONAL_DATASET_LABEL_NOT_HUMAN_VALIDATED"
+          },
+          {
+            "position": 1,
+            "gloss_token": "PROFESOR",
+            "status": "FOUND",
+            "chosen_clip": {
+              "source": "Aprendo",
+              "member": "data\\downloads\\LSP_Aprendo_En_Casa_2020\\extracted_Videos\\Videos\\SEGMENTED_SIGN\\ira_alegria\\profesor_16.mp4"
+            },
+            "n_candidate_clips_total": 6,
+            "label_status": "PROVISIONAL_DATASET_LABEL_NOT_HUMAN_VALIDATED"
+          }
+        ],
+        "n_found": 2,
+        "n_missing": 0,
+        "disclaimer": "hard cuts between clips; no learned transitions/coarticulation; clips are dataset segments with provisional labels, not validated LSP generation"
+      }
+    },
+    {
+      "pair_id": "APR_ira_alegria_sent055",
+      "spanish_ref": "ALEGRÍA IRA",
+      "plan": {
+        "tokens": [
+          "DOS",
+          "<unk>",
+          "<unk>",
+          "<unk>"
+        ],
+        "steps": [
+          {
+            "position": 0,
+            "gloss_token": "DOS",
+            "status": "FOUND",
+            "chosen_clip": {
+              "source": "Aprendo",
+              "member": "data\\downloads\\LSP_Aprendo_En_Casa_2020\\extracted_Videos\\Videos\\SEGMENTED_SIGN\\ira_alegria\\dos_103.mp4"
+            },
+            "n_candidate_clips_total": 90,
+            "label_status": "PROVISIONAL_DATASET_LABEL_NOT_HUMAN_VALIDATED"
+          },
+          {
+            "position": 1,
+            "gloss_token": "<unk>",
+            "status": "MISSING",
+            "chosen_clip": null,
+            "n_candidate_clips_total": 0,
+            "label_status": "PROVISIONAL_DATASET_LABEL_NOT_HUMAN_VALIDATED"
+          },
+          {
+            "position": 2,
+            "gloss_token": "<unk>",
+            "status": "MISSING",
+            "chosen_clip": null,
+            "n_candidate_clips_total": 0,
+            "label_status": "PROVISIONAL_DATASET_LABEL_NOT_HUMAN_VALIDATED"
+          },
+          {
+            "position": 3,
+            "gloss_token": "<unk>",
+            "status": "MISSING",
+            "chosen_clip": null,
+            "n_candidate_clips_total": 0,
+            "label_status": "PROVISIONAL_DATASET_LABEL_NOT_HUMAN_VALIDATED"
+          }
+        ],
+        "n_found": 1,
+        "n_missing": 3,
+        "disclaimer": "hard cuts between clips; no learned transitions/coarticulation; clips are dataset segments with provisional labels, not validated LSP generation"
+      }
+    }
+  ],
+  "generation_model_trained": false,
+  "note": "planner/retrieval only; no pose-generation model trained (insufficient supervision)"
+}

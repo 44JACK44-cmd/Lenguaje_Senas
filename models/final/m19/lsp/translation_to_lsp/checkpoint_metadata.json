@@ -1,0 +1,14 @@
+{
+  "exported_model": "lsp/translation_to_lsp",
+  "source_experiment": "m19_translate_es_to_lsp_bilstmattn",
+  "model_pt_sha256": "41a76ddb5c7bb10c2f7348427ad625d5f1026143bd59458a9e79c6a13b113dff",
+  "scaler": {
+    "type": "none_token_sequences_or_fixed",
+    "file": null
+  },
+  "frozen_at": "2026-12-15T22:15:35.002033+00:00",
+  "label_status": "PROVISIONAL_UNVERIFIED",
+  "human_verified": false,
+  "n_discard_original": 0,
+  "note": "BiLSTM-attention; experimental gloss sequences, not validated LSP"
+}

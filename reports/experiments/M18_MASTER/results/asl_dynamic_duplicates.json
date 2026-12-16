@@ -1,0 +1,21 @@
+{
+  "n_videos": 300,
+  "n_unique": 297,
+  "duplicates": [
+    {
+      "path": "data\\raw\\ASL_dynamic\\H\\H_clip2.avi",
+      "duplicate_of": "data\\raw\\ASL_dynamic\\H\\H_clip1.avi",
+      "sha256": "9a182d546da094c36a0b4db47e136909db51f30987588b8af2376f9773d1548c"
+    },
+    {
+      "path": "data\\raw\\ASL_dynamic\\HELLO\\HELLO_clip8.avi",
+      "duplicate_of": "data\\raw\\ASL_dynamic\\HELLO\\HELLO_clip1.avi",
+      "sha256": "b7883118c87496fc378e6e9a8686f1aa537d9632faf0943f5f3ef67e786ba1dc"
+    },
+    {
+      "path": "data\\raw\\ASL_dynamic\\SORRY\\SORRY_clip4.avi",
+      "duplicate_of": "data\\raw\\ASL_dynamic\\SORRY\\SORRY_clip1.avi",
+      "sha256": "af5de42343619bff8e2df11e48fa93db2c8a26424f9a63e1c93a5175ed037929"
+    }
+  ]
+}

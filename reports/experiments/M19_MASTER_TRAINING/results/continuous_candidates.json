@@ -1,0 +1,34 @@
+{
+  "candidates": [
+    {
+      "experiment": "m19_cont_conformer_ctc",
+      "kind": "conformer",
+      "best_val_cer_complete": 1.0,
+      "best_epoch": 1,
+      "epochs_run": 31,
+      "val_cer_filtered_secondary": 1.0,
+      "n_parameters": 88295,
+      "seconds": 120.34279370307922
+    },
+    {
+      "experiment": "m19_cont_cnnbilstm_ctc",
+      "kind": "cnnbilstm",
+      "best_val_cer_complete": 1.0,
+      "best_epoch": 1,
+      "epochs_run": 31,
+      "val_cer_filtered_secondary": 1.0,
+      "n_parameters": 116967,
+      "seconds": 52.846683740615845
+    },
+    {
+      "experiment": "m19_cont_seq2seq_attention",
+      "kind": "seq2seq",
+      "best_val_cer_complete": 0.9354838709677419,
+      "best_epoch": 3,
+      "epochs_run": 33,
+      "val_cer_filtered_secondary": 0.9967637540453075,
+      "n_parameters": 288684,
+      "seconds": 99.22859811782837
+    }
+  ]
+}

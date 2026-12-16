@@ -1,0 +1,95 @@
+{
+  "n_ok": 17,
+  "n_failed": 0,
+  "n_tests_run": 17,
+  "n_pytest": "not installed; standalone checks",
+  "n_m18_partial": 0,
+  "checks": [
+    {
+      "name": "ASL_dynamic cache 297 unique videos",
+      "status": "PASSED",
+      "detail": "(297, 32, 90)"
+    },
+    {
+      "name": "parallel corpus 222 pairs with splits",
+      "status": "PASSED",
+      "detail": "222"
+    },
+    {
+      "name": "utilization manifest + PUCP305 definitive exclusion",
+      "status": "PASSED",
+      "detail": ""
+    },
+    {
+      "name": "linguistic representation structure (no invented grammar)",
+      "status": "PASSED",
+      "detail": ""
+    },
+    {
+      "name": "sign planner retrieves clips + flags missing",
+      "status": "PASSED",
+      "detail": "FOUND"
+    },
+    {
+      "name": "isolated checkpoint loads m18_dgi_tcn_sslinit",
+      "status": "PASSED",
+      "detail": ""
+    },
+    {
+      "name": "isolated checkpoint loads m18_aprendo_tcn_sslinit",
+      "status": "PASSED",
+      "detail": ""
+    },
+    {
+      "name": "isolated checkpoint loads m18_asl_dynamic_tcn",
+      "status": "PASSED",
+      "detail": ""
+    },
+    {
+      "name": "continuous TCN-CTC checkpoint loads (variable T)",
+      "status": "PASSED",
+      "detail": ""
+    },
+    {
+      "name": "translation checkpoint greedy decode m18_translate_lsp_to_es",
+      "status": "PASSED",
+      "detail": "[3]"
+    },
+    {
+      "name": "translation checkpoint greedy decode m18_translate_es_to_lsp",
+      "status": "PASSED",
+      "detail": "[176, 137]"
+    },
+    {
+      "name": "exports present + manifest hashes verify (new entries)",
+      "status": "PASSED",
+      "detail": "manifest_entries=84"
+    },
+    {
+      "name": "M17 frozen dirs untouched present",
+      "status": "PASSED",
+      "detail": ""
+    },
+    {
+      "name": "M18 dashboard serves",
+      "status": "PASSED",
+      "detail": "bytes=5587"
+    },
+    {
+      "name": "M18 dashboard /api/runs (incl. continuous/translation states)",
+      "status": "PASSED",
+      "detail": "n=8"
+    },
+    {
+      "name": "dashboard whitelist",
+      "status": "PASSED",
+      "detail": "code=400"
+    },
+    {
+      "name": "human ledger untouched (0 bytes)",
+      "status": "PASSED",
+      "detail": ""
+    }
+  ],
+  "n_invented_results": 0
+}

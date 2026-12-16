@@ -1,0 +1,18 @@
+{
+  "experiment": "m18_asl_dynamic_tcn",
+  "dataset": "asl_dynamic",
+  "n_test_evaluated_once": true,
+  "n_test": 62,
+  "n_test_accuracy": 0.967741935483871,
+  "n_test_precision_macro": 0.9731182795698924,
+  "n_test_recall_macro": 0.967741935483871,
+  "n_test_f1_macro": 0.9666666666666667,
+  "n_test_correct": 60,
+  "n_winner_val_macro_f1": 0.8735632183908045,
+  "n_temperature_fitted_on_validation": 1.0,
+  "n_abstention_threshold": 0.8914068937301636,
+  "n_test_coverage": 0.5161290322580645,
+  "n_test_accuracy_when_covered": 1.0,
+  "n_inference_ms_per_sample_test": 0.4580580645133816,
+  "n_classes_recall_zero_test": 0
+}

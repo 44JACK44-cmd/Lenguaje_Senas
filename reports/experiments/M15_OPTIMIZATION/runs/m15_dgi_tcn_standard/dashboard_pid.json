@@ -1,0 +1,1 @@
+{"pid": 6700, "exp": "m15_dgi_tcn_standard", "cmd": ["C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python312\\python.exe", "G:\\misProyectos\\lenguaje de se\u00f1as\\reports\\experiments\\M15_OPTIMIZATION\\training\\train_m15.py", "--dataset", "dgi", "--arch", "tcn", "--profile", "standard", "--exp", "m15_dgi_tcn_standard"]}

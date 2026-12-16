@@ -1,0 +1,5 @@
+{
+  "source_experiment": "m19_generation_gru_pose",
+  "source_config": {},
+  "export_note": "conditional pose reconstruction model; NOT validated signing generation"
+}

@@ -1,0 +1,32 @@
+{
+  "dgi": {
+    "n_total_records": 3684,
+    "n_with_features": 3684,
+    "n_vocab_ge3_train": 184,
+    "n_usable": 2324,
+    "utilization": 0.6308360477741585,
+    "n_by_split_usable": {
+      "train": 1506,
+      "validation": 386,
+      "test": 432
+    },
+    "n_exact_duplicate_groups_cross_split": 0,
+    "n_excluded_cross_split_duplicate_copies": 0,
+    "vocab_min_train": 3
+  },
+  "aprendo": {
+    "n_total_records": 2281,
+    "n_with_features": 2281,
+    "n_vocab_ge3_train": 117,
+    "n_usable": 1478,
+    "utilization": 0.6479614204296361,
+    "n_by_split_usable": {
+      "train": 1174,
+      "validation": 222,
+      "test": 82
+    },
+    "n_exact_duplicate_groups_cross_split": 0,
+    "n_excluded_cross_split_duplicate_copies": 0,
+    "vocab_min_train": 3
+  }
+}

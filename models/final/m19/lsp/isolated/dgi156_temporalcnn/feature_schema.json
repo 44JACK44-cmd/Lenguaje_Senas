@@ -1,0 +1,7 @@
+{
+  "arch": "temporalcnn",
+  "feature": "bodyrel90",
+  "representation": "bodyrel90",
+  "n_features": 90,
+  "n_classes": 184
+}

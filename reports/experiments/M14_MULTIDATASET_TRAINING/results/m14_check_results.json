@@ -1,0 +1,163 @@
+{
+  "n_checkpoint_dirs": 7,
+  "n_ok": 19,
+  "n_failed": 0,
+  "n_tests_run": 19,
+  "n_pytest": "not installed; standalone checks",
+  "n_m14_partial": 0,
+  "checks": [
+    {
+      "name": "inventory complete + PUCP305 invalid recomputed",
+      "status": "PASSED",
+      "detail": "pucp305_size=1190148996"
+    },
+    {
+      "name": "utilization accounting present (3 datasets)",
+      "status": "PASSED",
+      "detail": "{'dgi': 0.512, 'aprendo': 0.54, 'asl_alpha': 1.0}"
+    },
+    {
+      "name": "continuous decision documented (no NEW supervision -> no CTC retrain)",
+      "status": "PASSED",
+      "detail": "1341"
+    },
+    {
+      "name": "dgi: splits disjoint + grouped(train-test) + vocab>=5train",
+      "status": "PASSED",
+      "detail": "vocab=99 usable=1888"
+    },
+    {
+      "name": "aprendo: splits disjoint + grouped(train-test) + vocab>=5train",
+      "status": "PASSED",
+      "detail": "vocab=71 usable=1232"
+    },
+    {
+      "name": "asl_alpha: splits disjoint + grouped(train-test) + vocab>=5train",
+      "status": "PASSED",
+      "detail": "vocab=26 usable=26000"
+    },
+    {
+      "name": "checkpoint+inference+scaler m14_aprendo_bilstm_standard",
+      "status": "PASSED",
+      "detail": "diff=0.0"
+    },
+    {
+      "name": "checkpoint+inference+scaler m14_aprendo_tcn_standard",
+      "status": "PASSED",
+      "detail": "diff=0.0"
+    },
+    {
+      "name": "checkpoint+inference+scaler m14_asl_alpha_cnn_fast",
+      "status": "PASSED",
+      "detail": "diff=None"
+    },
+    {
+      "name": "checkpoint+inference+scaler m14_dgi_bilstm_standard",
+      "status": "PASSED",
+      "detail": "diff=0.0"
+    },
+    {
+      "name": "checkpoint+inference+scaler m14_dgi_mlp_standard",
+      "status": "PASSED",
+      "detail": "diff=0.0"
+    },
+    {
+      "name": "checkpoint+inference+scaler m14_dgi_tcn_fast",
+      "status": "PASSED",
+      "detail": "diff=0.0"
+    },
+    {
+      "name": "checkpoint+inference+scaler m14_dgi_tcn_standard",
+      "status": "PASSED",
+      "detail": "diff=0.0"
+    },
+    {
+      "name": "dashboard page serves",
+      "status": "PASSED",
+      "detail": "bytes=5599"
+    },
+    {
+      "name": "dashboard /api/runs lists training states",
+      "status": "PASSED",
+      "detail": "n_runs=7"
+    },
+    {
+      "name": "dashboard /api/inventory",
+      "status": "PASSED",
+      "detail": ""
+    },
+    {
+      "name": "dashboard start whitelist validation",
+      "status": "PASSED",
+      "detail": "code=400"
+    },
+    {
+      "name": "dashboard pause/resume flag mechanics",
+      "status": "PASSED",
+      "detail": "m14_aprendo_bilstm_standard"
+    },
+    {
+      "name": "human ledger untouched (0 bytes)",
+      "status": "PASSED",
+      "detail": "bytes=0"
+    }
+  ],
+  "checkpoint_results": [
+    {
+      "experiment": "m14_aprendo_bilstm_standard",
+      "dataset": "aprendo",
+      "n_classes": 71,
+      "inference_ok": true,
+      "scaler_diff": 0.0,
+      "scaler_ok": true
+    },
+    {
+      "experiment": "m14_aprendo_tcn_standard",
+      "dataset": "aprendo",
+      "n_classes": 71,
+      "inference_ok": true,
+      "scaler_diff": 0.0,
+      "scaler_ok": true
+    },
+    {
+      "experiment": "m14_asl_alpha_cnn_fast",
+      "dataset": "asl_alpha",
+      "n_classes": 26,
+      "inference_ok": true,
+      "scaler_ok": true
+    },
+    {
+      "experiment": "m14_dgi_bilstm_standard",
+      "dataset": "dgi",
+      "n_classes": 99,
+      "inference_ok": true,
+      "scaler_diff": 0.0,
+      "scaler_ok": true
+    },
+    {
+      "experiment": "m14_dgi_mlp_standard",
+      "dataset": "dgi",
+      "n_classes": 99,
+      "inference_ok": true,
+      "scaler_diff": 0.0,
+      "scaler_ok": true
+    },
+    {
+      "experiment": "m14_dgi_tcn_fast",
+      "dataset": "dgi",
+      "n_classes": 99,
+      "inference_ok": true,
+      "scaler_diff": 0.0,
+      "scaler_ok": true
+    },
+    {
+      "experiment": "m14_dgi_tcn_standard",
+      "dataset": "dgi",
+      "n_classes": 99,
+      "inference_ok": true,
+      "scaler_diff": 0.0,
+      "scaler_ok": true
+    }
+  ],
+  "n_invented_results": 0
+}

@@ -1,0 +1,33 @@
+{
+  "source_experiment": "m14_asl_alpha_cnn_fast",
+  "source_root": "reports\\experiments\\M14_MULTIDATASET_TRAINING",
+  "dataset": "asl_alpha",
+  "language": "ASL",
+  "branch": "asl",
+  "arch": "cnn",
+  "kind": "cnn",
+  "feature": "signalpha_gray32",
+  "n_classes": 26,
+  "n_features": 1,
+  "seed": 4242,
+  "source_config": {
+    "dataset": "asl_alpha",
+    "branch": "ASL",
+    "arch": "cnn",
+    "profile": {
+      "epochs": 30,
+      "batch": 64,
+      "lr": 0.002,
+      "patience": 8
+    },
+    "seed": 4242,
+    "n_vocab": 26,
+    "n_parameters": 623898,
+    "device": "cpu"
+  },
+  "calibration": {
+    "temperature": 0.5,
+    "abstention_threshold": 0.5,
+    "fitted_on": "M17 validation subsample (800 val images), not test"
+  }
+}

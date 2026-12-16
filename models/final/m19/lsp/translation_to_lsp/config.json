@@ -1,0 +1,5 @@
+{
+  "source_experiment": "m19_translate_es_to_lsp_bilstmattn",
+  "source_config": {},
+  "export_note": "BiLSTM-attention; experimental gloss sequences, not validated LSP"
+}

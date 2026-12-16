@@ -1,0 +1,10 @@
+numpy
+opencv-python
+mediapipe
+scikit-learn
+matplotlib
+# torch se instala aparte (rueda CPU):
+#   python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+pyttsx3
+sounddevice
+SpeechRecognition

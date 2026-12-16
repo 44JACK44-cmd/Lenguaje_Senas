@@ -1,0 +1,46 @@
+{
+  "dataset": "dgi",
+  "branch": "LSP",
+  "winner_experiment": "m14_dgi_tcn_standard",
+  "arch": "tcn",
+  "selection_rule": "best validation macro-F1 among M14 candidates of this dataset (test not used)",
+  "n_test_evaluated_once": true,
+  "n_test": 361,
+  "n_test_accuracy": 0.13850415512465375,
+  "n_test_precision_macro": 0.06628715280230432,
+  "n_test_recall_macro": 0.08487611242794656,
+  "n_test_f1_macro": 0.0676574025230996,
+  "n_test_correct": 50,
+  "n_winner_val_macro_f1": 0.12136384670943219,
+  "n_winner_val_accuracy": 0.21153846153846154,
+  "n_parameters": 95012,
+  "n_model_size": null,
+  "n_inference_seconds_test": 0.12925280000490602,
+  "n_inference_ms_per_sample_test": 0.35804099724350696,
+  "n_mean_top1_confidence_uncalibrated": 0.23663881421089172,
+  "n_classes_recall_zero_test": 77,
+  "n_ranked_candidates": [
+    {
+      "experiment": "m14_dgi_tcn_standard",
+      "val_f1": 0.12136384670943219,
+      "val_accuracy": 0.21153846153846154
+    },
+    {
+      "experiment": "m14_dgi_tcn_fast",
+      "val_f1": 0.1178159057376331,
+      "val_accuracy": 0.23397435897435898
+    },
+    {
+      "experiment": "m14_dgi_mlp_standard",
+      "val_f1": 0.08412524501858508,
+      "val_accuracy": 0.1891025641025641
+    },
+    {
+      "experiment": "m14_dgi_bilstm_standard",
+      "val_f1": 0.06582611387043849,
+      "val_accuracy": 0.1346153846153846
+    }
+  ],
+  "n_label_status": "PROVISIONAL_UNVERIFIED",
+  "n_discard_original": 0
+}

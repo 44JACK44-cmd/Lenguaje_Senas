@@ -1,0 +1,8 @@
+{
+  "input_type": "image_32x32_grayscale",
+  "n_features": 1,
+  "n_frames": null,
+  "feature_layout": "grayscale_pixels_row_major",
+  "representation": "signalpha_gray32",
+  "coordinate_system": "x/y only (no z/confidence/masks invented)"
+}

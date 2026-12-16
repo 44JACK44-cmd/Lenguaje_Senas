@@ -1,0 +1,48 @@
+{
+  "dataset": "aprendo",
+  "winner_experiment": "m15_aprendo_tcn_fromdgi",
+  "arch": "tcn",
+  "representation": "bodyrel90",
+  "selection_rule": "best validation macro-F1 among M15 candidates of this dataset (test not used)",
+  "n_test_evaluated_once": true,
+  "n_test": 82,
+  "n_test_accuracy": 0.04878048780487805,
+  "n_test_precision_macro": 0.015262515262515262,
+  "n_test_recall_macro": 0.017094017094017096,
+  "n_test_f1_macro": 0.03012820512820513,
+  "n_test_correct": 4,
+  "n_winner_val_macro_f1": 0.06638449147616252,
+  "n_temperature_fitted_on_validation": 3.0,
+  "n_val_nll_at_temperature": 4.363740921020508,
+  "n_abstention_threshold_calibrated_median_val_confidence": 0.05337142199277878,
+  "n_test_coverage_at_threshold": 0.4634146341463415,
+  "n_test_accuracy_when_covered": 0.10526315789473684,
+  "n_inference_ms_per_sample_test": 0.2996487805276269,
+  "n_classes_recall_zero_test": 114,
+  "n_ranked_candidates": [
+    {
+      "experiment": "m15_aprendo_tcn_fromdgi",
+      "arch": "tcn",
+      "representation": "bodyrel90",
+      "val_f1": 0.06638449147616252,
+      "n_best_epoch": 28
+    },
+    {
+      "experiment": "m15_aprendo_tcn_bodyrel90_standard",
+      "arch": "tcn",
+      "representation": "bodyrel90",
+      "val_f1": 0.06215267290848687,
+      "n_best_epoch": 18
+    },
+    {
+      "experiment": "m15_aprendo_cnnbilstm_bodyrel90_standard",
+      "arch": "cnnbilstm",
+      "representation": "bodyrel90",
+      "val_f1": 0.043938149972632734,
+      "n_best_epoch": 23
+    }
+  ],
+  "n_parameters": 96182,
+  "n_label_status": "PROVISIONAL_UNVERIFIED",
+  "n_discard_original": 0
+}

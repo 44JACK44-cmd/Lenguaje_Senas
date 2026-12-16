@@ -1,0 +1,59 @@
+{
+  "dgi": {
+    "n_total_records_adapter": 3684,
+    "n_with_features": 3684,
+    "n_samples_with_label": 3679,
+    "n_vocab_ge5_train": 99,
+    "n_usable_in_vocab": 1888,
+    "utilization_usable_over_adapter_total": 0.512486427795874,
+    "n_by_split_usable": {
+      "train": 1215,
+      "validation": 312,
+      "test": 361
+    },
+    "n_by_split_all": {
+      "train": 2161,
+      "validation": 745,
+      "test": 778
+    },
+    "label_status": "PROVISIONAL_UNVERIFIED (no human-verified labels; original labels retained)"
+  },
+  "aprendo": {
+    "n_total_records_adapter": 2281,
+    "n_with_features": 2281,
+    "n_samples_with_label": 2278,
+    "n_vocab_ge5_train": 71,
+    "n_usable_in_vocab": 1232,
+    "utilization_usable_over_adapter_total": 0.5401139850942569,
+    "n_by_split_usable": {
+      "train": 1019,
+      "validation": 156,
+      "test": 57
+    },
+    "n_by_split_all": {
+      "train": 1470,
+      "validation": 567,
+      "test": 244
+    },
+    "label_status": "PROVISIONAL_UNVERIFIED (no human-verified labels; original labels retained)"
+  },
+  "asl_alpha": {
+    "n_total_records_adapter": 26000,
+    "n_with_features": 26000,
+    "n_samples_with_label": 26000,
+    "n_vocab_ge5_train": 26,
+    "n_usable_in_vocab": 26000,
+    "utilization_usable_over_adapter_total": 1.0,
+    "n_by_split_usable": {
+      "train": 18200,
+      "validation": 3900,
+      "test": 3900
+    },
+    "n_by_split_all": {
+      "train": 18200,
+      "validation": 3900,
+      "test": 3900
+    },
+    "label_status": "PROVISIONAL_UNVERIFIED (no human-verified labels; original labels retained)"
+  }
+}

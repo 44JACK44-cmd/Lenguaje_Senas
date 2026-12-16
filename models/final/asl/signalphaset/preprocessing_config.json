@@ -1,0 +1,8 @@
+{
+  "steps": [
+    "load grayscale image",
+    "resize 32x32 (cache-time)",
+    "scale /255"
+  ],
+  "parity_note": "identical helpers (M1 features/preprocessing + M6 derive_bodyrel) as training"
+}

@@ -1,0 +1,11 @@
+{
+  "kind": "conformer",
+  "arch": "conformer",
+  "representation": "bodyrel90_variable",
+  "epochs": 100,
+  "patience": 30,
+  "init_ssl": false,
+  "n_parameters": 88295,
+  "device": "cpu",
+  "seed": 4242
+}

@@ -1,0 +1,179 @@
+{
+  "n_checkpoint_dirs": 11,
+  "n_ok": 20,
+  "n_failed": 0,
+  "n_tests_run": 20,
+  "n_pytest": "not installed; standalone checks",
+  "n_m15_partial": 0,
+  "checks": [
+    {
+      "name": "prep utilization improved vs M14, zero cross-split exact duplicates",
+      "status": "PASSED",
+      "detail": "{'dgi': 0.631, 'aprendo': 0.648}"
+    },
+    {
+      "name": "gloss compatibility intersection computed (no merging)",
+      "status": "PASSED",
+      "detail": "intersection=30"
+    },
+    {
+      "name": "dgi: splits disjoint + vocab>=3train + no usable cross-split dup",
+      "status": "PASSED",
+      "detail": "vocab=184 usable=2324"
+    },
+    {
+      "name": "aprendo: splits disjoint + vocab>=3train + no usable cross-split dup",
+      "status": "PASSED",
+      "detail": "vocab=117 usable=1478"
+    },
+    {
+      "name": "checkpoint+inference+scaler m15_aprendo_cnnbilstm_bodyrel90_standard",
+      "status": "PASSED",
+      "detail": "diff=0.0"
+    },
+    {
+      "name": "checkpoint+inference+scaler m15_aprendo_tcn_bodyrel90_standard",
+      "status": "PASSED",
+      "detail": "diff=0.0"
+    },
+    {
+      "name": "checkpoint+inference+scaler m15_aprendo_tcn_fromdgi",
+      "status": "PASSED",
+      "detail": "diff=0.0"
+    },
+    {
+      "name": "checkpoint+inference+scaler m15_dgi_cnnbilstm_bodyrel90_standard",
+      "status": "PASSED",
+      "detail": "diff=0.0"
+    },
+    {
+      "name": "checkpoint+inference+scaler m15_dgi_tcn_bodyrel90_extended",
+      "status": "PASSED",
+      "detail": "diff=0.0"
+    },
+    {
+      "name": "checkpoint+inference+scaler m15_dgi_tcn_bodyrel90_standard",
+      "status": "PASSED",
+      "detail": "diff=0.0"
+    },
+    {
+      "name": "checkpoint+inference+scaler m15_dgi_tcn_fromaprendo",
+      "status": "PASSED",
+      "detail": "diff=0.0"
+    },
+    {
+      "name": "checkpoint+inference+scaler m15_dgi_tcn_hands156_standard",
+      "status": "PASSED",
+      "detail": "diff=0.0"
+    },
+    {
+      "name": "checkpoint+inference+scaler m15_dgi_tcn_standard",
+      "status": "PASSED",
+      "detail": "diff=0.0"
+    },
+    {
+      "name": "checkpoint+inference+scaler m15_dgi_tcn_velocity180_standard",
+      "status": "PASSED",
+      "detail": "diff=0.0"
+    },
+    {
+      "name": "checkpoint+inference+scaler m15_dgi_transformer_bodyrel90_standard",
+      "status": "PASSED",
+      "detail": "diff=0.0"
+    },
+    {
+      "name": "M15 dashboard page serves",
+      "status": "PASSED",
+      "detail": "bytes=5587"
+    },
+    {
+      "name": "M15 dashboard /api/runs lists runs",
+      "status": "PASSED",
+      "detail": "n=11"
+    },
+    {
+      "name": "M15 dashboard whitelist rejects cnn for LSP datasets",
+      "status": "PASSED",
+      "detail": "code=400"
+    },
+    {
+      "name": "M15 dashboard pause/resume flags",
+      "status": "PASSED",
+      "detail": "m15_aprendo_cnnbilstm_bodyrel90_standard"
+    },
+    {
+      "name": "human ledger untouched (0 bytes)",
+      "status": "PASSED",
+      "detail": ""
+    }
+  ],
+  "checkpoint_results": [
+    {
+      "experiment": "m15_aprendo_cnnbilstm_bodyrel90_standard",
+      "inference_ok": true,
+      "scaler_diff": 0.0,
+      "scaler_ok": true
+    },
+    {
+      "experiment": "m15_aprendo_tcn_bodyrel90_standard",
+      "inference_ok": true,
+      "scaler_diff": 0.0,
+      "scaler_ok": true
+    },
+    {
+      "experiment": "m15_aprendo_tcn_fromdgi",
+      "inference_ok": true,
+      "scaler_diff": 0.0,
+      "scaler_ok": true
+    },
+    {
+      "experiment": "m15_dgi_cnnbilstm_bodyrel90_standard",
+      "inference_ok": true,
+      "scaler_diff": 0.0,
+      "scaler_ok": true
+    },
+    {
+      "experiment": "m15_dgi_tcn_bodyrel90_extended",
+      "inference_ok": true,
+      "scaler_diff": 0.0,
+      "scaler_ok": true
+    },
+    {
+      "experiment": "m15_dgi_tcn_bodyrel90_standard",
+      "inference_ok": true,
+      "scaler_diff": 0.0,
+      "scaler_ok": true
+    },
+    {
+      "experiment": "m15_dgi_tcn_fromaprendo",
+      "inference_ok": true,
+      "scaler_diff": 0.0,
+      "scaler_ok": true
+    },
+    {
+      "experiment": "m15_dgi_tcn_hands156_standard",
+      "inference_ok": true,
+      "scaler_diff": 0.0,
+      "scaler_ok": true
+    },
+    {
+      "experiment": "m15_dgi_tcn_standard",
+      "inference_ok": true,
+      "scaler_diff": 0.0,
+      "scaler_ok": true
+    },
+    {
+      "experiment": "m15_dgi_tcn_velocity180_standard",
+      "inference_ok": true,
+      "scaler_diff": 0.0,
+      "scaler_ok": true
+    },
+    {
+      "experiment": "m15_dgi_transformer_bodyrel90_standard",
+      "inference_ok": true,
+      "scaler_diff": 0.0,
+      "scaler_ok": true
+    }
+  ],
+  "n_invented_results": 0
+}

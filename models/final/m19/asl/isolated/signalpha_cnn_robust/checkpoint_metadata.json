@@ -1,0 +1,8 @@
+{
+  "exported_model": "asl/isolated/signalpha_cnn_robust",
+  "source_experiment": "m19_asl_signalpha_cnn_robust",
+  "model_pt_sha256": "004e5744974c77d310d565f6be3f1afc5cb7788a2cb8d5b04bcb3f3af361b1f6",
+  "frozen_at": "2026-12-15T23:15:08.198305+00:00",
+  "label_status": "PROVISIONAL_UNVERIFIED",
+  "human_verified": false
+}

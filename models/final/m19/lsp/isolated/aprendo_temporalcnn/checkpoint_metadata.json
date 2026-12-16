@@ -1,0 +1,15 @@
+{
+  "exported_model": "lsp/isolated/aprendo_temporalcnn",
+  "source_experiment": "m19_aprendo_temporalcnn",
+  "model_pt_sha256": "37c027d9a22e4c760c8240345ff587320c6a7367f9f9e81be9183d1feb2cfc36",
+  "scaler": {
+    "type": "per_feature_mean_std_train_only",
+    "file": "scaler_train_only.npz",
+    "sha256": "96565e648d28544769c8ff3b115f4c222ff70b66a52f5663edbc39cdb47c6f4e"
+  },
+  "frozen_at": "2026-12-15T22:15:34.852869+00:00",
+  "label_status": "PROVISIONAL_UNVERIFIED",
+  "human_verified": false,
+  "n_discard_original": 0,
+  "note": ""
+}

@@ -1,0 +1,24 @@
+{
+  "frozen_model": "signalphaset",
+  "language": "ASL",
+  "branch": "asl",
+  "source_experiment": "m14_asl_alpha_cnn_fast",
+  "source_checkpoint": "checkpoints/m14_asl_alpha_cnn_fast/checkpoint_best.pt",
+  "source_root": "reports\\experiments\\M14_MULTIDATASET_TRAINING",
+  "model_pt_sha256": "ddbde1f19ce521a6ce3847b6e16d7e0249795369a63725fe094ee2f1d4965676",
+  "source_checkpoint_sha256": "ddbde1f19ce521a6ce3847b6e16d7e0249795369a63725fe094ee2f1d4965676",
+  "scaler": {
+    "type": "fixed_div255",
+    "file": "normalizer.json",
+    "sha256": "63176ca6385f9debdf17256e6e3d712626b873441fb25dfae4a0e2664f54a274"
+  },
+  "frozen_at": "2026-12-15T18:26:12.750322+00:00",
+  "label_status": "PROVISIONAL_UNVERIFIED",
+  "human_verified": false,
+  "calibration": {
+    "temperature": 0.5,
+    "abstention_threshold": 0.5,
+    "fitted_on": "M17 validation subsample (800 val images), not test"
+  },
+  "n_discard_original": 0
+}

@@ -1,0 +1,11 @@
+{
+  "kind": "cnnbilstm",
+  "arch": "cnnbilstm",
+  "representation": "bodyrel90_variable",
+  "epochs": 100,
+  "patience": 30,
+  "init_ssl": false,
+  "n_parameters": 116967,
+  "device": "cpu",
+  "seed": 4242
+}

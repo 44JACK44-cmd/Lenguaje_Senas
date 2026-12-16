@@ -1,0 +1,110 @@
+{
+  "n_ok": 20,
+  "n_failed": 0,
+  "n_tests_run": 20,
+  "n_pytest": "not installed; standalone checks",
+  "n_m19_partial": 0,
+  "checks": [
+    {
+      "name": "FAHXZY cache 38 + Sesiones windows 60",
+      "status": "PASSED",
+      "detail": "fahxzy=(38, 32, 90) sesiones=60"
+    },
+    {
+      "name": "parallel extra voice pairs (train only)",
+      "status": "PASSED",
+      "detail": "30"
+    },
+    {
+      "name": "utilization matrix present + PUCP305 exclusion",
+      "status": "PASSED",
+      "detail": ""
+    },
+    {
+      "name": "isolated load m19_dgi_temporalcnn",
+      "status": "PASSED",
+      "detail": ""
+    },
+    {
+      "name": "isolated load m19_dgi_conformer",
+      "status": "PASSED",
+      "detail": ""
+    },
+    {
+      "name": "isolated load m19_dgi_tcn_contrastive",
+      "status": "PASSED",
+      "detail": ""
+    },
+    {
+      "name": "isolated load m19_aprendo_tcn_contrastive",
+      "status": "PASSED",
+      "detail": ""
+    },
+    {
+      "name": "continuous seq2seq loads + greedy decode",
+      "status": "PASSED",
+      "detail": "[158, 118]"
+    },
+    {
+      "name": "continuous conformer loads variable-T",
+      "status": "PASSED",
+      "detail": ""
+    },
+    {
+      "name": "translation loads+greedy m19_translate_lsp_to_es_bilstmattn",
+      "status": "PASSED",
+      "detail": "[3, 125, 3]"
+    },
+    {
+      "name": "translation loads+greedy m19_translate_es_to_lsp_bilstmattn",
+      "status": "PASSED",
+      "detail": "[157, 157]"
+    },
+    {
+      "name": "translation loads+greedy m19_translate_lsp_to_es_transformer_expanded",
+      "status": "PASSED",
+      "detail": "[3, 153, 192, 3]"
+    },
+    {
+      "name": "ASL ResNet loads",
+      "status": "PASSED",
+      "detail": ""
+    },
+    {
+      "name": "generation GRU loads",
+      "status": "PASSED",
+      "detail": ""
+    },
+    {
+      "name": "M19 exports in manifest + hashes verify",
+      "status": "PASSED",
+      "detail": "m19_entries=93 total=177"
+    },
+    {
+      "name": "M17 frozen dirs still present",
+      "status": "PASSED",
+      "detail": ""
+    },
+    {
+      "name": "M19 dashboard serves",
+      "status": "PASSED",
+      "detail": "bytes=5641"
+    },
+    {
+      "name": "M19 dashboard /api/runs",
+      "status": "PASSED",
+      "detail": "n=14"
+    },
+    {
+      "name": "dashboard whitelist",
+      "status": "PASSED",
+      "detail": "code=400"
+    },
+    {
+      "name": "human ledger untouched (0 bytes)",
+      "status": "PASSED",
+      "detail": ""
+    }
+  ],
+  "n_invented_results": 0
+}

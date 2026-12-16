@@ -1,0 +1,43 @@
+{
+  "dataset": "dgi",
+  "winner_experiment": "m16_dgi_tcn_finetune_m15",
+  "arch": "tcn",
+  "representation": "bodyrel90",
+  "loss": "ce",
+  "selection_rule": "best validation macro-F1 among eligible M16 runs (vocab>=3, non-CV); test not used",
+  "n_test_evaluated_once": true,
+  "n_test": 432,
+  "n_test_accuracy": 0.1412037037037037,
+  "n_test_precision_macro": 0.04108925247327118,
+  "n_test_recall_macro": 0.04251681408789532,
+  "n_test_f1_macro": 0.05358280468883062,
+  "n_test_correct": 61,
+  "n_winner_val_macro_f1": 0.0782566588306626,
+  "n_temperature_fitted_on_validation": 1.5,
+  "n_abstention_threshold_calibrated_median_val_confidence": 0.10424699634313583,
+  "n_test_coverage_at_threshold": 0.5208333333333334,
+  "n_test_accuracy_when_covered": 0.2,
+  "n_inference_ms_per_sample_test": 0.20347430555139673,
+  "n_classes_recall_zero_test": 163,
+  "n_ranked_candidates": [
+    {
+      "experiment": "m16_dgi_tcn_finetune_m15",
+      "val_f1": 0.0782566588306626
+    },
+    {
+      "experiment": "m16_dgi_tcn_focal",
+      "val_f1": 0.07186023552974197
+    },
+    {
+      "experiment": "m16_dgi_tcn_weighted",
+      "val_f1": 0.06403354290859659
+    },
+    {
+      "experiment": "m16_dgi_tcn_face1092",
+      "val_f1": 0.04011006984912215
+    }
+  ],
+  "n_parameters": 100537,
+  "n_label_status": "PROVISIONAL_UNVERIFIED",
+  "n_discard_original": 0
+}

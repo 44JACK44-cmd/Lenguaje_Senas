@@ -1,0 +1,1 @@
+{"pid": 21220, "exp": "m14_asl_alpha_cnn_fast", "cmd": ["C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python312\\python.exe", "G:\\misProyectos\\lenguaje de se\u00f1as\\reports\\experiments\\M14_MULTIDATASET_TRAINING\\training\\train_isolated_m14.py", "--dataset", "asl_alpha", "--arch", "cnn", "--profile", "fast", "--exp", "m14_asl_alpha_cnn_fast"]}

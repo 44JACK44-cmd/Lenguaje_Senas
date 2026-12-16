@@ -1,0 +1,15 @@
+{
+  "source_experiment": "m19_cont_seq2seq_attention",
+  "source_config": {
+    "kind": "seq2seq",
+    "arch": "seq2seq",
+    "representation": "bodyrel90_variable",
+    "epochs": 100,
+    "patience": 30,
+    "init_ssl": false,
+    "n_parameters": 288684,
+    "device": "cpu",
+    "seed": 4242
+  },
+  "export_note": "best M19 continuous by val CER (0.9355); test CER in metrics"
+}
