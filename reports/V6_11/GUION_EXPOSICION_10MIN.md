@@ -75,10 +75,10 @@
 “La CNN tiene 623.898 parámetros y tres bloques conv-pool. La TCN, 90.592, con convoluciones temporales dilatadas. Ambas terminan en softmax: 26 letras la una, 31 gestos la otra.”
 
 **15 · Entrenamiento reproducible (0:30)**  
-“Si el docente quiere reejecutarlo, son estos tres comandos: el script M19 para la CNN —20 épocas, unos 12 minutos en CPU—; el script M18 para la TCN —segundos, porque son 297 clips—; y el notebook de evaluación con papermill, que reproduce curvas, confusiones y Grad-CAM en un minuto.”
+“Si el docente quiere reejecutarlo, son estos tres comandos: el script M19 para la CNN —20 épocas, unos 12 minutos en CPU—; el script M18 para la TCN —segundos, porque son 297 clips—; y el notebook de evaluación con papermill, que reproduce curvas, confusiones y Grad-CAM en un minuto. Los modelos finales usan una semilla única (4242); la evaluación reproducible usa SEED=42 para los splits deterministas.”
 
 **16 · Resultados (0:30)**  
-“Los números finales: CNN 0,9992 en recorte exacto y 0,9895 simulando webcam holgada —frente a 0,4747 del modelo anterior ahí—; TCN 0,9667 en su test. Lo digo con cautela: son techos de laboratorio, no prueba de generalización. El modelo combinado que entrené después quedó descartado: F1 val 0,0253 · test 0,0151.”
+“Los números finales: CNN 0,9992 en recorte exacto y 0,9895 simulando webcam holgada —frente a 0,4747 del modelo anterior ahí—; TCN 0,9667 en su test. Lo digo con cautela: son techos de laboratorio, no prueba de generalización. El modelo combinado que entrené después quedó descartado: F1 val 0,0253 · test 0,0151. Semilla única de entrenamiento: 4242 (M19, M18); evaluación reproducible: SEED=42. Elegidos: M19 robust (mejor estático, 0,9895 con recorte holgado) y M18 TCN (único con movimiento, 0,9667).”
 
 **17 · Curvas y confusiones (0:25)**  
 “Estas son las curvas reales y las matrices de confusión del notebook ejecutado. La diagonal domina: en lo estático solo hay 3 errores en 3.900 imágenes.”

@@ -323,8 +323,7 @@ code_block(s, 0.65, 1.75, 12.0, 2.9, [
     "  reports\\V6_11\\notebooks\\evaluate_models_reproducible_executed.ipynb --kernel python3",
 ])
 cards(s, [
-    ("Selección: ", "solo validación (macro-F1) · test una sola vez por familia."),
-    ("Salidas: ", "checkpoint + metrics.json por experimento; ONNX final con SHA-256 (APK v6.12 · SHA-256 E95E3624…)."),
+    ("Selección y semillas: ", "selección solo por validación (macro-F1) · test una sola vez por familia; modelos finales con semilla única 4242; evaluación reproducible con SEED=42 para los splits."),
 ], y=4.95, w=12.0, size=16)
 
 # ============ 15 RESULTADOS ============
@@ -333,8 +332,7 @@ kpi(s, 0.65, 1.55, 3.95, "0,9992", "CNN · test F1 (ajustado)", NAVY)
 kpi(s, 4.75, 1.55, 3.95, "0,9895", "CNN · loose-sim F1", TEAL)
 kpi(s, 8.85, 1.55, 3.95, "0,9667", "TCN · test F1 (n=62)", ORANGE)
 pic(s, FIG / "fig3_resultados.png", 2.1, 3.35, w=9.1)
-text(s, 0.65, 6.08, 12.0, 0.35, "Split estático 18.200 / 3.900 / 3.900 · dinámico 206 / 29 / 62 — entrenamiento: CNN 735 s · TCN 13 s registrados.", size=13, italic=True, color=GREY, align=PP_ALIGN.CENTER)
-text(s, 0.65, 6.55, 12.0, 0.4, "Labs sobre splits aleatorios: techos de laboratorio, no generalización. El modelo combinado probado se descartó: F1 val 0,0253 · test 0,0151.", size=13, italic=True, color=GREY, align=PP_ALIGN.CENTER)
+text(s, 0.65, 6.08, 12.0, 0.8, "Split estático 18.200 / 3.900 / 3.900 · dinámico 206 / 29 / 62 — entrenamiento: CNN 735 s · TCN 13 s registrados.\nLabs sobre splits aleatorios: techos de laboratorio, no generalización.\nSemilla única de entrenamiento: 4242 (M19, M18); evaluación reproducible: SEED=42.\nElegidos: M19 robust (mejor estático, 0,9895 con recorte holgado) y M18 TCN (único con movimiento, 0,9667). El combinado se descartó: F1 val 0,0253 · test 0,0151.", size=13, italic=True, color=GREY, align=PP_ALIGN.CENTER)
 
 # ============ 16 CURVAS Y CONFUSIONES ============
 s = base_slide("El notebook ejecutado, en imágenes", "Curvas y matrices de confusión reales")
