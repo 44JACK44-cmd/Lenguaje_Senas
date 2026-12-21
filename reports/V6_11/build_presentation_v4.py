@@ -386,11 +386,12 @@ cards(s, [
 # ============ 22 LIMITACIONES ============
 s = base_slide("Limitaciones: lo que no afirmamos", "Honestidad antes que marketing")
 cards(s, [
+    ("Conversación continua — aún no terminada al 100 %: ", "funciona por turnos, pero su reconocimiento en vivo sigue en validación con mano real (detección V6.12; faltan más signantes)."),
     ("Sin validación por persona: ", "3 signantes de origen + splits aleatorios → no se prueba generalizar."),
     ("Dominio controlado: ", "fondo negro en origen frente a hogares con sombras y distancias variables."),
     ("Vocabulario cerrado: ", "26 letras + 5 gestos; sin frases ni gramática."),
     ("Latencia: ", "~5–6 FPS en el teléfono (~119–153 ms/appor frame de MediaPipe)."),
-], w=12.0, size=17)
+], w=12.0, size=16)
 
 # ============ 23 CIERRE ============
 s = prs.slides.add_slide(BLANK)

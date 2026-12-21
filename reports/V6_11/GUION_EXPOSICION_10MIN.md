@@ -96,7 +96,7 @@
 “En práctica, el semáforo dice en vivo si vas bien —verde— o muy bajo —rojo— contra la seña meta; y tus ejemplos guardados se pueden ver con su esqueleto, su fecha y sus distancias, y borrar si salieron mal.”
 
 **22 · Limitaciones (0:10)**  
-“Lo que no afirmo: hay solo tres signantes de origen y splits aleatorios, así que falta validación con personas nuevas; las etiquetas no fueron verificadas por humanos y la cadena corre a unos 6 FPS.”
+“Y lo digo claro: la conversación continua todavía no está terminada al cien por ciento: funciona por turnos, pero su reconocimiento en vivo sigue en validación con mano real. Lo que no afirmo: hay solo tres signantes de origen y splits aleatorios, así que falta validación con personas nuevas; las etiquetas no fueron verificadas por humanos y la cadena corre a unos 6 FPS.”
 
 **23 · Conclusiones y entrega (0:10)**  
 “Cerramos el hueco que los creadores dejaron abierto, del benchmark estático a un sistema bidireccional en el teléfono, con cada cifra trazable a un manifiesto o una captura. Entregables: APK V6.11, informe SAI, notebook ejecutado y código en GitHub: github.com/44JACK44-cmd/Lenguaje_Senas. Gracias; quedo atento a sus preguntas.”
