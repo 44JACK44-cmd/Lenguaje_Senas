@@ -50,7 +50,7 @@ object LandmarkDisplayTransform {
  * Además RETIENE el último esqueleto hasta [holdMs] cuando MediaPipe parpadea:
  * a 5-8 FPS un solo frame sin detección ya no borra el mapeo de la mano.
  */
-class LandmarkSmoother(private val alpha: Float = 0.60f, private val holdMs: Long = 900) {
+class LandmarkSmoother(private val alpha: Float = 0.60f, private val holdMs: Long = 1500) {
     private var left: FloatArray? = null
     private var right: FloatArray? = null
     private var pose: FloatArray? = null

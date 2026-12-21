@@ -398,8 +398,8 @@ fun SignToSpanishScreen(onBack: () -> Unit, language: String = "LSP", onLanguage
                 Prefs.setCameraFacing(context, if (changed) "FRONT" else "BACK")
             },
             onPredict = { d, a, s, dyn ->
-                predDgi = d; predApr = a; predAsl = s; predAslDyn = dyn ?: predAslDyn
-                val prim = when { isAsl -> s; modelMode.startsWith("Aprendo") -> a; else -> d }
+                predDgi = d ?: predDgi; predApr = a ?: predApr; predAsl = s ?: predAsl; predAslDyn = dyn ?: predAslDyn
+                val prim = when { isAsl -> predAsl; modelMode.startsWith("Aprendo") -> predApr; else -> predDgi }
                 val primForced = prim?.forced ?: ""
                 if (primForced.isNotEmpty()) {
                     if (primForced == prevTop) stableRun++ else { prevTop = primForced; stableRun = 1 }
@@ -555,6 +555,8 @@ fun SignToSpanishScreen(onBack: () -> Unit, language: String = "LSP", onLanguage
             isAsl && dynCorrection != null ->
                 "Corregido por el dinámico: $dynCorrection (${"%.0f".format(dynNow!!.conf * 100)}%)" + (if (confirmedFlash != null) " · antes: $confirmedFlash" else "")
             confirmedFlash != null -> "Seña confirmada · confianza ${"%.0f".format(confirmedConf * 100)}%"
+            running && diag != null && !diag!!.leftHand && !diag!!.rightHand ->
+                "Muestra tu mano en el centro del cuadro, con luz frontal"
             isAsl && dynNow != null && dynNow.conf >= 0.30f && shownNow != null && shownNow.label != null && (dynNow.label ?: dynNow.forced) != shownNow.label ->
                 "Imagen: ${shownNow.label} (${"%.0f".format(shownNow.conf * 100)}%) · Movimiento: ${dynNow.label ?: dynNow.forced} (${"%.0f".format(dynNow.conf * 100)}%) — resultado: dinámico"
             isAsl && aslWin != null && dynNow != null && aslWin.first == (dynNow.label ?: dynNow.forced) && dynNow.status != "PREDICTED" ->
@@ -819,8 +821,8 @@ private fun bindCamera(
     fun emitDiagnostics(processing: Boolean) {
         val lm = lastLm
         val nowDiag = System.currentTimeMillis()
-        val leftHeld = (lm?.leftPresent == true) || (lastLeftSeenMs > 0 && nowDiag - lastLeftSeenMs <= 900)
-        val rightHeld = (lm?.rightPresent == true) || (lastRightSeenMs > 0 && nowDiag - lastRightSeenMs <= 900)
+        val leftHeld = (lm?.leftPresent == true) || (lastLeftSeenMs > 0 && nowDiag - lastLeftSeenMs <= 1500)
+        val rightHeld = (lm?.rightPresent == true) || (lastRightSeenMs > 0 && nowDiag - lastRightSeenMs <= 1500)
         onDiagnostics(
             RecognitionDiagnostics(
                 fps = fps, mediaPipeMs = lastMpMs, inferenceMs = lastInfMs,
@@ -946,8 +948,8 @@ private fun bindCamera(
                 // Respaldo: si el segmentador no se activa (movimiento lento), clasificar el
                 // buffer rodante periódicamente cuando hay manos — que siempre pase algo visible.
                 if (seg.name != "ACTIVE" && processed % 12 == 0 && (lm.leftPresent || lm.rightPresent)) {
-                    val snapFallback = synchronized(buffer) { buffer.toList() }
-                    if (snapFallback.size >= 16) classifySpanFrames(snapFallback)
+                    val snapFallback = synchronized(buffer) { buffer.toList().takeLast(20) }
+                    if (snapFallback.size >= 12) classifySpanFrames(snapFallback)
                 }
                 // Captura manual (Práctica): clasifica el buffer actual y entrega el span para DTW.
                 val cs = captureSignal()

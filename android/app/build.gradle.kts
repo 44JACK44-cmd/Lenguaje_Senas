@@ -13,8 +13,8 @@ android {
         applicationId = "com.lspconnect"
         minSdk = 28
         targetSdk = 35
-        versionCode = 31
-        versionName = "6.11"
+        versionCode = 32
+        versionName = "6.12"
     }
 
     buildTypes {

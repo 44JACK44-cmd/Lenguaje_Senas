@@ -36,6 +36,12 @@ class MediaPipeHelper(context: Context) {
             .setRunningMode(RunningMode.VIDEO)
             .setOutputFaceBlendshapes(false)
             .setOutputPoseSegmentationMasks(false)
+            // Umbrales mas sensibles que los de fabrica (0.5): en el telefono la mano
+            // se pierde mucho por luz/distancia; preferimos detectar de mas (la retencion
+            // visual y la fusion descartan) a quedarnos sin esqueleto.
+            .setMinHandLandmarksConfidence(0.35f)
+            .setMinPoseDetectionConfidence(0.4f)
+            .setMinPosePresenceConfidence(0.4f)
             .build()
         landmarker = HolisticLandmarker.createFromOptions(context, options)
     }

@@ -224,8 +224,8 @@ fun ConversationScreen(onBack: () -> Unit, language: String = "LSP", onOpenEsSig
                 Prefs.setCameraFacing(context, if (changed) "FRONT" else "BACK")
             },
             onPredict = { d, a, s, dyn ->
-                predDgi = d; predApr = a; predAsl = s; predAslDyn = dyn ?: predAslDyn
-                val prim = when { isAsl -> s; modelMode.startsWith("Aprendo") -> a; else -> d }
+                predDgi = d ?: predDgi; predApr = a ?: predApr; predAsl = s ?: predAsl; predAslDyn = dyn ?: predAslDyn
+                val prim = when { isAsl -> predAsl; modelMode.startsWith("Aprendo") -> predApr; else -> predDgi }
                 val primForced = prim?.forced ?: ""
                 if (primForced.isNotEmpty()) {
                     if (primForced == prevTop) stableRun++ else { prevTop = primForced; stableRun = 1 }
@@ -319,7 +319,7 @@ fun ConversationScreen(onBack: () -> Unit, language: String = "LSP", onOpenEsSig
                 val statusText = when {
                     !running -> "Conversación en pausa."
                     diag?.modelStatus?.contains("no disponible") == true -> "Modelo no disponible."
-                    diag != null && !diag!!.leftHand && !diag!!.rightHand -> "Detectando manos…"
+                    diag != null && !diag!!.leftHand && !diag!!.rightHand -> "Detectando manos… muestra tu mano al centro, con luz frontal"
                     confirmedFlash != null -> "Seña reconocida: $confirmedFlash"
                     segmentState == "ACTIVE" -> "Movimiento activo · procesando…"
                     else -> "Esperando movimiento…"
