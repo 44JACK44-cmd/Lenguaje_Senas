@@ -60,7 +60,7 @@
 “Pero lo dejaron escrito: el modelado dinámico quedaba como trabajo futuro. No hay modelo temporal entrenado, ni fusión, ni app móvil, ni prueba con manos fuera del fondo negro controlado.”
 
 **10 · Nuestro aporte (0:35)**  
-“Ahí aportamos nosotros: entrenamos el dinámico que faltaba, reentrenamos el estático para que no colapse con recortes holgados, fusionamos ambos con corrección en vivo, y construimos la app bidireccional completa.”
+“Ahí aportamos nosotros: entrenamos el dinámico que faltaba, reentrenamos el estático para que no colapse con recortes holgados, fusionamos ambos con corrección en vivo, y construimos la app bidireccional en el alcance implementado —reconocer, conversar por turnos, producir y practicar—, aunque la conversación continua aún no está terminada al cien por ciento, como se declara en limitaciones.”
 
 **11 · Separador modelos (0:05)**  
 “Ahora, cómo se entrenó todo esto.”

@@ -278,7 +278,7 @@ cards(s, [
     ("1 · Dinámico entrenado: ", "TCN temporal con test F1 0,9667 — el futuro que ellos dejaron escrito."),
     ("2 · Estático robusto: ", "0,9895 con recorte holgado, frente al colapso 0,4747 del modelo previo."),
     ("3 · Fusión honesta: ", "manda el dinámico (≥30 %), corrige en vivo y muestra ambos porcentajes."),
-    ("4 · Sistema completo: ", "reconocer + conversar + producir clips + practicar, offline en el teléfono."),
+    ("4 · Bidireccional en el alcance implementado: ", "reconocer + conversar por turnos + producir clips + practicar; la conversación continua aún no está terminada al 100 %."),
 ], w=12.0, size=17)
 
 # ================= 11 DIVIDER MODELOS =================
