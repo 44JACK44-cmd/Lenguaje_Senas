@@ -170,7 +170,7 @@ r = p.add_run(); r.text = "Reconocimiento y producción bidireccional de lengua 
 r.font.size = Pt(35); r.bold = True; r.font.color.rgb = WHITE; r.font.name = "Calibri"
 text(s, 0.7, 3.6, 7.4, 0.9, "Fusión de modelos estático y dinámico\nsobre SignAlphaSet + ASL_dynamic", size=19, color=RGBColor(0xC7, 0xD5, 0xE4))
 text(s, 0.7, 4.95, 7.4, 1.1, "Jack Aymara Enciso\nUniversidad Nacional Micaela Bastidas de Apurímac · Perú", size=17, color=WHITE)
-text(s, 0.7, 6.3, 7.4, 0.6, "Informe completo (formato SAI/IJACSA)  •  APK V6.11  •  GitHub: 44JACK44-cmd/Lenguaje_Senas", size=12.5, color=RGBColor(0x9F, 0xB6, 0xCC))
+text(s, 0.7, 6.3, 7.4, 0.6, "Informe completo (formato SAI/IJACSA)  •  APK V6.12  •  GitHub: 44JACK44-cmd/Lenguaje_Senas", size=12.5, color=RGBColor(0x9F, 0xB6, 0xCC))
 
 # ================= 2 RUTA =================
 s = base_slide("Lo que verás en 5 minutos", "Ruta de la presentación")
@@ -238,6 +238,7 @@ cards(s, [
     ("En la app: ", "CNN de imagen + 26 imágenes de respaldo del deletreo."),
 ], w=6.5, size=16)
 pic(s, FIG / "fig4_mapa_procedencia.png", 7.55, 1.65, w=5.15)
+text(s, 7.55, 5.6, 5.15, 0.7, "Lectura: mapa de procedencia de las dos modalidades; a la derecha, una foto por letra del Dataset A.", size=13, italic=True, color=GREY, align=PP_ALIGN.CENTER)
 
 # ================= 7 DATASET B =================
 s = base_slide("Dataset B: el movimiento de la mano", "ASL_dynamic · vídeos · misma captura que A")
@@ -249,22 +250,24 @@ cards(s, [
     ("Categoría: ", "secuencia temporal (32 pasos), no foto."),
 ], w=6.5, size=16)
 pic(s, FIG / "fig_dataset_samples.png", 7.45, 1.7, w=5.3)
-text(s, 7.45, 5.55, 5.3, 0.8, "Arriba: una imagen por letra (A). Abajo: frames del clip C1 (B) — así se ve el movimiento.", size=13, italic=True, color=GREY, align=PP_ALIGN.CENTER)
+text(s, 7.45, 5.55, 5.3, 0.8, "Lectura: arriba una imagen por letra (A); abajo frames del clip C1 (B) — se ve el movimiento real.", size=13, italic=True, color=GREY, align=PP_ALIGN.CENTER)
 
 # ================= 8 CREADORES =================
 s = base_slide("Hasta dónde llegaron los creadores", "Benchmarks publicados (solo imágenes)")
 kpi(s, 0.65, 1.65, 3.9, "99,60 %", "MobileNetV2 post-entrenamiento", NAVY)
 kpi(s, 4.75, 1.65, 3.9, "96,88 %", "EfficientNetV2", TEAL)
-kpi(s, 8.85, 1.65, 3.9, "88,56 %", "LSTM", ORANGE)
+kpi(s, 8.85, 1.65, 3.9, "88,56 %", "LSTM (solo imágenes)", ORANGE)
 cards(s, [
     ("CV 5-fold: ", "98,8 ± 0,5 % · 95,2 ± 0,8 % · 96,4 ± 0,6 %."),
     ("Grad-CAM: ", "el modelo mira la mano, no el fondo."),
     ("Calidad: ", "metadatos y protocolo documentados en el artículo."),
+    ("El dinámico: ", "los autores lo dejaron como futuro — nuestro TCN lo completa."),
 ], y=3.6, w=12.0, size=17)
 
 # ================= 9 DONDE SE QUEDARON =================
 s = base_slide("Y dejaron el dinámico como futuro", "Ahí entra nuestro aporte")
 pic(s, FIG / "fig5_linea_tiempo.png", 8.15, 1.55, h=5.3)
+text(s, 0.65, 6.45, 6.5, 0.45, "Lectura: línea de tiempo: datos y benchmarks estáticos en 2025; el modelado dinámico queda como futuro.", size=13, italic=True, color=GREY, align=PP_ALIGN.CENTER)
 cards(s, [
     ("Declarado por ellos: ", "«el modelado secuencial LSTM/RNN será trabajo futuro»."),
     ("Sin app: ", "no hay móvil, ni fusión, ni producción texto→seña."),
@@ -295,13 +298,14 @@ cards(s, [
     ("Probar → ", "teléfono real, con capturas."),
 ], w=6.6, size=15.5)
 pic(s, FIG / "fig1_pipeline.png", 7.75, 1.5, h=5.5)
+text(s, 0.65, 6.45, 6.5, 0.45, "Lectura: ocho etapas del flujo; cada paso termina en un artefacto verificable.", size=13, italic=True, color=GREY, align=PP_ALIGN.CENTER)
 
 # ============ 13 ARQUITECTURAS ============
 s = base_slide("Dos arquitecturas, dos entradas", "La foto contra el movimiento")
 pic(s, FIG / "fig2_arquitecturas.png", 1.15, 1.55, w=11.0)
 cards(s, [
-    ("CNN (A): ", "623.898 parámetros — recorte gris 32×32 → 26 letras."),
-    ("TCN (B): ", "90.592 parámetros — secuencia 32×90 → 31 gestos, sin píxeles."),
+    ("CNN (A): ", "623.898 parámetros — recorte gris 32×32 → 26 letras. Lectura: izquierda la pila de la CNN."),
+    ("TCN (B): ", "90.592 parámetros — secuencia 32×90 → 31 gestos, sin píxeles. Lectura: derecha la pila de la TCN."),
 ], y=5.85, w=12.0, size=15.5)
 
 # ============ 14 ENTRENAMIENTO ============
@@ -320,7 +324,7 @@ code_block(s, 0.65, 1.75, 12.0, 2.9, [
 ])
 cards(s, [
     ("Selección: ", "solo validación (macro-F1) · test una sola vez por familia."),
-    ("Salidas: ", "checkpoint + metrics.json por experimento; ONNX final con SHA-256 (APK 2878C0BC…)."),
+    ("Salidas: ", "checkpoint + metrics.json por experimento; ONNX final con SHA-256 (APK v6.12 · SHA-256 E95E3624…)."),
 ], y=4.95, w=12.0, size=16)
 
 # ============ 15 RESULTADOS ============
@@ -329,20 +333,20 @@ kpi(s, 0.65, 1.55, 3.95, "0,9992", "CNN · test F1 (ajustado)", NAVY)
 kpi(s, 4.75, 1.55, 3.95, "0,9895", "CNN · loose-sim F1", TEAL)
 kpi(s, 8.85, 1.55, 3.95, "0,9667", "TCN · test F1 (n=62)", ORANGE)
 pic(s, FIG / "fig3_resultados.png", 2.1, 3.35, w=9.1)
-text(s, 0.65, 6.08, 12.0, 0.35, "Splits: estático 18.200 / 3.900 / 3.900  ·  dinámico 206 / 29 / 62 — Entrenamiento: CNN 735 s · TCN 13 s registrados.", size=13, italic=True, color=GREY, align=PP_ALIGN.CENTER)
-text(s, 0.65, 6.55, 12.0, 0.4, "Labs sobre splits aleatorios: techos de laboratorio, no generalización a personas nuevas.", size=14, italic=True, color=GREY, align=PP_ALIGN.CENTER)
+text(s, 0.65, 6.08, 12.0, 0.35, "Split estático 18.200 / 3.900 / 3.900 · dinámico 206 / 29 / 62 — entrenamiento: CNN 735 s · TCN 13 s registrados.", size=13, italic=True, color=GREY, align=PP_ALIGN.CENTER)
+text(s, 0.65, 6.55, 12.0, 0.4, "Labs sobre splits aleatorios: techos de laboratorio, no generalización. El modelo combinado probado se descartó: F1 val 0,0253 · test 0,0151.", size=13, italic=True, color=GREY, align=PP_ALIGN.CENTER)
 
 # ============ 16 CURVAS Y CONFUSIONES ============
 s = base_slide("El notebook ejecutado, en imágenes", "Curvas y matrices de confusión reales")
 pic(s, FIG / "fig6_training_curves.png", 0.6, 1.6, w=6.0)
 pic(s, FIG / "fig9_confusion_dynamic.png", 6.85, 1.6, w=5.9)
-text(s, 0.6, 5.6, 12.1, 0.7, "CNN: mejor época 7 · TCN: mejor época 12.  Diagonal dominante en ambas matrices; el error clásico aparece en la F/C estática.", size=15, italic=True, color=GREY, align=PP_ALIGN.CENTER)
+text(s, 0.6, 5.6, 12.1, 0.7, "Lectura: curvas — mejor época CNN 7, TCN 12; diagonal dominante en ambas matrices; el error clásico aparece en la F/C estática.", size=15, italic=True, color=GREY, align=PP_ALIGN.CENTER)
 
 # ============ 17 GRADCAM ============
 s = base_slide("Mapas de calor y casos límite", "Grad-CAM sobre la mano (A · C · F)")
 pic(s, FIG / "fig8_gradcam.png", 0.7, 1.6, w=6.1)
 pic(s, FIG / "fig10_failures_static.png", 7.0, 1.6, w=5.8)
-text(s, 0.7, 5.9, 12.0, 0.8, "El calor se concentra en dedos y palma. Los 8 casos de menor confianza son el margen donde la fusión evita el error.",
+text(s, 0.7, 5.9, 12.0, 0.8, "Lectura: el calor se concentra en dedos y palma; los 8 casos de menor confianza son el margen donde la fusión evita el error.",
      size=15, italic=True, color=GREY, align=PP_ALIGN.CENTER)
 
 # ============ 18 DIVIDER APP ============
@@ -352,16 +356,16 @@ divider("03", "La aplicación", "Reconocer · Conversar · Producir · Practicar
 s = base_slide("Fusión: el dinámico manda, con evidencia", "Caso C confirmado al 87 % en mano real")
 pic(s, FIG / "fig_fusion.png", 0.7, 1.45, h=5.3)
 pic(s, TMP / "v63_sign.png", 7.55, 1.45, h=5.3)
-text(s, 7.55, 6.8, 5.0, 0.35, "La burbuja muestra ambos modelos y el ganador.", size=13, italic=True, color=GREY, align=PP_ALIGN.CENTER)
+text(s, 7.55, 6.8, 5.0, 0.35, "Lectura: la burbuja muestra ambos modelos y el ganador.", size=13, italic=True, color=GREY, align=PP_ALIGN.CENTER)
 
 # ============ 20 VENTANAS ============
-s = base_slide("Todas las ventanas, con iconos", "Interfaz V6.11, sin letras de relleno")
+s = base_slide("Todas las ventanas, con iconos", "Interfaz V6.12, sin letras de relleno")
 pic(s, TMP / "v67_home.png", 0.8, 1.45, h=5.35)
 pic(s, TMP / "v51_home.png", 4.2, 1.45, h=5.35)
 pic(s, FIG / "fig_es_clips.png", 7.85, 2.1, w=4.85)
 text(s, 0.8, 6.85, 3.2, 0.3, "Inicio", size=13, italic=True, color=GREY, align=PP_ALIGN.CENTER)
 text(s, 4.2, 6.85, 3.2, 0.3, "Conversación", size=13, italic=True, color=GREY, align=PP_ALIGN.CENTER)
-text(s, 7.85, 5.0, 4.85, 0.4, "Producción por clips", size=13, italic=True, color=GREY, align=PP_ALIGN.CENTER)
+text(s, 7.85, 5.0, 4.85, 0.4, "Lectura: producción por clips reales (español→señas)", size=13, italic=True, color=GREY, align=PP_ALIGN.CENTER)
 
 # ============ 21 PRÁCTICA ============
 s = base_slide("Práctica: semáforo en vivo", "Verde si coincides · rojo si vas muy bajo")
@@ -406,7 +410,7 @@ tf = tx.text_frame; tf.word_wrap = True
 items = [
     "Se completó el trabajo futuro de los creadores: modelo dinámico + app bidireccional verificada.",
     "Cada cifra proviene de un manifiesto, un registro en vivo o una captura — sin inflar métricas.",
-    "APK V6.11 (SHA-256 2878C0BC…) · Informe SAI en DOCX/PDF · Notebook ejecutado y reproducible.",
+    "APK V6.12 (SHA-256 E95E3624…) · Informe SAI en DOCX/PDF · Notebook ejecutado y reproducible.",
     "Código y APK en GitHub: github.com/44JACK44-cmd/Lenguaje_Senas",
 ]
 for i, t in enumerate(items):

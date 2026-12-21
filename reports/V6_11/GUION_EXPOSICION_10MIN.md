@@ -54,7 +54,7 @@
 “El Dataset B, ASL_dynamic, son 300 vídeos de 2 a 3 segundos, 31 gestos por 10 vídeos. Tras deduplicar por SHA-256 quedan 297 clips únicos. Su finalidad es la contraria: reconocer la seña como secuencia y producir el movimiento real en el sentido español→señas.”
 
 **8 · Hasta dónde llegaron (0:35)**  
-“Los creadores, Garg y colaboradores, publicaron datasets y benchmarks: MobileNetV2 llegó a 99,60 % sobre lo estático, con validación cruzada de 98,8 %. Es un trabajo de datos muy sólido y bien documentado.”
+“Los creadores, Garg y colaboradores, publicaron datasets y benchmarks: MobileNetV2 llegó a 99,60 % sobre lo estático, con validación cruzada de 98,8 %. Es un trabajo de datos muy sólido y bien documentado; los tres benchmarks son solo de imágenes estáticas.”
 
 **9 · Dónde se quedaron (0:30)**  
 “Pero lo dejaron escrito: el modelado dinámico quedaba como trabajo futuro. No hay modelo temporal entrenado, ni fusión, ni app móvil, ni prueba con manos fuera del fondo negro controlado.”
@@ -78,7 +78,7 @@
 “Si el docente quiere reejecutarlo, son estos tres comandos: el script M19 para la CNN —20 épocas, unos 12 minutos en CPU—; el script M18 para la TCN —segundos, porque son 297 clips—; y el notebook de evaluación con papermill, que reproduce curvas, confusiones y Grad-CAM en un minuto.”
 
 **16 · Resultados (0:30)**  
-“Los números finales: CNN 0,9992 en recorte exacto y 0,9895 simulando webcam holgada —frente a 0,4747 del modelo anterior ahí—; TCN 0,9667 en su test. Lo digo con cautela: son techos de laboratorio, no prueba de generalización.”
+“Los números finales: CNN 0,9992 en recorte exacto y 0,9895 simulando webcam holgada —frente a 0,4747 del modelo anterior ahí—; TCN 0,9667 en su test. Lo digo con cautela: son techos de laboratorio, no prueba de generalización. El modelo combinado que entrené después quedó descartado: F1 val 0,0253 · test 0,0151.”
 
 **17 · Curvas y confusiones (0:25)**  
 “Estas son las curvas reales y las matrices de confusión del notebook ejecutado. La diagonal domina: en lo estático solo hay 3 errores en 3.900 imágenes.”
