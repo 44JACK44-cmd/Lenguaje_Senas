@@ -323,8 +323,17 @@ code_block(s, 0.65, 1.75, 12.0, 2.9, [
     "  reports\\V6_11\\notebooks\\evaluate_models_reproducible_executed.ipynb --kernel python3",
 ])
 cards(s, [
-    ("Selección y semillas: ", "selección solo por validación (macro-F1) · test una sola vez por familia; modelos finales con semilla única 4242; evaluación reproducible con SEED=42 para los splits."),
+    ("Selección y semillas: ", "selección solo por validación (macro-F1) · test una sola vez por familia; semilla única 4242 (modelos finales) · SEED=42 (eval reproducible); épocas: CNN 20 · TCN 60 (mejores: CNN 7 · TCN 12)."),
 ], y=4.95, w=12.0, size=16)
+
+# ============ 14b CONFIGURACIÓN DE ENTRENAMIENTO ============
+s = base_slide("Configuración del entrenamiento", "Épocas, semilla, splits y tiempos")
+cards(s, [
+    ("Épocas: ", "CNN estática (M19): 20 épocas (mejor época 7). TCN dinámica (M18): 60 épocas (mejor época 12)."),
+    ("Semilla: ", "Modelos finales con semilla única 4242 (sin barrido multi-semilla). Evaluación reproducible con SEED=42 para los splits."),
+    ("División de datos: ", "Estático: 18.200 entrenamiento / 3.900 validación / 3.900 prueba. Dinámico: 206 entrenamiento / 29 validación / 62 prueba."),
+    ("Tiempos registrados: ", "CNN 735 s · TCN 13 s (CPU)."),
+], w=12.0, size=16)
 
 # ============ 15 RESULTADOS ============
 s = base_slide("Resultados de nuestros modelos finales", "Tablas reales de los manifiestos M18/M19")
@@ -334,6 +343,15 @@ kpi(s, 8.85, 1.55, 3.95, "0,9667", "TCN · test F1 (n=62)", ORANGE)
 pic(s, FIG / "fig3_resultados.png", 2.1, 3.35, w=9.1)
 text(s, 0.65, 6.08, 12.0, 0.35, "Split estático 18.200 / 3.900 / 3.900 · dinámico 206 / 29 / 62 — entrenamiento: CNN 735 s · TCN 13 s registrados.", size=13, italic=True, color=GREY, align=PP_ALIGN.CENTER)
 text(s, 0.65, 6.55, 12.0, 0.4, "Labs sobre splits aleatorios: techos de laboratorio, no generalización. El modelo combinado probado se descartó: F1 val 0,0253 · test 0,0151.", size=13, italic=True, color=GREY, align=PP_ALIGN.CENTER)
+
+# ============ 15b MODELOS Y MEJOR MODELO ============
+s = base_slide("Nuestros modelos y el mejor modelo", "Por qué se eligieron (solo validación; test una sola vez)")
+cards(s, [
+    ("M19 — CNN robusta (estático) [MEJOR ESTÁTICO]: ", "Entrada 32×32 gris · 623.898 parámetros · 26 letras. F1 test 0,9992 (ajustado) / 0,9895 (loose-sim). Elegido por mejor F1 de validación y por aguantar recorte holgado (el previo colapsaba a 0,4747 en esa simulación)."),
+    ("M18 — TCN dinámica (dinámico) [MEJOR DINÁMICO]: ", "Entrada secuencia 32×90 (landmarks) · 90.592 parámetros · 31 gestos. F1 test 0,9667 (n=62). Elegido porque modela el movimiento (el hueco que los creadores dejaron como trabajo futuro) y corrige en vivo al estático."),
+    ("Modelo combinado (descartado): ", "Se entrenó y se probó, pero se descartó por bajo rendimiento: F1 val 0,0253 · test 0,0151. No se embarcó en la app."),
+    ("Criterio de selección: ", "Solo validación (macro-F1) para elegir; test una sola vez por familia; escalador ajustado solo con entrenamiento. Sin afirmar generalización a personas nuevas."),
+], w=12.0, size=15)
 
 # ============ 16 CURVAS Y CONFUSIONES ============
 s = base_slide("El notebook ejecutado, en imágenes", "Curvas y matrices de confusión reales")
@@ -395,16 +413,6 @@ cards(s, [
     ("Vocabulario cerrado: ", "26 letras + 5 gestos; sin frases ni gramática."),
     ("Latencia: ", "~5–6 FPS en el teléfono (~119–153 ms/appor frame de MediaPipe)."),
 ], w=12.0, size=16)
-
-# ============ 23 DATOS, SEMILLAS Y ELECCIÓN ============
-s = base_slide("Datos, semillas y elección", "Splits · semillas · épocas · tabla del mejor modelo")
-cards(s, [
-    ("Datos y semillas: ", "Split: estático 18.200 / 3.900 / 3.900 · dinámico 206 / 29 / 62; semilla única 4242 (modelos finales) · SEED=42 (eval reproducible)."),
-    ("Mejora de época: ", "CNN 7 · TCN 12"),
-    ("M19 CNN robust (estático): ", "input 32×32 gris · 623.898 parámetros · 26 letras · F1 test 0,9992 (ajustado) / 0,9895 (loose-sim)"),
-    ("M18 TCN (dinámico): ", "input secuencia 32×90 · 90.592 parámetros · 31 gestos · F1 test 0,9667 (n=62)"),
-    ("Modelo combinado (descartado): ", "F1 val 0,0253 · test 0,0151."),
-], w=12.0, size=14)
 
 # ============ 23 CIERRE ============
 s = prs.slides.add_slide(BLANK)
