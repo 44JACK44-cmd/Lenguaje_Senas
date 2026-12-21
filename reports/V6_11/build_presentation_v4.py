@@ -398,23 +398,13 @@ cards(s, [
 
 # ============ 23 DATOS, SEMILLAS Y ELECCIÓN ============
 s = base_slide("Datos, semillas y elección", "Splits · semillas · épocas · tabla del mejor modelo")
-tbl_shape = s.shapes.add_table(6, 2, Inches(0.65), Inches(1.6), Inches(12.0), Inches(2.1))
-tbl = tbl_shape.table
-data = [
-    ("Split (estático 18.200 / 3.900 / 3.900 · dinámico 206 / 29 / 62)", "entrenamiento: CNN 735 s · TCN 13 s registrados"),
-    ("Semillas", "unicas 4242 (modelos finales) · SEED=42 (eval reproducible)"),
-    ("Mejora de época", "CNN 7 · TCN 12"),
-    ("M19 CNN robust (estático)", "input 32×32 gris · 623.898 parámetros · 26 letras · F1 test 0,9992 (ajustado) / 0,9895 (loose-sim)"),
-    ("M18 TCN (dinámico)", "input secuencia 32×90 · 90.592 parámetros · 31 gestos · F1 test 0,9667 (n=62)"),
-    ("Modelo combinado (descartado)", "F1 val 0,0253 · test 0,0151"),
-]
-for r in range(6):
-    for c in range(2):
-        cell = tbl.cell(r, c)
-        cell.text = data[r][c]
-        for p in cell.text_frame.paragraphs:
-            for run in p.runs:
-                run.font.size = Pt(12)
+cards(s, [
+    ("Datos y semillas: ", "Split: estático 18.200 / 3.900 / 3.900 · dinámico 206 / 29 / 62; semilla única 4242 (modelos finales) · SEED=42 (eval reproducible)."),
+    ("Mejora de época: ", "CNN 7 · TCN 12"),
+    ("M19 CNN robust (estático): ", "input 32×32 gris · 623.898 parámetros · 26 letras · F1 test 0,9992 (ajustado) / 0,9895 (loose-sim)"),
+    ("M18 TCN (dinámico): ", "input secuencia 32×90 · 90.592 parámetros · 31 gestos · F1 test 0,9667 (n=62)"),
+    ("Modelo combinado (descartado): ", "F1 val 0,0253 · test 0,0151."),
+], w=12.0, size=14)
 
 # ============ 23 CIERRE ============
 s = prs.slides.add_slide(BLANK)
