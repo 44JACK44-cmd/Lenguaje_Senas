@@ -78,7 +78,7 @@
 “Si el docente quiere reejecutarlo, son estos tres comandos: el script M19 para la CNN —20 épocas, unos 12 minutos en CPU—; el script M18 para la TCN —segundos, porque son 297 clips—; y el notebook de evaluación con papermill, que reproduce curvas, confusiones y Grad-CAM en un minuto. Los modelos finales usan una semilla única (4242); la evaluación reproducible usa SEED=42 para los splits deterministas.”
 
 **16 · Resultados (0:30)**  
-“Los números finales: CNN 0,9992 en recorte exacto y 0,9895 simulando webcam holgada —frente a 0,4747 del modelo anterior ahí—; TCN 0,9667 en su test. Lo digo con cautela: son techos de laboratorio, no prueba de generalización. El modelo combinado que entrené después quedó descartado: F1 val 0,0253 · test 0,0151. Semilla única de entrenamiento: 4242 (M19, M18); evaluación reproducible: SEED=42. Elegidos: M19 robust (mejor estático, 0,9895 con recorte holgado) y M18 TCN (único con movimiento, 0,9667).”
+“Los números finales: CNN 0,9992 en recorte exacto y 0,9895 simulando webcam holgada —frente a 0,4747 del modelo anterior ahí—; TCN 0,9667 en su test. Lo digo con cautela: son techos de laboratorio, no prueba de generalización. El modelo combinado que entrené después quedó descartado: F1 val 0,0253 · test 0,0151. Semilla única 4242 (modelos finales) · SEED=42 (eval reproducible); mejor época: CNN 7 · TCN 12. Tabla del mejor modelo: M19 CNN robust (input 32×32 gris, 623.898 parámetros, 26 letras, F1 test 0,9992 ajustado / 0,9895 loose-sim); M18 TCN (input secuencia 32×90, 90.592 parámetros, 31 gestos, F1 test 0,9667, n=62).”
 
 **17 · Curvas y confusiones (0:25)**  
 “Estas son las curvas reales y las matrices de confusión del notebook ejecutado. La diagonal domina: en lo estático solo hay 3 errores en 3.900 imágenes.”
@@ -99,7 +99,7 @@
 “Y lo digo claro: la conversación continua todavía no está terminada al cien por ciento: funciona por turnos, pero su reconocimiento en vivo sigue en validación con mano real. Lo que no afirmo: hay solo tres signantes de origen y splits aleatorios, así que falta validación con personas nuevas; las etiquetas no fueron verificadas por humanos y la cadena corre a unos 6 FPS.”
 
 **23 · Conclusiones y entrega (0:10)**  
-“Cerramos el hueco que los creadores dejaron abierto, del benchmark estático a un sistema bidireccional en el teléfono, con cada cifra trazable a un manifiesto o una captura. Entregables: APK V6.11, informe SAI, notebook ejecutado y código en GitHub: github.com/44JACK44-cmd/Lenguaje_Senas. Gracias; quedo atento a sus preguntas.”
+“Cerramos el hueco que los creadores dejaron abierto, del benchmark estático a un sistema bidireccional en el teléfono, con cada cifra trazable a un manifiesto o una captura. Entregables: APK V6.12, informe SAI, notebook ejecutado y código en GitHub: github.com/44JACK44-cmd/Lenguaje_Senas. El proyecto está en GitHub (github.com/44JACK44-cmd/Lenguaje_Senas): rutas reports\experiments\…, models\final\…, reports\V6_11\notebooks\…. Gracias; quedo atento a sus preguntas.”
 
 ## Preguntas probables del docente (respuestas cortas)
 
