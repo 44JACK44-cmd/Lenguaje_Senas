@@ -332,7 +332,8 @@ kpi(s, 0.65, 1.55, 3.95, "0,9992", "CNN · test F1 (ajustado)", NAVY)
 kpi(s, 4.75, 1.55, 3.95, "0,9895", "CNN · loose-sim F1", TEAL)
 kpi(s, 8.85, 1.55, 3.95, "0,9667", "TCN · test F1 (n=62)", ORANGE)
 pic(s, FIG / "fig3_resultados.png", 2.1, 3.35, w=9.1)
-text(s, 0.65, 6.08, 12.0, 1.0, "Split estático 18.200 / 3.900 / 3.900 · dinámico 206 / 29 / 62 — entrenamiento: CNN 735 s · TCN 13 s registrados.\nLabs sobre splits aleatorios: techos de laboratorio, no generalización.\nSemilla única 4242 (modelos finales) · SEED=42 (eval reproducible); mejor época: CNN 7 · TCN 12.\nMejor modelo estático (M19 CNN robust): input 32×32 gris, 623.898 parámetros, 26 letras, F1 test 0,9992 (ajustado) / 0,9895 (loose-sim).\nMejor modelo dinámico (M18 TCN): input secuencia 32×90, 90.592 parámetros, 31 gestos, F1 test 0,9667 (n=62) · combinado descartado: F1 val 0,0253 · test 0,0151.", size=13, italic=True, color=GREY, align=PP_ALIGN.CENTER)
+text(s, 0.65, 6.08, 12.0, 0.35, "Split estático 18.200 / 3.900 / 3.900 · dinámico 206 / 29 / 62 — entrenamiento: CNN 735 s · TCN 13 s registrados.", size=13, italic=True, color=GREY, align=PP_ALIGN.CENTER)
+text(s, 0.65, 6.55, 12.0, 0.4, "Labs sobre splits aleatorios: techos de laboratorio, no generalización. El modelo combinado probado se descartó: F1 val 0,0253 · test 0,0151.", size=13, italic=True, color=GREY, align=PP_ALIGN.CENTER)
 
 # ============ 16 CURVAS Y CONFUSIONES ============
 s = base_slide("El notebook ejecutado, en imágenes", "Curvas y matrices de confusión reales")
@@ -394,6 +395,26 @@ cards(s, [
     ("Vocabulario cerrado: ", "26 letras + 5 gestos; sin frases ni gramática."),
     ("Latencia: ", "~5–6 FPS en el teléfono (~119–153 ms/appor frame de MediaPipe)."),
 ], w=12.0, size=16)
+
+# ============ 23 DATOS, SEMILLAS Y ELECCIÓN ============
+s = base_slide("Datos, semillas y elección", "Splits · semillas · épocas · tabla del mejor modelo")
+tbl_shape = s.shapes.add_table(6, 2, Inches(0.65), Inches(1.6), Inches(12.0), Inches(2.1))
+tbl = tbl_shape.table
+data = [
+    ("Split (estático 18.200 / 3.900 / 3.900 · dinámico 206 / 29 / 62)", "entrenamiento: CNN 735 s · TCN 13 s registrados"),
+    ("Semillas", "unicas 4242 (modelos finales) · SEED=42 (eval reproducible)"),
+    ("Mejora de época", "CNN 7 · TCN 12"),
+    ("M19 CNN robust (estático)", "input 32×32 gris · 623.898 parámetros · 26 letras · F1 test 0,9992 (ajustado) / 0,9895 (loose-sim)"),
+    ("M18 TCN (dinámico)", "input secuencia 32×90 · 90.592 parámetros · 31 gestos · F1 test 0,9667 (n=62)"),
+    ("Modelo combinado (descartado)", "F1 val 0,0253 · test 0,0151"),
+]
+for r in range(6):
+    for c in range(2):
+        cell = tbl.cell(r, c)
+        cell.text = data[r][c]
+        for p in cell.text_frame.paragraphs:
+            for run in p.runs:
+                run.font.size = Pt(12)
 
 # ============ 23 CIERRE ============
 s = prs.slides.add_slide(BLANK)

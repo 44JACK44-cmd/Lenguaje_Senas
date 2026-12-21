@@ -28,7 +28,8 @@
 | 20 | La aplicación, todas las ventanas | 9:05–9:25 |
 | 21 | Práctica con semáforo | 9:25–9:40 |
 | 22 | Limitaciones y pendiente | 9:40–9:50 |
-| 23 | Conclusiones y entrega | 9:50–10:00 |
+| 23 | Detalle de datos, semillas y elección | 9:50–9:55 |
+| 24 | Conclusiones y entrega | 9:55–10:00 |
 
 ## Texto por diapositiva
 
@@ -98,7 +99,10 @@
 **22 · Limitaciones (0:10)**  
 “Y lo digo claro: la conversación continua todavía no está terminada al cien por ciento: funciona por turnos, pero su reconocimiento en vivo sigue en validación con mano real. Lo que no afirmo: hay solo tres signantes de origen y splits aleatorios, así que falta validación con personas nuevas; las etiquetas no fueron verificadas por humanos y la cadena corre a unos 6 FPS.”
 
-**23 · Conclusiones y entrega (0:10)**  
+**23 · Detalle de datos, semillas y elección (0:05)**  
+“Esta diapositiva resume datos, semillas y la tabla del mejor modelo: splits estático 18.200/3.900/3.900 y dinámico 206/29/62; semilla única 4242 (modelos finales) y SEED=42 (eval reproducible); mejores épocas CNN 7 y TCN 12; M19 CNN robust (input 32×32 gris, 623.898 parámetros, 26 letras, F1 test 0,9992 ajustado / 0,9895 loose-sim) y M18 TCN (input secuencia 32×90, 90.592 parámetros, 31 gestos, F1 test 0,9667, n=62); el combinado se descartó (F1 val 0,0253 · test 0,0151).”
+
+**24 · Conclusiones y entrega (0:10)**  
 “Cerramos el hueco que los creadores dejaron abierto, del benchmark estático a un sistema bidireccional en el teléfono, con cada cifra trazable a un manifiesto o una captura. Entregables: APK V6.12, informe SAI, notebook ejecutado y código en GitHub: github.com/44JACK44-cmd/Lenguaje_Senas. El proyecto está en GitHub (github.com/44JACK44-cmd/Lenguaje_Senas): rutas reports\experiments\…, models\final\…, reports\V6_11\notebooks\…. Gracias; quedo atento a sus preguntas.”
 
 ## Preguntas probables del docente (respuestas cortas)
