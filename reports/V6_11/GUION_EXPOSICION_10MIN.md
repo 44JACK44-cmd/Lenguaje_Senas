@@ -1,6 +1,6 @@
 # Guión de exposición — 10 minutos
 
-**Proyecto:** Reconocimiento y producción bidireccional de ASL en Android mediante fusión estático+dinámico  
+**Proyecto:** Reconocimiento de ASL y reproducción de señas en Android mediante fusión estático+dinámico  
 **Autor:** Jack Aymara Enciso — Universidad Nacional Micaela Bastidas de Apurímac  
 **Ritmo:** ~150 palabras/min · total **10:00**. En el PPTX, este mismo texto va en las **notas del expositor** de cada diapositiva (Vista → Panel de notas).
 
@@ -35,7 +35,7 @@
 ## Texto por diapositiva
 
 **1 · Portada (0:25)**  
-“Buenas tardes. Soy Jack Aymara Enciso, de la Universidad Nacional Micaela Bastidas de Apurímac. Presentaré el proyecto de reconocimiento y producción bidireccional de lengua de señas americana en Android, construido únicamente con SignAlphaSet y ASL_dynamic.”
+“Buenas tardes. Soy Jack Aymara Enciso, de la Universidad Nacional Micaela Bastidas de Apurímac. Presentaré el proyecto de reconocimiento de ASL y reproducción de señas en Android, construido únicamente con SignAlphaSet y ASL_dynamic.”
 
 **2 · Resumen ejecutivo (0:30)**  
 “En una frase: entrené dos modelos —uno de imagen y uno de movimiento—, los fusioné en una app y los verifiqué en un teléfono real. La CNN estática llega a F1 0,9992 en recorte ajustado y 0,9895 en simulación holgada; la TCN dinámica, 0,9667. Todo corre offline en el teléfono.”
@@ -62,7 +62,7 @@
 “Pero lo dejaron escrito: el modelado dinámico quedaba como trabajo futuro. No hay modelo temporal entrenado, ni fusión, ni app móvil, ni prueba con manos fuera del fondo negro controlado.”
 
 **10 · Nuestro aporte (0:30)**  
-“Ahí aportamos nosotros: entrenamos el dinámico que faltaba, reentrenamos el estático para que no colapse con recortes holgados, fusionamos ambos con corrección en vivo, y construimos la app bidireccional en el alcance implementado —reconocer, conversar por turnos, producir y practicar—, aunque la conversación continua aún no está terminada al cien por ciento, como se declara en limitaciones.”
+“Ahí aportamos nosotros: entrenamos el dinámico que faltaba, reentrenamos el estático para que no colapse con recortes holgados, fusionamos ambos con corrección en vivo, y construimos la app de reconocimiento y reproducción en el alcance implementado —reconocer, conversar por turnos, reproducir clips/deletreo y practicar—, aunque la conversación continua aún no está terminada al cien por ciento, como se declara en limitaciones.”
 
 **11 · Separador modelos (0:05)**  
 “Ahora, cómo se entrenó todo esto.”
@@ -107,4 +107,4 @@
 “Y lo digo claro: la conversación continua todavía no está terminada al cien por ciento: funciona por turnos, pero su reconocimiento en vivo sigue en validación con mano real. Lo que no afirmo: hay solo tres signantes de origen y splits aleatorios, así que falta validación con personas nuevas; las etiquetas no fueron verificadas por humanos y la cadena corre a unos 6 FPS.”
 
 **25 · Conclusiones y entrega (0:20)**  
-“Cerramos el hueco que los creadores dejaron abierto, del benchmark estático a un sistema bidireccional en el teléfono, con cada cifra trazable a un manifiesto o una captura. Entregables: APK V6.12, informe SAI, notebook ejecutado y código en GitHub: github.com/44JACK44-cmd/Lenguaje_Senas. El proyecto está en GitHub (github.com/44JACK44-cmd/Lenguaje_Senas): rutas reports\experiments\…, models\final\…, reports\V6_11\notebooks\…. Gracias; quedo atento a sus preguntas.”
+“Cerramos el hueco que los creadores dejaron abierto, del benchmark estático a una aplicación móvil de reconocimiento y reproducción en el teléfono, en el alcance implementado, con cada cifra trazable a un manifiesto o una captura. Entregables: APK V6.12, informe SAI, notebook ejecutado y código en GitHub: github.com/44JACK44-cmd/Lenguaje_Senas. El proyecto está en GitHub (github.com/44JACK44-cmd/Lenguaje_Senas): rutas reports\experiments\…, models\final\…, reports\V6_11\notebooks\…. Gracias; quedo atento a sus preguntas.”

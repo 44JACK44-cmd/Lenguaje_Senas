@@ -166,7 +166,7 @@ text(s, 0.7, 0.6, 7.4, 0.4, "PROYECTO DE INVESTIGACIÓN APLICADA", size=15, bold
 tx = s.shapes.add_textbox(Inches(0.7), Inches(1.15), Inches(7.6), Inches(2.4))
 tf = tx.text_frame; tf.word_wrap = True
 p = tf.paragraphs[0]
-r = p.add_run(); r.text = "Reconocimiento y producción bidireccional de lengua de señas americana (ASL) en Android"
+r = p.add_run(); r.text = "Reconocimiento de ASL y reproducción de señas en Android"
 r.font.size = Pt(35); r.bold = True; r.font.color.rgb = WHITE; r.font.name = "Calibri"
 text(s, 0.7, 3.6, 7.4, 0.9, "Fusión de modelos estático y dinámico\nsobre SignAlphaSet + ASL_dynamic", size=19, color=RGBColor(0xC7, 0xD5, 0xE4))
 text(s, 0.7, 4.95, 7.4, 1.1, "Jack Aymara Enciso\nUniversidad Nacional Micaela Bastidas de Apurímac · Perú", size=17, color=WHITE)
@@ -281,7 +281,7 @@ cards(s, [
     ("1 · Dinámico entrenado: ", "TCN temporal con test F1 0,9667 — el futuro que ellos dejaron escrito."),
     ("2 · Estático robusto: ", "0,9895 con recorte holgado, frente al colapso 0,4747 del modelo previo."),
     ("3 · Fusión honesta: ", "manda el dinámico (≥30 %), corrige en vivo y muestra ambos porcentajes."),
-    ("4 · Bidireccional en el alcance implementado: ", "reconocer + conversar por turnos + producir clips + practicar; la conversación continua aún no está terminada al 100 %."),
+    ("4 · Reconocer y reproducir (alcance implementado): ", "reconocer + conversar por turnos + reproducir clips/deletreo + practicar; la conversación continua aún no está terminada al 100 %."),
 ], w=12.0, size=17)
 
 # ================= 11 DIVIDER MODELOS =================
@@ -425,7 +425,7 @@ rect(s, 0.72, 1.45, 1.5, 0.09, TEAL)
 tx = s.shapes.add_textbox(Inches(0.7), Inches(1.85), Inches(11.9), Inches(2.9))
 tf = tx.text_frame; tf.word_wrap = True
 items = [
-    "Se completó el trabajo futuro de los creadores: modelo dinámico + app bidireccional verificada.",
+    "Se completó el trabajo futuro de los creadores: modelo dinámico + app móvil de reconocimiento y reproducción (alcance implementado).",
     "Cada cifra proviene de un manifiesto, un registro en vivo o una captura — sin inflar métricas.",
     "APK V6.12 (SHA-256 E95E3624…) · Informe SAI en DOCX/PDF · Notebook ejecutado y reproducible.",
     "Código y APK en GitHub: github.com/44JACK44-cmd/Lenguaje_Senas",
