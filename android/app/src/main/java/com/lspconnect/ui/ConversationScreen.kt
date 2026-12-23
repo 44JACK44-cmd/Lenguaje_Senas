@@ -325,8 +325,10 @@ fun ConversationScreen(onBack: () -> Unit, language: String = "LSP", onOpenEsSig
                     else -> "Esperando movimiento…"
                 }
                 Text(statusText, fontSize = (15 * scale).sp, fontWeight = FontWeight.SemiBold, color = Color.White)
-                val provTxt = (if (isAsl) aslWinnerLabel(predAslDyn, predAsl)?.first else null)
-                    ?: (stableTop ?: shown?.forced ?: "—")
+                val fusionAbstain = isAsl && aslFusionAbstains(predAslDyn, predAsl)
+                val provTxt = if (fusionAbstain) "sin evidencia suficiente" else
+                    ((if (isAsl) aslWinnerLabel(predAslDyn, predAsl)?.first else null)
+                        ?: (stableTop ?: shown?.forced ?: "—"))
                 Text(
                     "Provisional: " + provTxt +
                         (if (isAsl && predAslDyn != null && predAslDyn!!.conf >= 0.30f) " (dinámico)" else "") +

@@ -102,19 +102,36 @@ data class LivePred(val label: String?, val forced: String, val conf: Float, val
  * el estático de imagen confundió con F. Si el dinámico no llega, manda el estático predicho.
  * Ambos porcentajes quedan visibles en la burbuja; no se oculta el desacuerdo.
  */
+/** Umbral de fusión de producto (no calibrado entre modalidades): ver memoria de revisión. */
+const val ASL_FUSION_MIN_CONF = 0.30f
+
 fun aslWinnerLabel(dyn: LivePred?, stat: LivePred?): Pair<String, Float>? {
-    dyn?.let { if (it.conf >= 0.30f && it.forced.isNotBlank()) return (it.label ?: it.forced) to it.conf }
+    dyn?.let { if (it.conf >= ASL_FUSION_MIN_CONF && it.forced.isNotBlank()) return (it.label ?: it.forced) to it.conf }
     stat?.let {
         val l = it.label ?: it.forced
-        if ((it.status == "PREDICTED" || it.conf >= 0.30f) && l.isNotBlank()) return l to it.conf
+        if ((it.status == "PREDICTED" || it.conf >= ASL_FUSION_MIN_CONF) && l.isNotBlank()) return l to it.conf
     }
     return null
+}
+
+/**
+ * Abstención de fusión: no hay ganador y toda predicción con etiqueta forzada
+ * está bajo el umbral. La UI debe decirlo explícitamente (sin evidencia
+ * suficiente) en vez de presentar la etiqueta forzada como si fuera fiable.
+ */
+fun aslFusionAbstains(dyn: LivePred?, stat: LivePred?): Boolean {
+    if (aslWinnerLabel(dyn, stat) != null) return false
+    val confs = listOfNotNull(
+        dyn?.takeIf { it.forced.isNotBlank() }?.conf,
+        stat?.takeIf { it.forced.isNotBlank() }?.conf
+    )
+    return confs.isNotEmpty() && confs.all { it < ASL_FUSION_MIN_CONF }
 }
 
 fun aslDynConflicts(dyn: LivePred?, statLabel: String?): Boolean {
     val d = dyn ?: return false
     val dl = d.label ?: d.forced
-    return d.conf >= 0.30f && dl.isNotBlank() && statLabel != null && dl != statLabel
+    return d.conf >= ASL_FUSION_MIN_CONF && dl.isNotBlank() && statLabel != null && dl != statLabel
 }
 
 /** Diagnóstico medido en tiempo real (sin valores inventados: "—" si aún no hay medición). */
@@ -541,6 +558,9 @@ fun SignToSpanishScreen(onBack: () -> Unit, language: String = "LSP", onLanguage
         val shownNow = primaryPred()
         val dynNow = if (isAsl) predAslDyn else null
         val aslWin = if (isAsl) aslWinnerLabel(dynNow, shownNow) else null
+        val fusionAbstain = isAsl && aslFusionAbstains(dynNow, shownNow)
+        val statTxt = shownNow?.let { "${it.forced} ${"%.0f".format(it.conf * 100)}%" } ?: "sin señal"
+        val dynTxt = dynNow?.let { "${it.forced} ${"%.0f".format(it.conf * 100)}%" } ?: "sin señal"
         val dynCorrection = if (isAsl && aslWin != null && dynNow != null && aslWin.first == (dynNow.label ?: dynNow.forced) && aslWin.first != confirmedFlash) aslWin.first else null
         val bigResult = (dynCorrection
             ?: confirmedFlash
@@ -563,6 +583,8 @@ fun SignToSpanishScreen(onBack: () -> Unit, language: String = "LSP", onLanguage
                 "Dinámico: ${aslWin.first} (${"%.0f".format(aslWin.second * 100)}%) · bajo el umbral del modelo; se muestra el dinámico"
             isAsl && dynNow != null && dynNow.status == "PREDICTED" ->
                 "Dinámico: confianza ${"%.0f".format(dynNow.conf * 100)}% · mantenla hasta el reposo para confirmar"
+            isAsl && fusionAbstain ->
+                "Sin evidencia suficiente (imagen $statTxt · movimiento $dynTxt): repite la seña centrada, con luz frontal"
             isAsl && shownNow != null && shownNow.status == "PREDICTED" && shownNow.label != null && dynNow?.status == "ABSTAIN" ->
                 "Imagen: ${shownNow.label} · confianza ${"%.0f".format(shownNow.conf * 100)}% (dinámico sin confianza suficiente)"
             shownNow != null && shownNow.status == "PREDICTED" -> "Seña detectada · confianza ${"%.0f".format(shownNow.conf * 100)}% · mantenla hasta el reposo para confirmar"

@@ -170,7 +170,7 @@ r = p.add_run(); r.text = "Reconocimiento de ASL y reproducción de señas en An
 r.font.size = Pt(35); r.bold = True; r.font.color.rgb = WHITE; r.font.name = "Calibri"
 text(s, 0.7, 3.6, 7.4, 0.9, "Fusión de modelos estático y dinámico\nsobre SignAlphaSet + ASL_dynamic", size=19, color=RGBColor(0xC7, 0xD5, 0xE4))
 text(s, 0.7, 4.95, 7.4, 1.1, "Jack Aymara Enciso\nUniversidad Nacional Micaela Bastidas de Apurímac · Perú", size=17, color=WHITE)
-text(s, 0.7, 6.3, 7.4, 0.6, "Informe completo (formato SAI/IJACSA)  •  APK V6.12  •  GitHub: 44JACK44-cmd/Lenguaje_Senas", size=12.5, color=RGBColor(0x9F, 0xB6, 0xCC))
+text(s, 0.7, 6.3, 7.4, 0.6, "Informe completo (formato SAI/IJACSA)  •  APK V6.13  •  GitHub: 44JACK44-cmd/Lenguaje_Senas", size=12.5, color=RGBColor(0x9F, 0xB6, 0xCC))
 
 # ================= 2 RUTA =================
 s = base_slide("Lo que verás en 5 minutos", "Ruta de la presentación")
@@ -323,7 +323,7 @@ code_block(s, 0.65, 1.75, 12.0, 2.9, [
     "  reports\\V6_11\\notebooks\\evaluate_models_reproducible_executed.ipynb --kernel python3",
 ])
 cards(s, [
-    ("Selección y semillas: ", "selección solo por validación (macro-F1) · test una sola vez por familia; semilla única 4242 (modelos finales) · SEED=42 (eval reproducible); épocas: CNN 20 · TCN 60 (mejores: CNN 7 · TCN 12)."),
+    ("Selección y semillas: ", "selección solo por validación (macro-F1) · test una sola vez por familia; 5 semillas (4242, 42, 123, 2024, 7): media±DE en resultados; SEED=42 (eval reproducible); épocas: CNN 20 · TCN 60 (mejores: CNN 7 · TCN 12)."),
 ], y=4.95, w=12.0, size=16)
 
 # ============ 14b CONFIGURACIÓN DE ENTRENAMIENTO ============
@@ -342,7 +342,7 @@ kpi(s, 4.75, 1.55, 3.95, "0,9895", "CNN · loose-sim F1", TEAL)
 kpi(s, 8.85, 1.55, 3.95, "0,9667", "TCN · test F1 (n=62)", ORANGE)
 pic(s, FIG / "fig3_resultados.png", 2.1, 3.35, w=9.1)
 text(s, 0.65, 6.08, 12.0, 0.35, "Split estático 18.200 / 3.900 / 3.900 · dinámico 206 / 29 / 62 — entrenamiento: CNN 735 s · TCN 13 s registrados.", size=13, italic=True, color=GREY, align=PP_ALIGN.CENTER)
-text(s, 0.65, 6.55, 12.0, 0.4, "Labs sobre splits aleatorios: techos de laboratorio, no generalización. El modelo combinado probado se descartó: F1 val 0,0253 · test 0,0151.", size=13, italic=True, color=GREY, align=PP_ALIGN.CENTER)
+text(s, 0.65, 6.55, 12.0, 0.4, "Labs sobre splits aleatorios: techos de laboratorio, no generalización. El modelo combinado probado se descartó: F1 val 0,0253 · test 0,0151. 5 semillas: CNN holgado 0,9953±0,0033 · TCN 0,9727±0,0092.", size=13, italic=True, color=GREY, align=PP_ALIGN.CENTER)
 
 # ============ 15b MODELOS Y MEJOR MODELO ============
 s = base_slide("Nuestros modelos y el mejor modelo", "Por qué se eligieron (solo validación; test una sola vez)")
@@ -376,7 +376,7 @@ pic(s, TMP / "v63_sign.png", 7.55, 1.45, h=5.3)
 text(s, 7.55, 6.8, 5.0, 0.35, "Lectura: la burbuja muestra ambos modelos y el ganador.", size=13, italic=True, color=GREY, align=PP_ALIGN.CENTER)
 
 # ============ 20 VENTANAS ============
-s = base_slide("Todas las ventanas, con iconos", "Interfaz V6.12, sin letras de relleno")
+s = base_slide("Todas las ventanas, con iconos", "Interfaz V6.13, sin letras de relleno")
 pic(s, TMP / "v67_home.png", 0.8, 1.45, h=5.35)
 pic(s, TMP / "v51_home.png", 4.2, 1.45, h=5.35)
 pic(s, FIG / "fig_es_clips.png", 7.85, 2.1, w=4.85)
@@ -407,7 +407,7 @@ cards(s, [
 # ============ 22 LIMITACIONES ============
 s = base_slide("Limitaciones: lo que no afirmamos", "Honestidad antes que marketing")
 cards(s, [
-    ("Conversación continua — aún no terminada al 100 %: ", "funciona por turnos, pero su reconocimiento en vivo sigue en validación con mano real (detección V6.12; faltan más signantes)."),
+    ("Conversación continua — aún no terminada al 100 %: ", "funciona por turnos, pero su reconocimiento en vivo sigue en validación con mano real (detección V6.12 + calibración/abstención V6.13; faltan más signantes)."),
     ("Sin validación por persona: ", "3 signantes de origen + splits aleatorios → no se prueba generalizar."),
     ("Dominio controlado: ", "fondo negro en origen frente a hogares con sombras y distancias variables."),
     ("Vocabulario cerrado: ", "26 letras + 5 gestos; sin frases ni gramática."),
@@ -427,7 +427,7 @@ tf = tx.text_frame; tf.word_wrap = True
 items = [
     "Se completó el trabajo futuro de los creadores: modelo dinámico + app móvil de reconocimiento y reproducción (alcance implementado).",
     "Cada cifra proviene de un manifiesto, un registro en vivo o una captura — sin inflar métricas.",
-    "APK V6.12 (SHA-256 E95E3624…) · Informe SAI en DOCX/PDF · Notebook ejecutado y reproducible.",
+    "APK V6.13 (SHA-256 696CE5DE…) · Informe SAI en DOCX/PDF · Notebook ejecutado y reproducible.",
     "Código y APK en GitHub: github.com/44JACK44-cmd/Lenguaje_Senas",
     "Proyecto en GitHub: github.com/44JACK44-cmd/Lenguaje_Senas — rutas reports\\experiments\\…, models\\final\\…, reports\\V6_11\\notebooks\\.",
 ]

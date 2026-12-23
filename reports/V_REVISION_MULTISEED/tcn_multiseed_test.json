@@ -1,0 +1,39 @@
+{
+  "per_seed_test": {
+    "4242": {
+      "accuracy": 0.967741935483871,
+      "precision_macro": 0.9731182795698924,
+      "recall_macro": 0.967741935483871,
+      "f1_macro": 0.9666666666666667
+    },
+    "42": {
+      "accuracy": 0.967741935483871,
+      "precision_macro": 0.9784946236559139,
+      "recall_macro": 0.967741935483871,
+      "f1_macro": 0.9655913978494625
+    },
+    "123": {
+      "accuracy": 0.9838709677419355,
+      "precision_macro": 0.989247311827957,
+      "recall_macro": 0.9838709677419355,
+      "f1_macro": 0.9827956989247313
+    },
+    "2024": {
+      "accuracy": 0.9838709677419355,
+      "precision_macro": 0.989247311827957,
+      "recall_macro": 0.9838709677419355,
+      "f1_macro": 0.9827956989247313
+    },
+    "7": {
+      "accuracy": 0.967741935483871,
+      "precision_macro": 0.9784946236559139,
+      "recall_macro": 0.967741935483871,
+      "f1_macro": 0.9655913978494625
+    }
+  },
+  "f1_macro_mean": 0.9726881720430108,
+  "f1_macro_sd": 0.009237303911791214,
+  "accuracy_mean": 0.9741935483870968,
+  "accuracy_sd": 0.008834234798470413,
+  "note": "Test evaluado una vez por semilla con protocolo congelado (sin reseleccion); el modelo embarcado sigue siendo la semilla 4242 original. Cache reconstruida con preprocesamiento portado de Android/ONNX."
+}

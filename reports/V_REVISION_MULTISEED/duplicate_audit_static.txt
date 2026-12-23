@@ -1,0 +1,1 @@
+Exact-duplicate SHA256 groups in cache96: 0; extra copies: 0; total images: 26000
